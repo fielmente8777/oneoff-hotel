@@ -100,15 +100,15 @@ const ContactForm = () => {
 
     try {
       const { data } = await axios.post(
-        "https://nexon.eazotel.com/eazotel/addcontacts",
+        "https://gn.eazotel.com/api/v1/public/leads",
         {
-          Domain: contacts.formDomain,
+          domain: contacts.formDomain,
           email: email,
-          Name: `${firstName} ${lastName}`,
-          Contact: `${countryCode}${phone}`,
-          Description: `Selected Option: ${hotel}\nMessage: ${message}\naccepted : ${consent ? "yes  I consent to the collection of my data in accordance to One Off Hotel’s privacy policy. " : "no  I consent to the collection of my data in accordance to One Off Hotel’s privacy policy. "}`,
-          created_from: "Webform",
-          source_url: window.location.href,
+          name: `${firstName} ${lastName}`,
+          phone: `${countryCode}${phone}`,
+          message: `Selected Option: ${hotel}\nMessage: ${message}\naccepted : ${consent ? "yes  I consent to the collection of my data in accordance to One Off Hotel’s privacy policy. " : "no  I consent to the collection of my data in accordance to One Off Hotel’s privacy policy. "}`,
+          source: "Webform",
+          sourceUrl: window.location.href,
         },
         {
           headers: {
@@ -117,7 +117,7 @@ const ContactForm = () => {
         }
       );
 
-      if (data?.Status) {
+      if (data?.success) {
         alert("Message sent successfully!");
 
         // Reset form
