@@ -54,7 +54,13 @@ const Rooms: React.FC<RoomsProps> = ({
               }}
               swiperSlideClassName="relative w-full aspect-[4/2.62]"
               renderSlide={(image) => (
-                <Image src={image} alt={title} fill className="object-cover" />
+                <Image
+                  src={image}
+                  alt={title}
+                  fill
+                  sizes="(min-width: 1280px) 60vw, 100vw"
+                  className="object-cover"
+                />
               )}
             />
             <div className="absolute z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 transform flex items-center justify-between w-[95%] gap-4">

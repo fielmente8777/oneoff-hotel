@@ -1,6 +1,6 @@
 "use client";
 import { BoatToursProps } from "@/@types/type";
-import { useContext, useState } from "react";
+import { useCallback, useContext, useMemo, useState } from "react";
 import { createContext } from "react";
 
 interface OpenGalleryProps {
@@ -83,48 +83,56 @@ export const WebContextProvider = ({ children }: IWebContextProvider) => {
   const [selectRoom, setSelectRoom] = useState("");
   const [selectedLocation, setSelectedLocation] = useState("");
 
-  const openGallery = ({ images, index = 0 }: OpenGalleryProps) => {
+  const openGallery = useCallback(({ images, index = 0 }: OpenGalleryProps) => {
     setPassImagesArray(images);
 
     setImageCurrentIndex(index);
 
     setOpenImageModal(true);
-  };
+  }, []);
 
-  const closeGallery = () => {
+  // Images are kept until the next openGallery() call so the picture stays
+  // visible while the overlay fades out (clearing them here made it vanish).
+  const closeGallery = useCallback(() => {
     setOpenImageModal(false);
+  }, []);
 
-    setPassImagesArray([]);
-
-    setImageCurrentIndex(0);
-  };
-
-  return (
-    <WebContext.Provider
-      value={{
-        selectedLocation,
-        setSelectedLocation,
-        selectRoom,
-        setSelectRoom,
-        openImageModal,
-        setOpenImageModal,
-        passImagesArray,
-        setPassImagesArray,
-        imageCurrentIndex,
-        setImageCurrentIndex,
-        openGallery,
-        closeGallery,
-        isOpenMobileMenu,
-        setIsOpenMobileMenu,
-        isXperiencePopUpOpen,
-        setIsXperiencePopUpOpen,
-        popUpData,
-        setPopUpData,
-      }}
-    >
-      {children}
-    </WebContext.Provider>
+  const value = useMemo(
+    () => ({
+      selectedLocation,
+      setSelectedLocation,
+      selectRoom,
+      setSelectRoom,
+      openImageModal,
+      setOpenImageModal,
+      passImagesArray,
+      setPassImagesArray,
+      imageCurrentIndex,
+      setImageCurrentIndex,
+      openGallery,
+      closeGallery,
+      isOpenMobileMenu,
+      setIsOpenMobileMenu,
+      isXperiencePopUpOpen,
+      setIsXperiencePopUpOpen,
+      popUpData,
+      setPopUpData,
+    }),
+    [
+      selectedLocation,
+      selectRoom,
+      openImageModal,
+      passImagesArray,
+      imageCurrentIndex,
+      openGallery,
+      closeGallery,
+      isOpenMobileMenu,
+      isXperiencePopUpOpen,
+      popUpData,
+    ]
   );
+
+  return <WebContext.Provider value={value}>{children}</WebContext.Provider>;
 };
 
 export const useWebContext = () => {

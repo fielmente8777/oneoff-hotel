@@ -58,7 +58,7 @@ const RareExperience: React.FC<Props> = ({
                   alt={src}
                   fill
                   className="object-cover"
-                  sizes="100vw"
+                  sizes="(min-width: 1024px) 60vw, 100vw"
                 />
               </div>
             )}
@@ -102,7 +102,7 @@ const RareExperience: React.FC<Props> = ({
                     alt={src}
                     fill
                     className="object-cover"
-                    sizes="100vw"
+                    sizes="(min-width: 1024px) 40vw, 100vw"
                   />
                   <button
                     onClick={() =>

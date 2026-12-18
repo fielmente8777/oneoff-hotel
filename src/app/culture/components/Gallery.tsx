@@ -66,6 +66,7 @@ const Gallery: React.FC<GalleryProps> = ({ images }) => {
                 src={image.src}
                 alt=""
                 fill
+                sizes="(min-width: 1024px) 34vw, (min-width: 768px) 50vw, 100vw"
                 className="w-full h-full object-cover"
               />
             )}

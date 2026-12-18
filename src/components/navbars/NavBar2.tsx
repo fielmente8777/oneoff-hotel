@@ -10,27 +10,21 @@ import LinkButton from "../buttons/LinkButton";
 import { Container } from "../sectionComponents";
 import MobileNav from "./MobileNav";
 import { navBarData } from "./navBarData";
-import { useEffect, useState } from "react";
+import { useScrolled } from "@/hooks/useScrolled";
 
 const NavBar2 = () => {
   const { setIsOpenMobileMenu, isOpenMobileMenu } = useWebContext();
 
   const pathName = usePathname();
 
-  const [isScrolled, setIsScrolled] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50); // threshold
-    };
-
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  const isScrolled = useScrolled(50);
+  // White over the banner; brand colour once the cream bar is behind it
+  // (white-on-cream made the menu icon invisible after scrolling).
+  const iconColor = isScrolled && !isOpenMobileMenu ? "var(--primary)" : "#fff";
 
   return (
     <div
-      className={`fixed flex inset-x-0 items-center justify-center top-0 z-50  transition-all ease-in-out duration-300  ${isScrolled ? "bg-background backdrop-blur-sm" : "bg-transparent"}`}
+      className={`fixed flex inset-x-0 items-center justify-center top-0 z-50 transition-[background-color] ease-in-out duration-300 ${isScrolled ? "bg-background" : "bg-transparent"}`}
     >
       <header className="max_screen mx-auto w-full">
         <Container>
@@ -140,13 +134,18 @@ const NavBar2 = () => {
             />
             <div className="max-xl:block hidden">
               <button
-                className={`xl:hidden transition-all ease-in-out duration-300 ${isOpenMobileMenu ? "rotate-90" : ""}`}
+                aria-label={isOpenMobileMenu ? "Close menu" : "Open menu"}
+                className={`xl:hidden transition-transform ease-in-out duration-300 ${isOpenMobileMenu ? "rotate-90" : ""}`}
                 onClick={() => setIsOpenMobileMenu(!isOpenMobileMenu)}
               >
                 {!isOpenMobileMenu ? (
-                  <GiHamburgerMenu color="#fff" size={30} />
+                  <GiHamburgerMenu
+                    color={iconColor}
+                    size={30}
+                    className="transition-colors duration-300"
+                  />
                 ) : (
-                  <MdClose color="#fff" size={30} />
+                  <MdClose color={iconColor} size={30} />
                 )}
               </button>
 

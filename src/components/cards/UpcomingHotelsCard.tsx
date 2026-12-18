@@ -36,7 +36,13 @@ const UpcomingHotelsCard: React.FC<UpcomingHotelsProps["cards"][0]> = ({
               loop={true}
               swiperSlideClassName="relative w-full aspect-[4/3.5]"
               renderSlide={(image) => (
-                <Image src={image} alt="image" fill className="object-cover" />
+                <Image
+                  src={image}
+                  alt="image"
+                  fill
+                  sizes="100vw"
+                  className="object-cover"
+                />
               )}
             />
           </div>
@@ -47,6 +53,7 @@ const UpcomingHotelsCard: React.FC<UpcomingHotelsProps["cards"][0]> = ({
             src={(images ?? [])[0] || ""}
             alt="image"
             fill
+            sizes="(min-width: 768px) 50vw, 100vw"
             className="object-cover"
           />
         </div>
@@ -56,6 +63,7 @@ const UpcomingHotelsCard: React.FC<UpcomingHotelsProps["cards"][0]> = ({
           src={(images ?? [])[1] || ""}
           alt="image"
           fill
+          sizes="(min-width: 768px) 50vw, 100vw"
           className="object-cover"
         />
       </div>

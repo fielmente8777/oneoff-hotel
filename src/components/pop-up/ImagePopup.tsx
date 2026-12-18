@@ -3,9 +3,12 @@
 import Image from "next/image";
 import { MdClose } from "react-icons/md";
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
-import { useEffect, useCallback } from "react";
+import { useEffect, useCallback, useRef } from "react";
 import { useWebContext } from "@/contextApi/WebContext";
+import { lockScroll, unlockScroll } from "@/utils/scrollLock";
 
+const MAIN_SIZES = "(max-width: 640px) 100vw, (max-width: 1024px) 90vw, 80vw";
+const SWIPE_THRESHOLD = 50; // px
 
 const ImagePopup = () => {
   const {
@@ -15,6 +18,9 @@ const ImagePopup = () => {
     imageCurrentIndex,
     setImageCurrentIndex,
   } = useWebContext();
+
+  const thumbStripRef = useRef<HTMLDivElement>(null);
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
 
   const handleNext = useCallback(() => {
     setImageCurrentIndex(
@@ -43,37 +49,66 @@ const ImagePopup = () => {
     };
 
     window.addEventListener("keydown", handleKeyDown);
-    // Prevent body scroll when modal is open
-    document.body.style.overflow = "hidden";
-
-    return () => {
-      window.removeEventListener("keydown", handleKeyDown);
-      document.body.style.overflow = "";
-    };
+    return () => window.removeEventListener("keydown", handleKeyDown);
   }, [openImageModal, handleNext, handlePrev, closeGallery]);
 
-  // Auto-scroll active thumbnail into view
+  // Prevent body scroll while open (shared lock, no layout shift)
   useEffect(() => {
-    const activeThumb = document.getElementById(
-      `thumb-${imageCurrentIndex}`
+    if (!openImageModal) return;
+    lockScroll();
+    return unlockScroll;
+  }, [openImageModal]);
+
+  // Centre the active thumbnail. Scroll only the strip itself:
+  // scrollIntoView() can also scroll the page behind (notably on iOS Safari).
+  useEffect(() => {
+    const strip = thumbStripRef.current;
+    if (!openImageModal || !strip) return;
+    const thumb = strip.querySelector<HTMLElement>(
+      `[data-thumb="${imageCurrentIndex}"]`
     );
-    if (activeThumb) {
-      activeThumb.scrollIntoView({
-        behavior: "smooth",
-        inline: "center",
-        block: "nearest",
-      });
-    }
-  }, [imageCurrentIndex]);
+    if (!thumb) return;
+    strip.scrollTo({
+      left: thumb.offsetLeft - (strip.clientWidth - thumb.clientWidth) / 2,
+      behavior: "smooth",
+    });
+  }, [imageCurrentIndex, openImageModal]);
 
   const hasMultiple = passImagesArray.length > 1;
+  const count = passImagesArray.length;
+  // Neighbours are loaded in the background so next/prev switch instantly.
+  const neighbours = hasMultiple
+    ? [
+        ...new Set([
+          (imageCurrentIndex + 1) % count,
+          (imageCurrentIndex - 1 + count) % count,
+        ]),
+      ].filter((i) => i !== imageCurrentIndex)
+    : [];
+
+  const onTouchStart = (e: React.TouchEvent) => {
+    const t = e.touches[0];
+    touchStart.current = { x: t.clientX, y: t.clientY };
+  };
+  const onTouchEnd = (e: React.TouchEvent) => {
+    const start = touchStart.current;
+    touchStart.current = null;
+    if (!start || !hasMultiple) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - start.x;
+    const dy = t.clientY - start.y;
+    if (Math.abs(dx) < SWIPE_THRESHOLD || Math.abs(dx) < Math.abs(dy)) return;
+    if (dx < 0) handleNext();
+    else handlePrev();
+  };
 
   return (
     <section
       role="dialog"
       aria-modal="true"
       aria-label="Image Gallery"
-      className={`fixed inset-0 z-[999] transition-all duration-300 ease-in-out bg-black/85 backdrop-blur-md ${
+      aria-hidden={!openImageModal}
+      className={`fixed inset-0 z-[999] overscroll-contain transition-[opacity,visibility] duration-300 ease-in-out bg-black/85 backdrop-blur-md ${
         openImageModal
           ? "opacity-100 visible pointer-events-auto"
           : "opacity-0 invisible pointer-events-none"
@@ -87,7 +122,6 @@ const ImagePopup = () => {
       />
 
       <div className="relative w-full h-[100dvh] flex flex-col items-center justify-center gap-3 sm:gap-4 md:gap-6 p-2 sm:p-4">
-
         {/* Close Button */}
         <button
           onClick={closeGallery}
@@ -95,23 +129,28 @@ const ImagePopup = () => {
           className="absolute top-3 right-3 sm:top-5 sm:right-5 z-50 text-white
             bg-black/40 hover:bg-black/70 active:scale-95
             rounded-full p-2 sm:p-2.5
-            transition-all duration-200"
+            transition-[background-color,transform] duration-200"
         >
           <MdClose className="text-2xl sm:text-3xl" />
         </button>
 
         {/* Image Counter */}
         {hasMultiple && (
-          <span className="absolute top-3 left-3 sm:top-5 sm:left-5 z-50
+          <span
+            className="absolute top-3 left-3 sm:top-5 sm:left-5 z-50
             text-white/80 text-xs sm:text-sm font-medium
-            bg-black/40 rounded-full px-3 py-1">
+            bg-black/40 rounded-full px-3 py-1"
+          >
             {imageCurrentIndex + 1} / {passImagesArray.length}
           </span>
         )}
 
         {/* Main Image Area */}
-        <div className="relative flex items-center justify-center w-full flex-1 min-h-0 px-10 sm:px-16 md:px-20">
-
+        <div
+          className="relative flex items-center justify-center w-full flex-1 min-h-0 px-10 sm:px-16 md:px-20"
+          onTouchStart={onTouchStart}
+          onTouchEnd={onTouchEnd}
+        >
           {/* Prev Button */}
           {hasMultiple && (
             <button
@@ -120,7 +159,7 @@ const ImagePopup = () => {
               className="absolute left-1 sm:left-3 md:left-5 z-50 text-white
                 bg-black/40 hover:bg-black/70 active:scale-95
                 rounded-full p-2 sm:p-3
-                transition-all duration-200 touch-manipulation"
+                transition-[background-color,transform] duration-200 touch-manipulation"
             >
               <FaChevronLeft className="text-base sm:text-xl md:text-2xl" />
             </button>
@@ -137,11 +176,27 @@ const ImagePopup = () => {
                 src={passImagesArray[imageCurrentIndex]}
                 alt={`Gallery Image ${imageCurrentIndex + 1}`}
                 fill
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 90vw, 80vw"
-                priority
-                className="object-contain"
+                sizes={MAIN_SIZES}
+                loading="eager"
+                fetchPriority="high"
+                draggable={false}
+                className="object-contain select-none"
               />
             )}
+            {openImageModal &&
+              neighbours.map((i) => (
+                <Image
+                  key={`n-${i}`}
+                  src={passImagesArray[i]}
+                  alt=""
+                  aria-hidden="true"
+                  fill
+                  sizes={MAIN_SIZES}
+                  loading="eager"
+                  fetchPriority="low"
+                  className="object-contain opacity-0 pointer-events-none"
+                />
+              ))}
           </div>
 
           {/* Next Button */}
@@ -152,7 +207,7 @@ const ImagePopup = () => {
               className="absolute right-1 sm:right-3 md:right-5 z-50 text-white
                 bg-black/40 hover:bg-black/70 active:scale-95
                 rounded-full p-2 sm:p-3
-                transition-all duration-200 touch-manipulation"
+                transition-[background-color,transform] duration-200 touch-manipulation"
             >
               <FaChevronRight className="text-base sm:text-xl md:text-2xl" />
             </button>
@@ -162,6 +217,7 @@ const ImagePopup = () => {
         {/* Thumbnail Strip */}
         {hasMultiple && (
           <div
+            ref={thumbStripRef}
             className="relative z-10 flex gap-2 sm:gap-3
               overflow-x-auto
               max-w-[calc(100vw-1rem)] sm:max-w-[85vw] md:max-w-3xl
@@ -173,14 +229,14 @@ const ImagePopup = () => {
             {passImagesArray.map((image, index) => (
               <button
                 key={index}
-                id={`thumb-${index}`}
+                data-thumb={index}
                 onClick={() => setImageCurrentIndex(index)}
                 aria-label={`View image ${index + 1}`}
                 aria-current={imageCurrentIndex === index ? "true" : undefined}
                 className={`relative shrink-0
                   w-14 h-14 sm:w-18 sm:h-18 md:w-20 md:h-20
                   rounded-lg sm:rounded-xl overflow-hidden border-2
-                  transition-all duration-200 touch-manipulation
+                  transition-[opacity,transform,border-color] duration-200 touch-manipulation
                   ${
                     imageCurrentIndex === index
                       ? "border-white scale-105 opacity-100"
@@ -202,7 +258,6 @@ const ImagePopup = () => {
             ))}
           </div>
         )}
-
       </div>
     </section>
   );

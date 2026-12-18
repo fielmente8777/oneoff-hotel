@@ -39,6 +39,7 @@ const FilteredRooms: React.FC<{ rooms: NewRoomsProps["rooms"] }> = ({
       </Container>
       <div className="relative">
         <SwiperCarousel
+          key={selectedButton}
           data={filteredRooms}
           autoplay={{
             delay: 3000,
@@ -69,7 +70,7 @@ const FilteredRooms: React.FC<{ rooms: NewRoomsProps["rooms"] }> = ({
                 src={room.src}
                 alt={room.alt}
                 fill
-                sizes="(max-width: 400px) 100vw, 400px"
+                sizes="(min-width: 768px) 50vw, 100vw"
                 className="object-cover"
               />
             </div>

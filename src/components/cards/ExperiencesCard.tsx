@@ -47,6 +47,7 @@ const ExperiencesCard: React.FC<ExploreExperienceDataProps["cards"][0]> = ({
               src={src}
               alt={title || "image"}
               fill
+              sizes="(min-width: 1024px) 31vw, (min-width: 768px) 40vw, 100vw"
               className="object-cover"
             />
 

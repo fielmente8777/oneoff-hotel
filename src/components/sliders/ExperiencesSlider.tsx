@@ -32,6 +32,7 @@ const ExperiencesSlider: React.FC<ExperiencesSliderProps> = ({ cards }) => {
         ))}
       </div>
       <SwiperCarousel
+        key={activeButton}
         data={filteredCards}
         slidesPerView={1}
         spaceBetween={24}

@@ -40,7 +40,7 @@ const SlidingGallery: React.FC<SlidingGalleryProps> = ({ images }) => {
               alt={src}
               className="object-cover"
               fill
-              sizes="(max-width: 400px) 100vw, 400px"
+              sizes="(min-width: 1024px) 40vw, (min-width: 768px) 50vw, 100vw"
             />
           </div>
         )}

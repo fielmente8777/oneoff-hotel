@@ -4,7 +4,21 @@ import { Section } from "@/components/sectionComponents";
 import { SwiperCarousel } from "@/components/sliders";
 import Image from "next/image";
 import { IoLocationSharp } from "react-icons/io5";
+import type { Swiper as SwiperType } from "swiper";
 import { Autoplay, EffectFade, Pagination } from "swiper/modules";
+
+// Circumference of the progress ring (r = 22): 2 * PI * 22.
+const RING_LENGTH = 138.23;
+
+// Drive the active bullet's ring from Swiper's own autoplay timer so the ring
+// always fills in exactly the time the slide is shown (and pauses with it).
+const setRingProgress = (swiper: SwiperType, filled: number) => {
+  const el = swiper.pagination?.el as HTMLElement | undefined;
+  el?.style.setProperty(
+    "--ring-offset",
+    String(RING_LENGTH * (1 - Math.min(Math.max(filled, 0), 1))),
+  );
+};
 
 interface LocationsCardsProps {
   locations: {
@@ -51,7 +65,14 @@ const LocationsCards: React.FC<LocationsCardsProps> = ({ locations }) => {
             speed={800}
             className="w-full "
             swiperSlideClassName="w-full"
-            autoplay={{ delay: 3000 }}
+            autoplay={{ delay: 3000, disableOnInteraction: false }}
+            onAutoplayTimeLeft={(swiper, _time, progress) =>
+              // progress goes 1 -> 0 as time runs out
+              setRingProgress(swiper, 1 - progress)
+            }
+            onSlideChangeTransitionStart={(swiper) =>
+              setRingProgress(swiper, 0)
+            }
             renderSlide={(location) => (
               <div className="w-full">
                 <div className="grid xl:grid-cols-6 items-center">
@@ -64,6 +85,7 @@ const LocationsCards: React.FC<LocationsCardsProps> = ({ locations }) => {
                         src={location.images[1]}
                         alt={location.title}
                         fill
+                        sizes="(min-width: 1280px) 67vw, 100vw"
                         className="object-cover box-shadow"
                       />
                     </div>
@@ -93,7 +115,7 @@ const LocationsCards: React.FC<LocationsCardsProps> = ({ locations }) => {
                         href={location.link.href}
                         label={location.link.label}
                         variant="secondary"
-                        className="!w-48 pointer-events-auto "
+                        className="!w-48"
                       />
                     </div>
                   </div>
@@ -120,14 +142,21 @@ const LocationsCards: React.FC<LocationsCardsProps> = ({ locations }) => {
                     href={location.link.href}
                     label={location.link.label}
                     variant="secondary"
-                    className="!w-full !h-12 pointer-events-auto mt-4"
+                    className="!w-full !h-12 mt-4"
                   />
                 </div>
               </div>
             )}
           />
         </div>
-        <div className="absolute xl:right-[18%] xl:top-[20%] top-[4%] xxl:right-[25%] lg:right-[20%] md:right-[15%] right-[10%] z-30 w-fit">
+        {/*
+          Fixed offsets (not %) so the bullets sit in the same place on every
+          screen. Below xl: vertically centred on the slide title row.
+          xl+: directly under "Our Hotels", left-aligned with it (the right
+          column starts at 4/6 of the width + its 2rem padding; +7px leaves
+          room for the enlarged active ring).
+        */}
+        <div className="absolute z-30 w-fit right-6 top-8 md:top-10 xl:right-auto xl:top-32 xl:left-[calc(66.6667%+2rem+7px)]">
           <div className="locations " />
         </div>
       </div>

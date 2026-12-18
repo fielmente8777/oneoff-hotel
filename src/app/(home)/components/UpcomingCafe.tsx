@@ -43,6 +43,7 @@ const UpcomingCafe = ({ title, subTitle, cards }: UpcomingCafeProps) => {
         <div className="mt-6 md:hidden block">
           <SwiperCarousel
             data={phoneViewCardsData}
+            loop={true}
             autoplay={{
               delay: 3000,
             }}
@@ -53,6 +54,7 @@ const UpcomingCafe = ({ title, subTitle, cards }: UpcomingCafeProps) => {
                   src={item.src}
                   alt=""
                   fill
+                  sizes="100vw"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -85,6 +87,7 @@ export const GridView = ({ cafe }: { cafe: { src: string }[] }) => {
             src={item.src}
             alt=""
             fill
+            sizes="34vw"
             className="object-cover"
           />
         </div>

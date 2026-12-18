@@ -531,6 +531,11 @@
 
     // ✅ make only the bullet itself clickable
     pointer-events: auto;
+    -webkit-tap-highlight-color: transparent;
+    // transform (not the newer `scale` property) works on older Safari too
+    transform: scale(1);
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    backface-visibility: hidden;
 
     .bullet-label {
       position: absolute;
@@ -541,28 +546,29 @@
     }
 
     .progress-ring {
-      transform: rotate(-90deg);
+      transform: rotate(-90deg) scale(1.08);
       position: absolute;
       inset: 0;
+      overflow: visible;
       pointer-events: none; // ✅ SVG won’t block click
-      scale: 1.08;
       &__circle {
         fill: transparent;
         stroke: #fff;
         stroke-width: 1px; // initial
-        stroke-dasharray: 138;
-        stroke-dashoffset: 138;
+        // 2 * PI * r(22)
+        stroke-dasharray: 138.23;
+        stroke-dashoffset: 138.23;
       }
     }
 
     &.swiper-pagination-bullet-active {
       font-weight: 900;
-      scale: 1.3;
+      transform: scale(1.3);
       .progress-ring__circle {
-        stroke-dashoffset: 0;
-        animation:
-          ring-progress 2.5s linear forwards,
-          stroke-thickness 0.3s ease forwards;
+        // set every frame from Swiper's autoplay timer (LocationsCards.tsx),
+        // so the ring always fills in exactly the slide's display time
+        stroke-dashoffset: var(--ring-offset, 138.23);
+        animation: stroke-thickness 0.3s ease forwards;
       }
     }
   }
@@ -590,15 +596,6 @@
       width: 30px;
       height: 30px;
     }
-  }
-}
-
-@keyframes ring-progress {
-  from {
-    stroke-dashoffset: 138;
-  }
-  to {
-    stroke-dashoffset: 0;
   }
 }
 
@@ -678,8 +675,13 @@
   background-color: rgba(100, 100, 111, 0.5);
   z-index: 9999;
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
-  transition: opacity 0.4s ease-in-out;
+  overscroll-behavior: contain;
+  // stay visible until the fade-out has finished, then leave the render tree
+  transition:
+    opacity 0.4s ease-in-out,
+    visibility 0s linear 0.5s;
   box-shadow: 0px 7px 29px 0px rgba(100, 100, 111, 0.2);
 }
 
@@ -688,6 +690,7 @@
   padding: 1.5rem 2rem;
   transform: scale(0.5);
   opacity: 0;
+  backface-visibility: hidden;
   animation-duration: 0.5s;
   animation-fill-mode: forwards;
   animation-timing-function: ease-in-out;
@@ -716,7 +719,11 @@
 @media (max-width: 768px) {
   .pop-up-content {
     padding: 1rem;
-    overflow-y: scroll;
+    // cap to the visible viewport so tall content can be scrolled on phones
+    max-height: 100vh;
+    max-height: 100dvh;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
     border-radius: 0;
   }
 }
@@ -724,7 +731,11 @@
 /* when open */
 .pop-up.open {
   opacity: 1;
+  visibility: visible;
   pointer-events: auto;
+  transition:
+    opacity 0.4s ease-in-out,
+    visibility 0s;
 }
 
 .pop-up.open .pop-up-content {

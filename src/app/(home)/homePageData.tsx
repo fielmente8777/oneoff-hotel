@@ -7,13 +7,13 @@ export const homePageData = {
     thumbNail: "/video/ONE-OFF-GK-MAIN-VIDEO.png",
     // images: [
     //
-    // "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-5.jpg",
-    // "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-2.jpg",
-    // "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-16.png",
-    // "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-1.jpg",
-    // "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-4.jpg",
-    // "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-6.png",
-    // "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-3.jpg",
+    // "https://media.eazotel.com/one-off-hotels/home/img-5.jpg",
+    // "https://media.eazotel.com/one-off-hotels/home/img-2.jpg",
+    // "https://media.eazotel.com/one-off-hotels/home/img-16.png",
+    // "https://media.eazotel.com/one-off-hotels/home/img-1.jpg",
+    // "https://media.eazotel.com/one-off-hotels/home/img-4.jpg",
+    // "https://media.eazotel.com/one-off-hotels/home/img-6.png",
+    // "https://media.eazotel.com/one-off-hotels/home/img-3.jpg",
     // ],
   },
   aboutHomePage: {
@@ -31,7 +31,7 @@ export const homePageData = {
         "ONE OFF The South Delhi Edition is a 13-room design hotel set in the beating heart of Greater Kailash II - where South Delhi's most storied residential lanes meet its most exciting cultural and culinary energy. For the modern traveler who refuses to choose between beauty and belonging, this is your base.",
       src: "/card1.jpg",
       images: [
-        "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-22.png",
+        "https://media.eazotel.com/one-off-hotels/home/img-22.png",
         "/card1.jpg",
       ],
       link: {
@@ -49,7 +49,7 @@ export const homePageData = {
       src: "/gallery.jpg",
       images: [
         "/gallery4.jpg",
-        "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-22.png",
+        "https://media.eazotel.com/one-off-hotels/home/img-22.png",
       ],
       link: {
         label: "EXPLORE HOTELS",
@@ -66,7 +66,7 @@ export const homePageData = {
       src: "/gallery4.jpg",
       images: [
         "/slider1.jpg",
-        "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-21.png",
+        "https://media.eazotel.com/one-off-hotels/home/img-21.png",
       ],
       link: {
         label: "EXPLORE HOTELS",
@@ -150,8 +150,8 @@ export const homePageData = {
       description:
         "Experience timeless charm and modern luxury at our upcoming hotel in Jaipur.",
       images: [
-        "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-11.png",
-        "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-8.png",
+        "https://media.eazotel.com/one-off-hotels/home/img-11.png",
+        "https://media.eazotel.com/one-off-hotels/home/img-8.png",
       ],
     },
     {
@@ -202,20 +202,20 @@ export const homePageData = {
       {
         cafe: [
           {
-            src: "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-17.png",
+            src: "https://media.eazotel.com/one-off-hotels/home/img-17.png",
           },
           {
-            src: "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-15.png",
+            src: "https://media.eazotel.com/one-off-hotels/home/img-15.png",
           },
           {
-            src: "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-18.png",
+            src: "https://media.eazotel.com/one-off-hotels/home/img-18.png",
           },
           {
-            src: "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-20.png",
+            src: "https://media.eazotel.com/one-off-hotels/home/img-20.png",
           },
 
           {
-            src: "https://eazotel-clients-images.s3.ap-south-1.amazonaws.com/one-off-hotels/home/img-19.png",
+            src: "https://media.eazotel.com/one-off-hotels/home/img-19.png",
           },
         ],
       },

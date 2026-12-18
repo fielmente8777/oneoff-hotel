@@ -78,6 +78,8 @@ export default function RootLayout({
           name="p:domain_verify"
           content="143ac45682ac63ebaf178364749edffc"
         />
+        <link rel="preconnect" href="https://media.eazotel.com" />
+        <link rel="dns-prefetch" href="https://media.eazotel.com" />
       </head>
       <body
         className={`${anton.variable} antialiased`}

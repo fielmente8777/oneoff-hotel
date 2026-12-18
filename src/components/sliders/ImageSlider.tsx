@@ -24,7 +24,13 @@ const ImageSlider: React.FC<{ images: string[] }> = ({ images }) => {
         className="w-full"
         renderSlide={(src) => (
           <div className="w-full xl:aspect-[4/4.5] lg:aspect-[4/7] aspect-[4/4.5] relative">
-            <Image src={src} alt="Image" className="object-cover" fill />
+            <Image
+              src={src}
+              alt="Image"
+              className="object-cover"
+              fill
+              sizes="(min-width: 768px) 50vw, 100vw"
+            />
           </div>
         )}
       />

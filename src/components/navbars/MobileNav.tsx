@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { FillDropDownIcon } from "./NavBar";
 import { navBarData } from "./navBarData";
 import { useWebContext } from '../../contextApi/WebContext';
+import { lockScroll, unlockScroll } from "@/utils/scrollLock";
 
 const MobileNav: React.FC = () => {
   const [openDropDown, setOpenDropDown] = useState<number | null>(null);
@@ -14,19 +15,14 @@ const MobileNav: React.FC = () => {
   const { setIsOpenMobileMenu, isOpenMobileMenu } = useWebContext();
 
   useEffect(() => {
-    if (isOpenMobileMenu) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "unset";
-    }
-    return () => {
-      document.body.style.overflow = "unset";
-    };
+    if (!isOpenMobileMenu) return;
+    lockScroll();
+    return unlockScroll;
   }, [isOpenMobileMenu]);
 
   return (
     <div
-      className={`fixed top-0 left-0 w-full h-screen pointer-events-none z-[9999] bg-black/60 transition-all duration-300 ${isOpenMobileMenu ? "translate-x-0" : "-translate-x-full"}`}
+      className={`fixed top-0 left-0 w-full h-screen h-dvh pointer-events-none z-[9999] bg-black/60 transition-transform duration-300 ${isOpenMobileMenu ? "translate-x-0" : "-translate-x-full"}`}
     >
       <div className="w-[80%] h-full relative pointer-events-auto">
         <div className="w-full h-full bg-background py-4 ps-4">

@@ -7,22 +7,28 @@ import { MdClose } from "react-icons/md";
 import { Autoplay } from "swiper/modules";
 import LinkButton from "../buttons/LinkButton";
 import { SwiperCarousel } from "../sliders";
+import { lockScroll, unlockScroll } from "@/utils/scrollLock";
 
 const XperiencesPopUp = () => {
   const { isXperiencePopUpOpen, setIsXperiencePopUpOpen, popUpData } =
     useWebContext();
   useEffect(() => {
-    if (isXperiencePopUpOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "auto";
-    }
-    return () => {
-      document.body.style.overflow = "auto";
+    if (!isXperiencePopUpOpen) return;
+    lockScroll();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setIsXperiencePopUpOpen(false);
     };
-  }, [isXperiencePopUpOpen]);
+    window.addEventListener("keydown", onKey);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      unlockScroll();
+    };
+  }, [isXperiencePopUpOpen, setIsXperiencePopUpOpen]);
   return (
-    <section className={`pop-up ${isXperiencePopUpOpen ? "open" : "close"}`}>
+    <section
+      className={`pop-up ${isXperiencePopUpOpen ? "open" : "close"}`}
+      aria-hidden={!isXperiencePopUpOpen}
+    >
       <div className="pop-up-content w-full  max-w-7xl mx-auto">
         {/* pop up content */}
         <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -75,6 +81,7 @@ const XperiencesPopUp = () => {
                       alt={popUpData?.title}
                       className="object-cover"
                       fill
+                      sizes="(min-width: 768px) 640px, 100vw"
                     />
                   </div>
                 )}

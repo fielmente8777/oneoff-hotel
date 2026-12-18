@@ -10,7 +10,6 @@ import LinkButton from "../buttons/LinkButton";
 import { Container } from "../sectionComponents";
 import MobileNav from "./MobileNav";
 import { navBarData } from "./navBarData";
-import { useEffect, useState } from "react";
 
 const NavBar = () => {
   const { setIsOpenMobileMenu, isOpenMobileMenu } = useWebContext();
@@ -23,24 +22,13 @@ const NavBar = () => {
     "/the-south-delhi-edition/",
   ];
 
-  const [isScrolled, setIsScrolled] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50); // threshold
-    };
-
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-
   if (pathName ? paths.includes(pathName) || pathName.includes("blog") : false)
     return null;
 
   return (
     <>
     <div
-      className={`fixed flex inset-x-0 items-center justify-center top-0 z-50  transition-all ease-in-out duration-300  ${paths.includes(pathName) ? (isScrolled ? "bg-background backdrop-blur-sm" : "bg-transparent") : "bg-background backdrop-blur-sm"}`}
+      className={`fixed flex inset-x-0 items-center justify-center top-0 z-50 bg-background`}
     >
       <header className={`max_screen border-b border-secondary w-full`}>
         <Container>
@@ -150,7 +138,8 @@ const NavBar = () => {
             />
             <div className="max-xl:block hidden">
               <button
-                className={`xl:hidden text-3xl transition-all ease-in-out duration-300 ${isOpenMobileMenu ? "rotate-90" : ""}`}
+                aria-label={isOpenMobileMenu ? "Close menu" : "Open menu"}
+                className={`xl:hidden text-3xl transition-transform ease-in-out duration-300 ${isOpenMobileMenu ? "rotate-90" : ""}`}
                 onClick={() => setIsOpenMobileMenu(!isOpenMobileMenu)}
               >
                 {!isOpenMobileMenu ? <GiHamburgerMenu /> : <MdClose />}

@@ -7,9 +7,17 @@ import { SwiperCarousel } from "@/components/sliders";
 import { useWebContext } from "@/contextApi/WebContext";
 import { BtnNextIcon, BtnPrevIcon } from "@/utils/Icons";
 import Image from "next/image";
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useMemo, useRef } from "react";
 import { Swiper as SwiperType } from "swiper";
 import { EffectFade, Navigation, Pagination } from "swiper/modules";
+
+// Defined once: a new object every render made Swiper rebuild its pagination.
+const pagination = {
+  clickable: true,
+  renderBullet: function (index: number, className: string) {
+    return '<span class="' + className + '">' + (index + 1) + "</span>";
+  },
+};
 
 const BoatTours: React.FC<BoatToursProps> = ({ cards }) => {
   const swiperRef = useRef<SwiperType | null>(null);
@@ -50,9 +58,15 @@ const BoatTours: React.FC<BoatToursProps> = ({ cards }) => {
    * Filter cards using location
    */
 
-  const filteredCards = selectedLocation
-    ? cards.filter((card) => card.location === selectedLocation)
-    : cards;
+  // Memoised: a new array every render re-ran the "move to hash card" effect
+  // below on every render (e.g. opening the pop-up snapped the slider back).
+  const filteredCards = useMemo(
+    () =>
+      selectedLocation
+        ? cards.filter((card) => card.location === selectedLocation)
+        : cards,
+    [cards, selectedLocation]
+  );
 
   /**
    * Move swiper to hash card
@@ -74,13 +88,6 @@ const BoatTours: React.FC<BoatToursProps> = ({ cards }) => {
     }
   }, [filteredCards]);
 
-  const pagination = {
-    clickable: true,
-    renderBullet: function (index: number, className: string) {
-      return '<span class="' + className + '">' + (index + 1) + "</span>";
-    },
-  };
-
   const handleClick = (card: BoatToursProps["cards"][0]) => {
     setIsXperiencePopUpOpen(true);
     setPopUpData(card);
@@ -91,6 +98,7 @@ const BoatTours: React.FC<BoatToursProps> = ({ cards }) => {
       <div className="w-px bg-secondary xl:block hidden absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-full "/>
       <Container className="w-full relative">
         <SwiperCarousel
+          key={selectedLocation || "all"}
           className="w-full"
           data={filteredCards}
           slidesPerView={1}
@@ -120,6 +128,7 @@ const BoatTours: React.FC<BoatToursProps> = ({ cards }) => {
                       src={card.src}
                       alt={card.title}
                       fill
+                      sizes="100vw"
                       className="object-cover"
                     />
                   </div>
@@ -145,6 +154,7 @@ const BoatTours: React.FC<BoatToursProps> = ({ cards }) => {
                     src={card.src}
                     alt={card.title}
                     fill
+                    sizes="(min-width: 768px) 50vw, 100vw"
                     className="object-cover"
                   />
                 </div>
