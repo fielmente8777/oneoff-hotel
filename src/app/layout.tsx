@@ -17,16 +17,16 @@ const anton = Anton({
 });
 
 export const metadata: Metadata = {
-  title: "ONE-OFF Hotels | Design Forward Boutique Hotels in India",
+  title: "ONEOFF Hotels | Design Hotels in Delhi & Varanasi",
   description:
-    "Discover ONE-OFF Hotels—boutique luxury stays designed to be one of a kind, offering immersive cultural experiences across India.",
+    "Design-led hotels in South Delhi and Varanasi, each one of a kind. Book direct with ONEOFF.",
 
   keywords: [
-    "one off hotels",
-    "one-off hospitality",
-    "boutique hotels india",
-    "luxury boutique hotels",
-    "experiential travel india",
+    "ONEOFF Hotels",
+    "ONEOFF hospitality",
+    "design hotels india",
+    "delhi design hotel",
+    "varanasi design hotel",
   ],
 
   alternates: {
@@ -35,27 +35,27 @@ export const metadata: Metadata = {
 
   openGraph: {
     type: "website",
-    title: "ONE-OFF Hotels | Design Forward Boutique Hotels in India",
+    title: "ONEOFF Hotels | Design Hotels in Delhi & Varanasi",
     description:
-      "Bespoke boutique hotels offering culturally rooted luxury stays and experiences across India.",
+      "Design-led hotels in South Delhi and Varanasi, each one of a kind. Book direct with ONEOFF.",
     url: "https://oneoffhotels.com/",
-    siteName: "ONE-OFF Hotels",
+    siteName: "ONEOFF Hotels",
     images: [
       {
-        url: "https://oneoffhotels.com/og-home.jpg",
+        url: "https://oneoffhotels.com/video/ONE-OFF-GK-MAIN-VIDEO.png",
         width: 1200,
         height: 630,
-        alt: "ONE-OFF Hotels",
+        alt: "ONEOFF Hotels",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "ONE-OFF Hotels | Design Forward Boutique Hotels in India",
+    title: "ONEOFF Hotels | Design Hotels in Delhi & Varanasi",
     description:
-      "Explore ONE-OFF Hotels—design-led boutique stays inspired by culture and place.",
-    images: ["https://oneoffhotels.com/og-home.jpg"],
+      "Design-led hotels in South Delhi and Varanasi, each one of a kind. Book direct with ONEOFF.",
+    images: ["https://oneoffhotels.com/video/ONE-OFF-GK-MAIN-VIDEO.png"],
   },
 
   robots: {
@@ -77,6 +77,10 @@ export default function RootLayout({
         <meta
           name="p:domain_verify"
           content="143ac45682ac63ebaf178364749edffc"
+        />
+        <meta
+          name="google-site-verification"
+          content="1tbGiCs0plnO5lUBv0sskMUFSaHxUab6aN66pWD-R-4"
         />
         <link rel="preconnect" href="https://media.eazotel.com" />
         <link rel="dns-prefetch" href="https://media.eazotel.com" />
@@ -109,6 +113,20 @@ export default function RootLayout({
         />
         <Script id="microsoft-clarity" strategy="afterInteractive">
           {`(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zbn8a4qj2f");`}
+        </Script>
+
+        {/* <!-- Google Analytics 4 --> */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-1XWQ5W2T84"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-1XWQ5W2T84');
+          `}
         </Script>
       </body>
     </html>

@@ -30,7 +30,7 @@ const StayAt: React.FC<StayAtProps> = ({
         <div className="flex flex-col xl:gap-14 gap-8">
           <SectionHeading title={title} subTitle={subTitle} />
           <div className="relative w-full aspect-[3/4] md:aspect-[4/5] lg:hidden block">
-            <Image src={src} alt="image" className="" fill />
+            <Image src={src} alt={`${subTitle} — ONEOFF Hotels founder`} className="" fill />
           </div>
           <div className="space-y-4">
             {description.map((item, index) => (
@@ -48,7 +48,7 @@ const StayAt: React.FC<StayAtProps> = ({
           />
         </div>
         <div className="relative w-full aspect-[3/4] md:aspect-[4/5] lg:block hidden">
-          <Image src={src} alt="image" className="object-cover" fill />
+          <Image src={src} alt={`${subTitle} — ONEOFF Hotels founder`} className="object-cover" fill />
         </div>
       </div>
       <div ref={ref} className="absolute bottom-2 md:left-2 right-4">
@@ -57,7 +57,7 @@ const StayAt: React.FC<StayAtProps> = ({
             isInView ? "ball-drop" : ""
           }`}
         >
-          <Image src="/Ten.png" alt="image" className="object-cover" fill />
+          <Image src="/Ten.png" alt="ONEOFF Hotels emblem" className="object-cover" fill />
         </div>
       </div>
     </SectionWithContainer>

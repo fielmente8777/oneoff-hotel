@@ -4,7 +4,7 @@ import { ExperiencePageData } from "../xperiences/experiencePageData";
 export const homePageData = {
   bannerData: {
     videoSrc: "/video/ONE-OFF-GK-MAIN-VIDEO.mp4",
-    thumbNail: "/video/ONE-OFF-GK-MAIN-VIDEO.png",
+    thumbNail: "/video/ONE-OFF-GK-MAIN-VIDEO.webp",
     // images: [
     //
     // "https://media.eazotel.com/one-off-hotels/home/img-5.jpg",
@@ -17,69 +17,69 @@ export const homePageData = {
     // ],
   },
   aboutHomePage: {
-    title: "EXPERIENCE THE",
-    subTitle: "EXTRAORDINARY",
+    title: "ONEOFF HOTELS — EXPERIENCE THE EXTRAORDINARY",
+    subTitle: "DESIGN-LED STAYS",
     description:
-      "In a world of cookie-cutter hotels and predictable stays, ONE OFF dares to be different. We craft spaces that break the mold, designed not just to be seen but to be felt. Every room, and every experience is a one-of-a-kind creation, blending design, comfort, and a deep connection to it's surroundings. Our brand embodies individuality and personalization.Here, your stay is never just a room, it’s a bespoke experience, a mood, a moment.",
+      "In a world of cookie-cutter hotels and predictable stays, ONEOFF dares to be different. We craft spaces that break the mold, designed not just to be seen but to be felt. Every room, and every experience is a one-of-a-kind creation, blending design, comfort, and a deep connection to its surroundings. Our brand embodies individuality and personalization. Here, your stay is never just a room, it’s a bespoke experience, a mood, a moment.",
   },
   locations: [
     {
       title: "Our Hotels",
       location: "DELHI ",
-      subTitle: "THE SOUTH DELHI EDITION",
+      subTitle: "ONEOFF THE SOUTH DELHI EDITION",
       description:
-        "ONE OFF The South Delhi Edition is a 13-room design hotel set in the beating heart of Greater Kailash II - where South Delhi's most storied residential lanes meet its most exciting cultural and culinary energy. For the modern traveler who refuses to choose between beauty and belonging, this is your base.",
+        "ONEOFF THE SOUTH DELHI EDITION is a 13-room design hotel set in the beating heart of Greater Kailash II - where South Delhi's most storied residential lanes meet its most exciting cultural and culinary energy. For the modern traveler who refuses to choose between beauty and belonging, this is your base.",
       src: "/card1.jpg",
       images: [
         "https://media.eazotel.com/one-off-hotels/home/img-22.png",
         "/card1.jpg",
       ],
       link: {
-        label: "EXPLORE HOTELS",
-        href: "/the-south-delhi-edition",
+        label: "EXPLORE HOTEL",
+        href: "/the-south-delhi-edition/",
       },
     },
 
     {
       title: "Our Hotels",
       location: "VARANASI",
-      subTitle: "ONE OFF X ASSI",
+      subTitle: "ONEOFF X ASSI",
       description:
-        "Tucked away in Ravindrapuri’s quiet lanes, ONE OFF X ASSI is an 80-year-old ancestral bungalow, once filled with the laughter of the Koirala family and a childhood refuge for actress Manisha Koirala, now restored. Rooted in Wabi Sabi philosophy, it celebrates natural textures and understated comfort, offering a calm lifestyle amid Varanasi’s vibrant energy.",
+        "Tucked away in Ravindrapuri’s quiet lanes, ONEOFF X ASSI is an 80-year-old ancestral bungalow, once filled with the laughter of the Koirala family and a childhood refuge for actress Manisha Koirala, now restored. Rooted in Wabi Sabi philosophy, it celebrates natural textures and understated comfort, offering a calm lifestyle amid Varanasi’s vibrant energy.",
       src: "/gallery.jpg",
       images: [
         "/gallery4.jpg",
         "https://media.eazotel.com/one-off-hotels/home/img-22.png",
       ],
       link: {
-        label: "EXPLORE HOTELS",
-        href: "/one-off-x",
+        label: "EXPLORE HOTEL",
+        href: "/one-off-x/",
       },
     },
 
     {
       title: "Our Hotels",
       location: "VARANASI",
-      subTitle: "ONE OFF DASHASHWAMEDH",
+      subTitle: "ONEOFF DASHASHWAMEDH",
       description:
-        "ONE OFF Dashashwamedh offers a calm, design-led retreat just steps from the ghats and the spiritual heart of Varanasi. Thoughtfully crafted interiors, modern comforts, and attentive service create a peaceful counterpoint to the city’s vibrant energy. Ideal for conscious travelers, it’s a stay where culture, location, and understated living come together effortlessly.",
+        "ONEOFF DASHASHWAMEDH offers a calm, design-led retreat just steps from the ghats and the spiritual heart of Varanasi. Thoughtfully crafted interiors, modern comforts, and attentive service create a peaceful counterpoint to the city’s vibrant energy. Ideal for conscious travelers, it’s a stay where culture, location, and understated living come together effortlessly.",
       src: "/gallery4.jpg",
       images: [
         "/slider1.jpg",
         "https://media.eazotel.com/one-off-hotels/home/img-21.png",
       ],
       link: {
-        label: "EXPLORE HOTELS",
-        href: "/one-off-dashashwamedh",
+        label: "EXPLORE HOTEL",
+        href: "/one-off-dashashwamedh/",
       },
     },
   ],
   exploreExperienceData: {
     title: "EXPLORE EXPERIENCES",
-    subTitle: "ONE OFF XPERIENCES",
+    subTitle: "ONEOFF XPERIENCES",
     link: {
-      label: "BOOK NOW",
-      href: contacts.bookingCta.oneOffDelhi,
+      label: "ENQUIRE ON WHATSAPP",
+      href: contacts.whatsAppCta.tours,
     },
     cards: [
       // {
@@ -146,34 +146,25 @@ export const homePageData = {
   upcomingHotels: [
     {
       title: "JAIPUR",
-      subTitle: "UPCOMING HOTELS",
+      subTitle: "UPCOMING HOTEL",
       description:
-        "Experience timeless charm and modern luxury at our upcoming hotel in Jaipur.",
+        "Experience timeless charm and modern design at ONEOFF Jaipur, coming soon.",
+      href: "/jaipur/",
       images: [
         "https://media.eazotel.com/one-off-hotels/home/img-11.png",
         "https://media.eazotel.com/one-off-hotels/home/img-8.png",
       ],
     },
     {
-      title: "BANARAS",
-      subTitle: "UPCOMING HOTELS",
+      title: "VARANASI",
+      subTitle: "ONEOFF DOWNTOWN",
       description:
-        "Experience timeless charm and modern luxury at our upcoming hotel in Banaras.",
-      images: [
-        "/home/upcoming-4.jpeg",
-        "/home/upcoming-3.jpeg",
-      ],
-    },
-    {
-      title: "BANARAS",
-      subTitle: "UPCOMING HOTELS",
-      description:
-        "Experience timeless charm and modern luxury at our upcoming hotel in Banaras.",
+        "ONEOFF DOWNTOWN – Varanasi · Opening soon. A new design-led address in the city.",
+      href: "/one-off-downtown/",
       images: [
         "/home/upcoming-1.jpeg",
         "/home/upcoming-2.jpeg",
       ],
-      
     },
   ],
   upcomingCafe: {

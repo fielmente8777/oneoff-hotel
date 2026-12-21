@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { UpcomingHotelsProps } from "../../@types/type";
 import { IoLocationSharp } from "react-icons/io5";
 import { SwiperCarousel } from "../sliders";
@@ -7,6 +8,7 @@ const UpcomingHotelsCard: React.FC<UpcomingHotelsProps["cards"][0]> = ({
   title,
   subTitle,
   description,
+  href,
   images,
 }) => {
   return (
@@ -35,10 +37,10 @@ const UpcomingHotelsCard: React.FC<UpcomingHotelsProps["cards"][0]> = ({
               speed={1000}
               loop={true}
               swiperSlideClassName="relative w-full aspect-[4/3.5]"
-              renderSlide={(image) => (
+              renderSlide={(image, index = 0) => (
                 <Image
                   src={image}
-                  alt="image"
+                  alt={`${subTitle} — ${title} preview ${index + 1}`}
                   fill
                   sizes="100vw"
                   className="object-cover"
@@ -47,11 +49,19 @@ const UpcomingHotelsCard: React.FC<UpcomingHotelsProps["cards"][0]> = ({
             />
           </div>
           <p className="md:text-lg">{description}</p>
+          {href && (
+            <Link
+              href={href}
+              className="w-fit text-sm uppercase tracking-widest text-secondary underline hover:text-primary transition-colors"
+            >
+              Explore {subTitle}
+            </Link>
+          )}
         </div>
         <div className="relative w-full aspect-[4/2.62] max-md:hidden">
           <Image
             src={(images ?? [])[0] || ""}
-            alt="image"
+            alt={`${subTitle} — ${title} exterior preview`}
             fill
             sizes="(min-width: 768px) 50vw, 100vw"
             className="object-cover"
@@ -61,7 +71,7 @@ const UpcomingHotelsCard: React.FC<UpcomingHotelsProps["cards"][0]> = ({
       <div className="w-full relative md:aspect-[4/4.17] aspect-[4/4] max-md:hidden">
         <Image
           src={(images ?? [])[1] || ""}
-          alt="image"
+          alt={`${subTitle} — ${title} interior preview`}
           fill
           sizes="(min-width: 768px) 50vw, 100vw"
           className="object-cover"

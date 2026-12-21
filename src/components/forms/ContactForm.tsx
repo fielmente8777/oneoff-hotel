@@ -106,7 +106,7 @@ const ContactForm = () => {
           email: email,
           name: `${firstName} ${lastName}`,
           phone: `${countryCode}${phone}`,
-          message: `Selected Option: ${hotel}\nMessage: ${message}\naccepted : ${consent ? "yes  I consent to the collection of my data in accordance to One Off Hotel’s privacy policy. " : "no  I consent to the collection of my data in accordance to One Off Hotel’s privacy policy. "}`,
+          message: `Selected Option: ${hotel}\nMessage: ${message}\naccepted : ${consent ? "yes  I consent to the collection of my data in accordance to ONEOFF Hotels’ privacy policy. " : "no  I consent to the collection of my data in accordance to ONEOFF Hotels’ privacy policy. "}`,
           source: "Webform",
           sourceUrl: window.location.href,
         },
@@ -308,7 +308,7 @@ const ContactForm = () => {
         />
         <label className="description1">
           By clicking submit, I consent to the collection of my data in
-          accordance to One Off Hotel’s privacy policy. *
+          accordance to ONEOFF Hotels’ privacy policy. *
         </label>
       </div>
       {consentError && <span className="text-red-500">{consentError}</span>}

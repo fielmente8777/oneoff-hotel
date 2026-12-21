@@ -48,7 +48,7 @@ const Gallery: React.FC<GalleryProps> = ({ images }) => {
             slidesPerView: 3,
           },
         }}
-        renderSlide={(image) => (
+        renderSlide={(image, index = 0) => (
           <div>
             {image.videoSrc && (
               <div className="h-full">
@@ -64,7 +64,7 @@ const Gallery: React.FC<GalleryProps> = ({ images }) => {
             {image.src && (
               <Image
                 src={image.src}
-                alt=""
+                alt={`ONEOFF Hotels culture gallery image ${index + 1}`}
                 fill
                 sizes="(min-width: 1024px) 34vw, (min-width: 768px) 50vw, 100vw"
                 className="w-full h-full object-cover"
@@ -75,7 +75,11 @@ const Gallery: React.FC<GalleryProps> = ({ images }) => {
       />
       <div className="flex justify-between items-center mt-4 gap-4 mx-auto absolute top-1/2 -translate-y-1/2 inset-x-4 z-10">
         {/* button prev */}
-        <button className="button-prev w-14 h-14 flex items-center justify-center bg-white/70 rounded-2xl backdrop-blur-md">
+        <button
+          type="button"
+          aria-label="Previous gallery slide"
+          className="button-prev w-14 h-14 flex items-center justify-center bg-white/70 rounded-2xl backdrop-blur-md"
+        >
           <BtnPrivIcon />
         </button>
         {/* pagination */}
@@ -84,7 +88,11 @@ const Gallery: React.FC<GalleryProps> = ({ images }) => {
           <span className="gallery-total"></span>
         </div> */}
         {/* button next */}
-        <button className="button-next w-14 h-14 flex items-center justify-center bg-white/50 rounded-2xl backdrop-blur-md">
+        <button
+          type="button"
+          aria-label="Next gallery slide"
+          className="button-next w-14 h-14 flex items-center justify-center bg-white/50 rounded-2xl backdrop-blur-md"
+        >
           <BtnNextIcon />
         </button>
       </div>

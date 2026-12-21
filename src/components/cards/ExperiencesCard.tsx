@@ -13,6 +13,19 @@ const YoutubePlayer = dynamic(() => import("../Video/YoutubePlayer"), {
   ),
 });
 
+const getExcerpt = (text?: string) => {
+  if (!text) return "";
+  const trimmed = text.trim();
+  const firstSentenceEnd = trimmed.search(/[.!?]\s/);
+  if (firstSentenceEnd !== -1 && firstSentenceEnd <= 160) {
+    return trimmed.slice(0, firstSentenceEnd + 1);
+  }
+  if (trimmed.length <= 130) return trimmed;
+  const sliced = trimmed.slice(0, 130);
+  const lastSpace = sliced.lastIndexOf(" ");
+  return (lastSpace > 0 ? sliced.slice(0, lastSpace) : sliced) + "...";
+};
+
 const ExperiencesCard: React.FC<ExploreExperienceDataProps["cards"][0]> = ({
   title,
   description,
@@ -57,7 +70,7 @@ const ExperiencesCard: React.FC<ExploreExperienceDataProps["cards"][0]> = ({
               </div>
 
               <p className="absolute left-4 right-4 bottom-4 text-white opacity-0 translate-y-6 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
-                {description?.slice(0, 100)}{" "}
+                {getExcerpt(description)}{" "}
                 <span className="font-semibold">Read More</span>
               </p>
             </div>
@@ -65,7 +78,7 @@ const ExperiencesCard: React.FC<ExploreExperienceDataProps["cards"][0]> = ({
         )}
       </div>
       <p className="text-center xl:hidden block px-4 pt-4">
-        {description?.slice(0, 100) || ""}{" "}
+        {getExcerpt(description)}{" "}
         <span className="text-secondary">Read More</span>
       </p>
     </>

@@ -7,6 +7,7 @@ import { IoLocationSharp } from "react-icons/io5";
 interface UpComingLocationsProps {
   location: string;
   title: string;
+  description?: string;
   link: {
     label: string;
     href: string;
@@ -20,6 +21,7 @@ interface UpComingLocationsProps {
 const UpComingLocations: React.FC<UpComingLocationsProps> = ({
   location,
   title,
+  description,
   link,
   images,
   booking,
@@ -30,33 +32,43 @@ const UpComingLocations: React.FC<UpComingLocationsProps> = ({
         <div className="relative max-w-[360px] aspect-[4/5] w-full">
           <Image
             src={images[0]}
-            alt="image"
+            alt={`${title} — ${location} preview 1`}
             className="object-contain"
             fill
             sizes="(max-width: 400px) 100vw, 400px"
           />
         </div>
-        <div className="max-w-lg mx-auto flex flex-col gap-2 items-center justify-center w-full">
+        <div className="max-w-lg mx-auto flex flex-col gap-4 items-center justify-center w-full">
           <p className="text-lg font-semibold flex items-center justify-center gap-1">
             <span className="text-secondary text-lg">
               <IoLocationSharp />
             </span>
             {location}
           </p>
-          <h2 className="md:text-[4rem] text-[2rem] text-center text-primary font-anton">
+          <h1 className="md:text-[4rem] text-[2rem] text-center text-primary font-anton">
             {title}
-          </h2>
+          </h1>
+          {description && (
+            <p className="text-center md:text-lg text-foreground">
+              {description}
+            </p>
+          )}
 
           {booking && (
             <LinkButton
-              href={booking?.href}
-              label={booking?.label}
+              href={booking.href}
+              target={booking.href.startsWith("http") ? "_blank" : undefined}
+              rel={booking.href.startsWith("http") ? "noopener noreferrer" : undefined}
+              label={booking.label}
               variant="primary"
+              className="mt-4"
             />
           )}
           <Link
             href={link.href}
-            className="font-anton mt-10 md:text-2xl text-lg"
+            target={link.href.startsWith("http") ? "_blank" : undefined}
+            rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
+            className="font-anton mt-6 md:text-2xl text-lg"
           >
             {link.label}
           </Link>
@@ -64,7 +76,7 @@ const UpComingLocations: React.FC<UpComingLocationsProps> = ({
         <div className="relative max-w-[360px] aspect-[4/5] w-full">
           <Image
             src={images[1]}
-            alt="image"
+            alt={`${title} — ${location} preview 2`}
             className="object-contain"
             fill
             sizes="(max-width: 400px) 100vw, 400px"

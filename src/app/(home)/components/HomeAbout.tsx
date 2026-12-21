@@ -8,6 +8,7 @@ interface AboutHomeProps {
   description: string;
   link?: { label: string; href: string };
   wrapperClassName?: string;
+  asH1?: boolean;
 }
 const HomeAbout: React.FC<AboutHomeProps> = ({
   title,
@@ -15,11 +16,12 @@ const HomeAbout: React.FC<AboutHomeProps> = ({
   description,
   link,
   wrapperClassName,
+  asH1 = false,
 }) => {
   return (
     <SectionWithContainer>
       <div className={`${wrapperClassName} mx-auto w-full space-y-6 md:space-y-8`}>
-        <SectionHeading title={title} subTitle={subTitle} textCenter />
+        <SectionHeading title={title} subTitle={subTitle} textCenter asH1={asH1} />
         <p className="md:text-lg text-center ">{description}</p>
         {link && (
           <LinkButton target="_blank" rel="noopener noreferrer" href={link?.href} label={link?.label} className="mx-auto max-lg:w-[90%]! max-lg:h-12!" variant="primary" />

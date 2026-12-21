@@ -14,7 +14,7 @@ export const ExperiencePageData = {
 
     cards: [
       {
-        title:"ONE OFF A KIND",
+        title:"ONEOFF A KIND",
         subtitle:"XPERIENCES",
         description:"Go beyond sightseeing with handcrafted experiences that celebrate local culture, history, and authentic connections. Every moment is thoughtfully curated to make your stay truly one of a kind.",
         images: [
@@ -24,7 +24,7 @@ export const ExperiencePageData = {
         location:"VARANASI",
       },
       {
-        title:"ONE OFF A KIND",
+        title:"ONEOFF A KIND",
         subtitle:"XPERIENCES",
         description:"Go beyond sightseeing with handcrafted experiences that celebrate local culture, history, and authentic connections. Every moment is thoughtfully curated to make your stay truly one of a kind.",
         images: [

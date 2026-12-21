@@ -60,9 +60,9 @@ const BlogContent = ({ blogContent }: BlogContentProps) => {
                   className={`md:space-y-6 space-y-2 ${content.image?.order === "right" ? "order-1" : "order-2"}`}
                 >
                   {title && (
-                    <h1 className="text-secondary md:text-3xl text-2xl font-anton">
+                    <h2 className="text-secondary md:text-3xl text-2xl font-anton">
                       {content.title}
-                    </h1>
+                    </h2>
                   )}
                   <p
                     className={`text-secondary text-lg ${!title && "text-center"}`}
@@ -87,9 +87,9 @@ const BlogContent = ({ blogContent }: BlogContentProps) => {
             {!content?.image && (
               <div className="flex flex-col gap-6">
                 {content?.title && (
-                  <h1 className="text-secondary md:text-3xl font-anton">
+                  <h2 className="text-secondary md:text-3xl font-anton">
                     {content.title}
-                  </h1>
+                  </h2>
                 )}
                 <p
                   className={`text-secondary text-lg ${content?.title ? "text-start" : "text-center"}`}

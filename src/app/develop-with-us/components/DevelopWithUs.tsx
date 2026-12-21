@@ -33,7 +33,12 @@ const DevelopWithUsComponent = ({
             </div> */}
 
             <div className="relative w-full aspect-[4/4.2] custom-shadow">
-              <Image src={src} alt="" className="object-contain" fill />
+              <Image
+                src={src}
+                alt="Develop with ONEOFF Hotels"
+                className="object-contain"
+                fill
+              />
 
               {/* <div className="absolute -right-5 top-12 w-20 h-[95%] bg-secondary -z-10 lg:block hidden" /> */}
             </div>
@@ -53,7 +58,7 @@ const DevelopWithUsComponent = ({
           <div className="md:p-16 py-6">
             <div className="space-y-6">
               <p>
-                Join us for a one-on-one chat with the One Off Hotels team to
+                Join us for a one-on-one chat with the ONEOFF Hotels team to
                 explore your ideas and opportunities.
               </p>
 

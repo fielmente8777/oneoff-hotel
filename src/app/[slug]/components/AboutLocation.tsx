@@ -29,9 +29,9 @@ const AboutLocation: React.FC<AboutLocationProps> = ({
             <span className="text-secondary">{link.icon}</span>
             {link.label}
           </Link>
-          <h2 className="md:text-[4rem] text-[2rem] text-center text-primary font-anton">
+          <h1 className="md:text-[4rem] text-[2rem] text-center text-primary font-anton">
             {title}
-          </h2>
+          </h1>
         </div>
         <div className="space-y-2">
           {tagLine && <p className="md:text-[1.375rem] font-semibold text-lg text-center ">{tagLine}</p>}

@@ -33,7 +33,7 @@ export const Card: React.FC<CardSectionProps["cards"][0]> = ({
       <div className="relative w-full aspect-square">
         <Image
           src={image}
-          alt="image"
+          alt={title}
           className="object-cover"
           fill
           sizes="(max-width: 400px) 100vw, 400px"

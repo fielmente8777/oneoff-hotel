@@ -246,6 +246,7 @@
   font-weight: 700;
   border: 1px solid #fff;
   position: relative;
+  isolation: isolate;
   width: 15rem;
   height: 3rem;
   cursor: pointer;

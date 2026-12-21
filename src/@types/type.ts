@@ -38,6 +38,7 @@ export interface UpcomingHotelsProps {
     title: string;
     subTitle: string;
     description: string;
+    href?: string;
     images: string[];
   }[];
 }

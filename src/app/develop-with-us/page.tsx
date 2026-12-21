@@ -7,12 +7,12 @@ import { DevelopWithUsPageData } from "./developWithUsData";
 
 export const metadata: Metadata = {
   title:
-    "Develop With ONE-OFF Hotels | Boutique Hotel Development & Partnerships",
+    "Develop With ONEOFF Hotels | Design Hotel Development & Partnerships",
   description:
-    "Partner with ONE-OFF Hotels to create design-led boutique hotels focused on individuality, culture, and operational excellence.",
+    "Partner with ONEOFF Hotels to create design-led hotels focused on individuality, culture, and operational excellence.",
 
   keywords: [
-    "boutique hotel development india",
+    "design hotel development india",
     "hotel brand partnerships",
     "hospitality development partners",
     "experiential hotel brand",
@@ -25,17 +25,17 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     title:
-      "Develop With ONE-OFF Hotels | Boutique Hotel Development & Partnerships",
+      "Develop With ONEOFF Hotels | Design Hotel Development & Partnerships",
     description:
-      "Collaborate with ONE-OFF Hotels to build culturally rooted boutique hotels.",
+      "Collaborate with ONEOFF Hotels to build culturally rooted design-led hotels.",
     url: "https://oneoffhotels.com/develop-with-us/",
-    siteName: "ONE-OFF Hotels",
+    siteName: "ONEOFF Hotels",
     images: [
       {
-        url: "https://oneoffhotels.com/og-develop.jpg",
+        url: "https://oneoffhotels.com/develop/Group-89.webp",
         width: 1200,
         height: 630,
-        alt: "Develop With ONE-OFF Hotels",
+        alt: "Develop With ONEOFF Hotels",
       },
     ],
   },
@@ -43,10 +43,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Develop With ONE-OFF Hotels | Boutique Hotel Development & Partnerships",
+      "Develop With ONEOFF Hotels | Design Hotel Development & Partnerships",
     description:
-      "Partner with ONE-OFF Hotels for boutique hospitality development.",
-    images: ["https://oneoffhotels.com/og-develop.jpg"],
+      "Partner with ONEOFF Hotels for design-led hospitality development.",
+    images: ["https://oneoffhotels.com/develop/Group-89.webp"],
   },
 };
 

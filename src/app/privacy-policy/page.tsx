@@ -1,5 +1,13 @@
 
+import type { Metadata } from "next";
 import { contacts } from "@/utils/constant";
+
+export const metadata: Metadata = {
+  title: "Privacy Policy | ONEOFF Hotels",
+  description:
+    "Read how ONEOFF Hotels collects, uses, and protects your personal information.",
+  alternates: { canonical: "https://oneoffhotels.com/privacy-policy/" },
+};
 
 export default function PrivacyPolicyPage() {
   const email = contacts.emails[1];
@@ -11,13 +19,13 @@ export default function PrivacyPolicyPage() {
 
         {/* Page Title */}
         <h1 className="text-3xl font-bold text-primary mb-6 font-anton">
-          Privacy Policy – One-Off Hotels
+          Privacy Policy – ONEOFF Hotels
         </h1>
 
         <div className="space-y-6 leading-relaxed">
 
           <p>
-            Welcome to <strong>One-Off Hotels</strong>. Your privacy matters to us, 
+            Welcome to <strong>ONEOFF Hotels</strong>. Your privacy matters to us, 
             and we are committed to protecting any personal information you share 
             while using our website. By accessing our website, you agree to the terms 
             outlined in this Privacy Policy.
@@ -155,7 +163,7 @@ export default function PrivacyPolicyPage() {
           </p>
 
           <div className="bg-white p-5 rounded-xl border border-primary/20 mt-4">
-            <p className="font-semibold text-primary">One-Off Hotels</p>
+            <p className="font-semibold text-primary">ONEOFF Hotels</p>
             <p>{hotelAddress}</p>
 
             <p className="mt-2">

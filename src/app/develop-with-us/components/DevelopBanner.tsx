@@ -31,7 +31,7 @@ export const DevelopBanner = ({
         <div className="lg:col-span-2 col-span-1 w-full relative aspect-[4/3.5]">
           <Image
             src={svgImg}
-            alt="image"
+            alt="Develop with ONEOFF Hotels illustration"
             className="object-cover"
             fill
             sizes="(max-width: 400px) 100vw, 400px"
@@ -46,7 +46,7 @@ export const DevelopBanner = ({
             isInView ? "ball-drop" : ""
           }`}
         >
-          <Image src="/Ten.png" alt="image" className="object-cover" fill />
+          <Image src="/Ten.png" alt="ONEOFF Hotels emblem" className="object-cover" fill />
         </div>
       </div>
     </SectionWithContainer>

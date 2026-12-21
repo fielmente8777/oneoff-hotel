@@ -14,14 +14,74 @@ import {
   WifiIcon,
 } from "@/utils/Icons";
 import { IoLocationSharp } from "react-icons/io5";
+const varanasiFaqs = [
+  {
+    question: "What are check-in and check-out times?",
+    answer:
+      "Check-in is at 1:00 PM and check-out is at 11:00 AM. Please contact our team for early check-in or late check-out requests.",
+  },
+  {
+    question: "How far is the hotel from Varanasi airport and the railway stations?",
+    answer:
+      "Please message our Varanasi team on WhatsApp for exact driving times and directions from Lal Bahadur Shastri Airport, Varanasi Junction (Cantt), or Banaras station.",
+  },
+  {
+    question: "How far are the nearest ghat and Kashi Vishwanath Temple on foot?",
+    answer:
+      "Distances vary by property — message our team for exact walking routes to the nearest ghat and Kashi Vishwanath Temple.",
+  },
+  {
+    question: "Is there parking, or how close can a car come?",
+    answer:
+      "Access varies across old-city Varanasi lanes. Please reach out before arrival so our team can guide your driver to the nearest drop-off point or parking option.",
+  },
+  {
+    question: "Are pets allowed?",
+    answer:
+      "Yes, we welcome pets. Please inform our team in advance when booking so we can prepare your room comfortably.",
+  },
+  {
+    question: "Do you arrange boat rides, tours and airport pick-ups?",
+    answer:
+      "Yes — explore our curated boat rides, walking tours, and spiritual yatras on ONEOFF XPERIENCES, or contact us to arrange airport transfers.",
+  },
+  {
+    question: "Is there a kitchen or food on site?",
+    answer:
+      "Dining options vary by property (ONEOFF X ASSI apartments include a fully equipped kitchen). Please ask our team for current dining options during your stay.",
+  },
+];
+
 export const locationPageData = [
   {
     slug: "one-off-dashashwamedh",
     metaData: {
-      title:
-        "One Off Dashashwamedh, Varanasi | Boutique Hotel Near Kashi Vishwanath Temple",
+      title: "ONEOFF DASHASHWAMEDH | Near Kashi Vishwanath, Varanasi",
       description:
-        "Stay at One Off Dashashwamedh, a boutique hotel in Varanasi just steps from Kashi Vishwanath Temple and the Ganga ghats. Minimalist rooms, modern comforts, and an unbeatable old-city location.",
+        "Five calm rooms, 2 minutes from Kashi Vishwanath Temple and 5 minutes from the ghats.",
+      ogImage: "/vns/img1.jpg",
+    },
+    hotelSchema: {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      name: "ONEOFF DASHASHWAMEDH",
+      description:
+        "Five calm rooms, 2 minutes from Kashi Vishwanath Temple and 5 minutes from the ghats.",
+      url: "https://oneoffhotels.com/one-off-dashashwamedh/",
+      image: "https://oneoffhotels.com/vns/img1.jpg",
+      telephone: contacts.contactCta.dashashwamedh,
+      checkinTime: "13:00",
+      checkoutTime: "11:00",
+      petsAllowed: true,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: contacts.locationsAddress.dashashwamedh.address,
+        addressLocality: "Varanasi",
+        addressRegion: "Uttar Pradesh",
+        postalCode: "221001",
+        addressCountry: "IN",
+      },
+      hasMap: contacts.locationsAddress.dashashwamedh.link,
     },
 
     bannerData: {
@@ -41,9 +101,9 @@ export const locationPageData = [
     },
 
     aboutLocation: {
-      title: "ONE OFF DASHASHWAMEDH",
+      title: "ONEOFF DASHASHWAMEDH",
       description: [
-        "Stay in the heart of Varanasi at our beautifully designed 5-room boutique hotel, just steps from the Kashi Vishwanath Temple and Ganga ghats. Each room is a cozy, 300 sqft retreat with minimalist interiors, modern comforts, and hotel-style luxury. Enjoy the charm of the old city with everything within walking distance—temples, aartis, boat rides, and more. The perfect blend of aesthetic design, comfort, and location.",
+        "Stay in the heart of Varanasi at our thoughtfully designed 5-room hotel, just steps from the Kashi Vishwanath Temple and Ganga ghats. Each room is a cozy, 300 sqft retreat with minimalist interiors, modern comforts, and hotel-style luxury. Enjoy the charm of the old city with everything within walking distance—temples, aartis, boat rides, and more. The perfect blend of aesthetic design, comfort, and location.",
       ],
       link: {
         label: "VARANASI",
@@ -53,7 +113,7 @@ export const locationPageData = [
     },
 
     rooms: {
-      title: "One Off DASHASHWAMEDH",
+      title: "ONEOFF DASHASHWAMEDH",
       description: [
         "Welcome to our hotel in the spiritual heart of Varanasi—just 2 minutes from Kashi Vishwanath Temple and 5 minutes from the Ganga ghats. Each 300 sqft room offers minimalist design, warm lighting, and handcrafted details for a serene stay amidst the city’s vibrant energy.",
       ],
@@ -63,8 +123,8 @@ export const locationPageData = [
           href: contacts.locationsAddress.dashashwamedh.link,
         },
         {
-          label: "CONTACT: " + contacts.contactCta.varanasi,
-          href: "tel:" + contacts.contactCta.varanasi,
+          label: "CONTACT: " + contacts.contactCta.dashashwamedh,
+          href: "tel:" + contacts.contactCta.dashashwamedh,
         },
         {
           label: "BOOK NOW",
@@ -148,13 +208,36 @@ export const locationPageData = [
       ],
       button: "VIEW MORE",
     },
+    faqs: varanasiFaqs,
   },
   {
     slug: "one-off-x",
     metaData: {
-      title: "One Off X Assi, Varanasi | Boutique Apartments Near Assi Ghat",
+      title: "ONEOFF X ASSI | Apartments near Assi Ghat, Varanasi",
       description:
-        "One Off X Assi offers spacious boutique apartments in Ravindrapuri, Varanasi. Heritage design, Wabi-Sabi aesthetics, modern comforts, and close proximity to Assi Ghat.",
+        "Two-bedroom apartments with kitchens in a restored 80-year-old bungalow in Ravindrapuri, minutes from Assi Ghat.",
+      ogImage: "/vns/assi1.jpg",
+    },
+    hotelSchema: {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      name: "ONEOFF X ASSI",
+      description:
+        "Two-bedroom apartments with kitchens in a restored 80-year-old bungalow in Ravindrapuri, minutes from Assi Ghat.",
+      url: "https://oneoffhotels.com/one-off-x/",
+      image: "https://oneoffhotels.com/vns/assi1.jpg",
+      telephone: contacts.contactCta.xAssi,
+      checkinTime: "13:00",
+      checkoutTime: "11:00",
+      petsAllowed: true,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: contacts.locationsAddress.assiGhat.address,
+        addressLocality: "Varanasi",
+        addressRegion: "Uttar Pradesh",
+        addressCountry: "IN",
+      },
+      hasMap: contacts.locationsAddress.assiGhat.link,
     },
 
     bannerData: {
@@ -166,19 +249,19 @@ export const locationPageData = [
       // ],
       // videoSrc:
       //   "https://media.eazotel.com/one-off-hotels/ONE+OFF+MAIN+FILM/master.m3u8",
-      videoSrc:
-        "https://media.eazotel.com/one-off-hotels/ONE%2BOFF%2BMAIN%2BFILM.mp4",
+      videoSrc: "/video/ONE-OFF-X-ASSI.mp4",
+      thumbNail: "/video/ONE-OFF-X-ASSI.webp",
     },
     petFriendly: {
       image: "/pets/Rectangle-4122.png",
       title: "PET FRIENDLY HOTEL ROOMS",
       description:
-        "Every guest deserves an exceptional stay, including the four-legged ones. Enjoy stylish spaces, thoughtful comforts, and a boutique experience you'll both love.",
+        "Every guest deserves an exceptional stay, including the four-legged ones. Enjoy stylish spaces, thoughtful comforts, and a design-led experience you'll both love.",
     },
     aboutLocation: {
-      title: "ONE OFF X ASSI",
+      title: "ONEOFF X ASSI",
       description: [
-        "ONEOFF X ASSI is a thoughtfully restored 80-year-old ancestral bungalow offering spacious, design-led boutique apartments in Ravindrapuri—Varanasi’s most prestigious and serene residential neighborhood. Rooted in Wabi-Sabi philosophy, the property blends heritage character, handcrafted interiors, and modern comforts, just minutes from Assi Ghat. Ravindrapuri’s wide, tree-lined streets, cultural spaces, yoga centres, bookstores, and celebrated cafés create a calm yet connected setting, allowing guests to experience the spiritual rhythm of Kashi while returning to a quiet, refined sanctuary.",
+        "ONEOFF X ASSI is a thoughtfully restored 80-year-old ancestral bungalow offering spacious, design-led apartments in Ravindrapuri—Varanasi’s most prestigious and serene residential neighborhood. Rooted in Wabi-Sabi philosophy, the property blends heritage character, handcrafted interiors, and modern comforts, just minutes from Assi Ghat. Ravindrapuri’s wide, tree-lined streets, cultural spaces, yoga centres, bookstores, and celebrated cafés create a calm yet connected setting, allowing guests to experience the spiritual rhythm of Kashi while returning to a quiet, refined sanctuary.",
       ],
       link: {
         label: "VARANASI",
@@ -187,9 +270,9 @@ export const locationPageData = [
       },
     },
     rooms: {
-      title: "ONE OFF X ASSI ",
+      title: "ONEOFF X ASSI",
       description: [
-        "Each apartment is a spacious private residence featuring two large bedrooms with premium linens, a sunlit living area with deep seating and handcrafted jute, rattan, and linen details, and en-suite bathrooms fitted with high-quality fixtures and organic, artisanal toiletries. A fully equipped kitchen and dedicated dining space complete the experience, offering the comfort of home elevated by thoughtful, boutique-style luxury.",
+        "Each apartment is a spacious private residence featuring two large bedrooms with premium linens, a sunlit living area with deep seating and handcrafted jute, rattan, and linen details, and en-suite bathrooms fitted with high-quality fixtures and organic, artisanal toiletries. A fully equipped kitchen and dedicated dining space complete the experience, offering the comfort of home elevated by thoughtful design.",
       ],
       links: [
         {
@@ -197,12 +280,12 @@ export const locationPageData = [
           href: contacts.locationsAddress.assiGhat.link,
         },
         {
-          label: "CONTACT: " + contacts.contactCta.varanasi,
-          href: "tel:" + contacts.contactCta.varanasi,
+          label: "CONTACT: " + contacts.contactCta.xAssi,
+          href: "tel:" + contacts.contactCta.xAssi,
         },
         {
           label: "BOOK NOW",
-          href: contacts.bookingCta?.oneOffXAssi,
+          href: contacts.bookingCta.oneOffXAssi,
         },
       ],
       amenities: [""],
@@ -276,14 +359,38 @@ export const locationPageData = [
       ],
       button: "VIEW MORE",
     },
+    faqs: varanasiFaqs,
   },
   {
     slug: "the-south-delhi-edition",
     metaData: {
-      title:
-        "ONE OFF – The South Delhi Edition | Boutique Hotel in Greater Kailash II, New Delhi",
+      title: "ONEOFF THE SOUTH DELHI EDITION | GK II, New Delhi",
       description:
-        "Experience thoughtfully designed stays at ONE OFF – The South Delhi Edition in Greater Kailash II, New Delhi. Boutique rooms, private theatre, pet-friendly hospitality, and modern comforts in the heart of South Delhi.",
+        "A 13-room design hotel in Greater Kailash II with a private theatre, co-working space and pet-friendly rooms.",
+      ogImage: "/the-south-delhi-edition/banner/Rectangle-4079.png",
+    },
+    hotelSchema: {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      name: "ONEOFF THE SOUTH DELHI EDITION",
+      description:
+        "A 13-room design hotel in Greater Kailash II with a private theatre, co-working space and pet-friendly rooms.",
+      url: "https://oneoffhotels.com/the-south-delhi-edition/",
+      image: "https://oneoffhotels.com/the-south-delhi-edition/banner/Rectangle-4079.png",
+      telephone: contacts.contactCta.delhi,
+      checkinTime: "12:00",
+      checkoutTime: "11:00",
+      petsAllowed: true,
+      numberOfRooms: 13,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: contacts.locationsAddress.delhi.address,
+        addressLocality: "New Delhi",
+        addressRegion: "Delhi",
+        postalCode: "110048",
+        addressCountry: "IN",
+      },
+      hasMap: contacts.locationsAddress.delhi.link,
     },
     bannerData: {
       images: [
@@ -300,11 +407,11 @@ export const locationPageData = [
     },
 
     aboutLocation: {
-      title: "THE SOUTH DELHI EDITION",
+      title: "ONEOFF THE SOUTH DELHI EDITION",
       tagLine:
-        "Boutique Hotel in the heart of South Delhi's most coveted address.",
+        "Design hotel in the heart of South Delhi's most coveted address.",
       description: [
-        "Rooted in the soul of Greater Kailash II, The South Delhi Edition is designed for those who know that how your stay shapes how you see a city. Set in a thoughtfully curated space where every room is a considered gesture and every corner carries character, this is not just a hotel - it is an extension of the neighbourhood itself. With individually designed rooms, the property embodies the ONE-OFF ethos of singular spaces and intentional design. From handpicked textiles to locally sourced art, every element reflects the layered, confident personality of South Delhi - cosmopolitan yet rooted, refined yet real.",
+        "Rooted in the soul of Greater Kailash II, The South Delhi Edition is designed for those who know that how you stay shapes how you see a city. Set in a thoughtfully curated space where every room is a considered gesture and every corner carries character, this is not just a hotel - it is an extension of the neighbourhood itself. With individually designed rooms, the property embodies the ONEOFF ethos of singular spaces and intentional design. From handpicked textiles to locally sourced art, every element reflects the layered, confident personality of South Delhi - cosmopolitan yet rooted, refined yet real.",
       ],
       link: {
         label: "DELHI",
@@ -317,7 +424,7 @@ export const locationPageData = [
       title: "DESIGN AS AN EXPERIENCE",
       subTitle: "SLEEP WITH US",
       description: [
-        "The modern traveller deserves more than a place to sleep. ONE OFF - The South Delhi Edition is a space to think, unwind, host, and feel genuinely at home in one of India's most dynamic cities.",
+        "The modern traveller deserves more than a place to sleep. ONEOFF THE SOUTH DELHI EDITION is a space to think, unwind, host, and feel genuinely at home in one of India's most dynamic cities.",
       ],
       links: [
         {
@@ -664,17 +771,47 @@ export const locationPageData = [
     },
   },
   {
+    slug: "one-off-downtown",
+    metaData: {
+      title: "ONEOFF DOWNTOWN | New Hotel in Varanasi",
+      description: "ONEOFF's newest Varanasi address. Opening soon.",
+      ogImage: "/home/upcoming-1.jpeg",
+    },
+    upComingData: {
+      location: "VARANASI",
+      title: "ONEOFF DOWNTOWN",
+      description:
+        "ONEOFF's newest Varanasi address — Opening soon. Final room details, address, and opening date will be updated shortly.",
+      booking: {
+        label: "GET NOTIFIED",
+        href: contacts.bookingCta.downtownEnquiry,
+      },
+      link: {
+        label: "ENQUIRE: " + contacts.contactCta.reservations,
+        href: "tel:" + contacts.contactCta.reservations,
+      },
+      images: ["/home/upcoming-1.jpeg", "/home/upcoming-2.jpeg"],
+    },
+  },
+  {
     slug: "jaipur",
     metaData: {
-      title: "One Off",
-      description: "One Off",
+      title: "ONEOFF Jaipur | Coming Soon",
+      description: "A new ONEOFF hotel is coming to Jaipur.",
+      ogImage: "/upcoming1.png",
     },
     upComingData: {
       location: "JAIPUR",
-      title: "SOMETHING EXCITING IS COMING SOON, STAY TUNED!",
+      title: "ONEOFF JAIPUR — COMING SOON",
+      description:
+        "A new ONEOFF design-led stay is coming to Jaipur. Register your interest below to be the first to know when bookings open.",
+      booking: {
+        label: "GET NOTIFIED",
+        href: contacts.bookingCta.jaipurEnquiry,
+      },
       link: {
-        label: "FOR RESERVATIONS: " + contacts.phoneNumbers[0],
-        href: "tel:" + contacts.phoneNumbers[0],
+        label: "ENQUIRE: " + contacts.contactCta.reservations,
+        href: "tel:" + contacts.contactCta.reservations,
       },
       images: ["/upcoming1.png", "/upcoming2.png"],
     },

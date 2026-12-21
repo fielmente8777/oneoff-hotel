@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import { contacts } from "@/utils/constant";
+
+export const metadata: Metadata = {
+  title: "Terms & Conditions | ONEOFF Hotels",
+  description:
+    "Review the terms and conditions for using the ONEOFF Hotels website and making reservations.",
+  alternates: { canonical: "https://oneoffhotels.com/terms-and-conditions/" },
+};
 
 export default function TermsAndConditionsPage() {
   const email = contacts.emails[1];
@@ -10,13 +18,13 @@ export default function TermsAndConditionsPage() {
 
         {/* Page Title */}
         <h1 className="text-3xl font-bold text-primary mb-6 font-anton">
-          Terms & Conditions – One-Off Hotels
+          Terms & Conditions – ONEOFF Hotels
         </h1>
 
         <div className="space-y-6 leading-relaxed">
 
           <p>
-            Welcome to <strong>One-Off Hotels</strong>. By accessing or using our
+            Welcome to <strong>ONEOFF Hotels</strong>. By accessing or using our
             website (www.oneoffhotels.com), you agree to these Terms and Conditions.
             If you do not accept any part of these terms, please discontinue using
             the site.
@@ -104,7 +112,7 @@ export default function TermsAndConditionsPage() {
           </h2>
           <p>
             Promotional offers may include specific terms, restrictions, and
-            limited-time validity. One-Off Hotels reserves the right to modify or
+            limited-time validity. ONEOFF Hotels reserves the right to modify or
             withdraw promotions at any time.
           </p>
 
@@ -122,7 +130,7 @@ export default function TermsAndConditionsPage() {
           </h2>
           <p>
             All website content—including text, images, logos, designs, and branding—
-            is owned by One-Off Hotels or its licensors. You may not copy, republish,
+            is owned by ONEOFF Hotels or its licensors. You may not copy, republish,
             sell, or distribute content without authorization.
           </p>
 
@@ -150,7 +158,7 @@ export default function TermsAndConditionsPage() {
             11. Third-Party Websites
           </h2>
           <p>
-            We may provide links to external websites. One-Off Hotels is not
+            We may provide links to external websites. ONEOFF Hotels is not
             responsible for third-party content, reliability, or privacy practices.
           </p>
 
@@ -188,7 +196,7 @@ export default function TermsAndConditionsPage() {
           </h2>
 
           <div className="bg-white p-5 rounded-xl border border-primary/20 mt-4">
-            <p className="font-semibold text-primary">One-Off Hotels</p>
+            <p className="font-semibold text-primary">ONEOFF Hotels</p>
             <p>{hotelAddress}</p>
 
             <p className="mt-2">

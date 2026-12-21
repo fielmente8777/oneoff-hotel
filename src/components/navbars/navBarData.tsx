@@ -13,21 +13,25 @@ export const navBarData: NavLinksProps[] = [
       },
       {
         location: "Varanasi",
-        label: "One Off Dashashwamedh",
+        label: "ONEOFF DASHASHWAMEDH",
         href: "/one-off-dashashwamedh/",
         sub: "A serene design-led retreat steps from Varanasi's iconic ghats.",
       },
       {
-        label: "One Off X",
+        label: "ONEOFF X ASSI",
         href: "/one-off-x/",
         sub: "A restored ancestral bungalow inspired by Wabi Sabi living.",
       },
-
       {
         location: "Upcoming",
-        label: "Jaipur (Upcoming)",
+        label: "ONEOFF DOWNTOWN (Opening soon)",
+        href: "/one-off-downtown/",
+        sub: "ONEOFF's newest Varanasi address, opening soon.",
+      },
+      {
+        label: "ONEOFF Jaipur (Coming soon)",
         href: "/jaipur/",
-        sub: "An upcoming minimalist stay inspired by the Pink City’s heritage",
+        sub: "An upcoming minimalist stay inspired by the Pink City’s heritage.",
       },
     ],
   },

@@ -58,11 +58,13 @@ const XperiencesPopUp = () => {
             </div>
             <div className="w-full h-[1px] bg-[#9C533E] my-1" />
             <LinkButton
-              href={"/contact-us"}
-              label={"contact us"}
+              href={`https://wa.me/917753042847?text=${encodeURIComponent(`I'd like to book the ${popUpData?.title || "ONEOFF XPERIENCES tour"} on [date]`)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              label="Enquire on WhatsApp"
               variant="primary"
               onClick={() => setIsXperiencePopUpOpen(false)}
-              className="md:tracking-wider max-lg:w-[50%]! max-lg:h-12!"
+              className="md:tracking-wider lg:!w-[18.5rem] max-lg:!w-[75%] max-lg:!h-12"
             />
           </div>
           {popUpData?.images && (

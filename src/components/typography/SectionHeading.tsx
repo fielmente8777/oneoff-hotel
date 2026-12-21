@@ -12,6 +12,7 @@ interface SectionHeadingDescProps {
   titleClassName?: string;
   subTitleClassName?: string;
   line?: boolean;
+  asH1?: boolean;
 }
 
 const SectionHeading: React.FC<SectionHeadingDescProps> = ({
@@ -26,12 +27,13 @@ const SectionHeading: React.FC<SectionHeadingDescProps> = ({
   titleClassName = "",
   subTitleClassName = "",
   line = false,
+  asH1 = false,
 }) => {
   return (
     <div className={`flex flex-col w-full ${wrapperClassName}`}>
       {title && (
         <Headings
-          level={2}
+          level={asH1 ? 1 : 2}
           className={`${titleClassName} ${mdTextCenter ? "md:text-center" : ""} ${textCenter ? "text-center mx-auto" : ""} ${smTextCenter ? "max-md:text-center" : ""} ${titleColor ? `text-${titleColor}` : "text-tertiary"}  text-lg `}
           heading={title}
         />

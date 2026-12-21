@@ -5,15 +5,19 @@ export const contacts = {
   ],
   locationsAddress: {
     delhi: {
+      name: "ONEOFF THE SOUTH DELHI EDITION",
       address: "E-574, Greater Kailash II, New Delhi - 110048",
       link: "https://maps.app.goo.gl/hHhrw43xmbfPhzsC6",
     },
     assiGhat: {
+      name: "ONEOFF X ASSI",
       address:
-        "Ravindrapuri Colony B-1/84-P Ravindrapuri Extention, Opposite Bankati Hanuman Ji Temple, Varanasi",
+        "B-1/84-P, Ravindrapuri Extension, opposite Bankati Hanuman Ji Temple, Varanasi",
       link: "https://maps.app.goo.gl/FgD9MJPbjd9bpYT67",
     },
     dashashwamedh: {
+      name: "ONEOFF DASHASHWAMEDH",
+      // TODO: Confirm final address with ONEOFF (Google lists: D-38/26-1, Bhansphtak Rd, near Hotel Shri Ram International, Bans Phatak, Chowk Godowlia)
       address:
         "D-38/26-1NM, Hauz Katora, Varanasi, Next to Baba Thandai, Gadoliya, Varanasi - 221001",
       link: "https://maps.app.goo.gl/iJq98ec8oR4Cbg2X6",
@@ -24,10 +28,18 @@ export const contacts = {
     "+91 92898 92779",
     "+91 99183 70278",
     "+91 77530 42847",
+    "+91 91199 50776",
     "+91 98676 03699",
+  ],
+  labelledPhones: [
+    { label: "Reservations", number: "+91 99183 70278" },
+    { label: "South Delhi", number: "+91 92898 92779" },
+    { label: "X Assi", number: "+91 91199 50776" },
+    { label: "Dashashwamedh", number: "+91 77530 42847" },
   ],
   emails: ["reservations@oneoffhotels.com", "bookings@oneoffhotels.com"],
   socialMediaUrls: {
+    // TODO: Update Facebook to https://www.facebook.com/oneoffhotels once username is set, and replace pin.it short link with full Pinterest profile URL
     facebook: "https://www.facebook.com/people/Oneoff-Hotels/61582249198787/",
     instagram:
       "https://www.instagram.com/oneoffhotels?igsh=MTZ6aGp6c2NhYTd0YQ%3D%3D&utm_source=qr",
@@ -41,20 +53,71 @@ export const contacts = {
     location: "Dhaka",
   },
   bookingCta: {
+    // Interim WhatsApp links until ONEOFF confirms letsbook.me / direct engine setup for Varanasi properties
     oneOffDashashwamedh:
-      "https://www.booking.com/hotel/in/one-off-dashashwamedh.en-gb.html?aid=311984&label=one-off-dashashwamedh-YB5WA4PAV%2AuB7jb%2AkzpdJQSM749430019360%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-2448404997761%3Alp9196528%3Ali%3Adem%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YbSsBl3MCvHsD8UKUHIRFxY-Share-bVCdXlM%401767172723&sid=cefa84f70cd5c8c1546dc4771a0b3e8d&dest_id=-2114217&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1767176605&srpvid=edb72fcaddf7e135990d8b52fc1d9371&type=total&ucfs=1&",
+      "https://wa.me/917753042847?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20DASHASHWAMEDH.",
     oneOffXAssi:
-      "https://www.booking.com/hotel/in/oneoff-x-assi.en-gb.html?label=gen173nr-10CAsobEINb25lb2ZmLXgtYXNzaUgzWARobIgBAZgBM7gBB8gBDdgBA-gBAfgBAYgCAagCAbgC35z1ygbAAgHSAiQ0ZGRhYWVlYS0yYzFkLTRiMTItYjUwNy0xZWVmNDVlOTYwNDHYAgHgAgE&sid=e4cc5aa617717cc9a945be3bc89e20d0&dist=0&group_adults=2&keep_landing=1&sb_price_type=total&type=total&lang=en-gb&soz=1&lang_changed=1",
-    oneOffDelhi:
-      "https://letsbook.me/booking/oneoffthesouthdelhiedition?checkin=2026-05-26&checkout=2026-05-27&adults=2&children=0",
+      "https://wa.me/919119950776?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20X%20ASSI.",
+    oneOffDelhi: "https://letsbook.me/booking/oneoffthesouthdelhiedition",
+    downtownEnquiry:
+      "https://wa.me/919918370278?text=Hi%2C%20please%20notify%20me%20when%20ONEOFF%20DOWNTOWN%20opens.",
+    jaipurEnquiry:
+      "https://wa.me/919918370278?text=Hi%2C%20please%20notify%20me%20when%20ONEOFF%20Jaipur%20opens.",
+    toursEnquiry:
+      "https://wa.me/917753042847?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20ONEOFF%20XPERIENCES%20tours.",
   },
+  bookableProperties: [
+    {
+      name: "ONEOFF THE SOUTH DELHI EDITION",
+      city: "New Delhi",
+      slug: "oneoffthesouthdelhiedition",
+      pageHref: "/the-south-delhi-edition/",
+      bookingType: "engine" as const,
+      bookingHref: "https://letsbook.me/booking/oneoffthesouthdelhiedition",
+      ctaLabel: "Book direct",
+    },
+    {
+      name: "ONEOFF X ASSI",
+      city: "Varanasi",
+      slug: "one-off-x",
+      pageHref: "/one-off-x/",
+      bookingType: "whatsapp" as const,
+      whatsappNumber: "919119950776",
+      bookingHref:
+        "https://wa.me/919119950776?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20X%20ASSI.",
+      ctaLabel: "Book on WhatsApp",
+    },
+    {
+      name: "ONEOFF DASHASHWAMEDH",
+      city: "Varanasi",
+      slug: "one-off-dashashwamedh",
+      pageHref: "/one-off-dashashwamedh/",
+      bookingType: "whatsapp" as const,
+      whatsappNumber: "917753042847",
+      bookingHref:
+        "https://wa.me/917753042847?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20DASHASHWAMEDH.",
+      ctaLabel: "Book on WhatsApp",
+    },
+  ],
   contactCta: {
-    delhi: "+91  92898 92779",
+    reservations: "+91 99183 70278",
+    delhi: "+91 92898 92779",
+    xAssi: "+91 91199 50776",
+    dashashwamedh: "+91 77530 42847",
     varanasi: "+91 77530 42847",
   },
   whatsAppCta: {
+    // Central reservations line (same number as Instagram bio +91 99183 70278)
+    // TODO: Replace with Instagram bio wa.me short link if different
+    reservations: "https://wa.me/919918370278",
     delhi: "https://wa.me/message/G2JQBLWQB52KC1",
+    xAssi:
+      "https://wa.me/919119950776?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20X%20ASSI.",
+    dashashwamedh:
+      "https://wa.me/917753042847?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20DASHASHWAMEDH.",
     varanasi: "https://wa.me/message/OGSNGP4SG3LDE1",
+    tours:
+      "https://wa.me/917753042847?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20ONEOFF%20XPERIENCES%20tours.",
   },
 };
 

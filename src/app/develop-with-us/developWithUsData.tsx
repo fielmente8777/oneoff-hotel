@@ -2,10 +2,10 @@ import { contacts } from "@/utils/constant";
 
 export const DevelopWithUsPageData = {
   bannerData: {
-    title: "ONE OFF HOTELS",
+    title: "ONEOFF HOTELS",
     subTitle: "DEVELOP WITH US",
     description:
-      "From boutique hotels to undeveloped properties, One Off Hotels offers a partnership that transforms your vision into a distinctive hospitality experience driven by creativity and individuality.",
+      "From design-led hotels to undeveloped properties, ONEOFF Hotels offers a partnership that transforms your vision into a distinctive hospitality experience driven by creativity and individuality.",
     svgImg: "/develop-with-us/Vector.png",
     images: [
       // "https://media.eazotel.com/one-off-hotels/develop/img-5.jpg",
@@ -32,14 +32,14 @@ export const DevelopWithUsPageData = {
       "https://media.eazotel.com/one-off-hotels/develop/img-3.jpg",
     ],
     description:
-      "From boutique hotels and guesthouses to undeveloped properties, One Off Hotels offers a partnership that transforms your vision into a distinctive hospitality experience driven by creativity and individuality.",
+      "From design-led hotels and guesthouses to undeveloped properties, ONEOFF Hotels offers a partnership that transforms your vision into a distinctive hospitality experience driven by creativity and individuality.",
   },
 
   whyDevelopWithUs: {
     title: "TRANSFORM SPACES INTO EXPERIENCES!",
     subTitle: "WHY DEVELOP WITH US?",
     description:
-      "Partnering with ONE OFF Hotels means aligning with a brand that dares to redefine hospitality. We believe in creating spaces that inspire, connect, and leave a lasting impression. As a hotel brand driven by design, individuality, and meaningful experiences, we bring a distinctive identity and proven operational expertise to every collaboration. With ONE OFF Hotels, you don’t just partner with a brand, you join a movement that turns ordinary stays into extraordinary stories.",
+      "Partnering with ONEOFF Hotels means aligning with a brand that dares to redefine hospitality. We believe in creating spaces that inspire, connect, and leave a lasting impression. As a hotel brand driven by design, individuality, and meaningful experiences, we bring a distinctive identity and proven operational expertise to every collaboration. With ONEOFF Hotels, you don’t just partner with a brand, you join a movement that turns ordinary stays into extraordinary stories.",
     link: {
       label: "CONTACT: " + contacts.phoneNumbers[3],
       href: "tel:" + contacts.phoneNumbers[3],
@@ -87,8 +87,8 @@ export const DevelopWithUsPageData = {
     title: "TRANSFORM SPACES INTO EXPERIENCES!",
     subTitle: "WHY DEVELOP WITH US ?",
     description: [
-      "Partnering with ONE OFF Hotels means aligning with a brand that dares to redefine hospitality. We believe in creating spaces that inspire, connect, and leave a lasting impression. As a hotel brand driven by design, individuality, and meaningful experiences, we bring a distinctive identity and proven operational expertise to every collaboration. With ONE OFF Hotels, you don’t just partner with a brand—you join a movement that turns ordinary stays into extraordinary stories.",
-      "Join us for a one-on-one chat with the One Off Hotels team to explore your ideas and opportunities.",
+      "Partnering with ONEOFF Hotels means aligning with a brand that dares to redefine hospitality. We believe in creating spaces that inspire, connect, and leave a lasting impression. As a hotel brand driven by design, individuality, and meaningful experiences, we bring a distinctive identity and proven operational expertise to every collaboration. With ONEOFF Hotels, you don’t just partner with a brand—you join a movement that turns ordinary stays into extraordinary stories.",
+      "Join us for a one-on-one chat with the ONEOFF Hotels team to explore your ideas and opportunities.",
     ],
     src: "/develop/Group-89.webp",
     link: {

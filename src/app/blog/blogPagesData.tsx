@@ -2,8 +2,8 @@ export const locationPageData = [
   {
     slug: "beginners-guide-to-varanasi-what-to-see-do-and-where-to-stay",
     metaData: {
-      title: "One Off Dashashwamedh",
-      description: "One Off Dashashwamedh",
+      title: "ONEOFF DASHASHWAMEDH",
+      description: "ONEOFF DASHASHWAMEDH",
     },
     bannerData: {
       images: ["/blogs/BlogBanner2.png"],
@@ -54,9 +54,9 @@ export const locationPageData = [
             "Select precise flavours at Kashi Chaat Bhandar, where fresh papdi chaat balances crisp textures with yogurt and tamarind notes from hygienic, bustling stalls. Complement with thandai from Baba Thandai and malaiyo's airy sweetness; prioritise hot preparations and bottled water for digestive peace.​​",
         },
         {
-          title: "STAY AT ONE-OFF",
+          title: "STAY AT ONEOFF",
           description:
-            "Choose One-Off Dashashwamedh for thoughtfully designed rooms near the ghats—air-conditioned sanctuaries with workspaces, WiFi, and private baths that harmonise comfort with location. Their curated boat tours, walking paths, and spiritual yatras provide structured access to Varanasi's essence, ideal for discerning travellers.​​​",
+            "Choose ONEOFF DASHASHWAMEDH for thoughtfully designed rooms near the ghats—air-conditioned sanctuaries with workspaces, WiFi, and private baths that harmonise comfort with location. Their curated boat tours, walking paths, and spiritual yatras provide structured access to Varanasi's essence, ideal for discerning travellers.",
           image: {
             src: "/blogs/Blog1img3.jpg",
             alt: "Blog Banner",

@@ -8,16 +8,16 @@ import CardSection from "./components/CardSection";
 
 export const metadata: Metadata = {
   title:
-    "ONE-OFF Hotels Culture | One-of-a-Kind Stays Inspired by Place & Purpose",
+    "ONEOFF Hotels Culture | One-of-a-Kind Stays Inspired by Place & Purpose",
   description:
-    "Discover the culture behind ONE-OFF Hotels—design-led boutique stays inspired by individuality, sustainability, and the Wabi-Sabi philosophy.",
+    "Discover the culture behind ONEOFF Hotels—design-led stays inspired by individuality, sustainability, and the Wabi-Sabi philosophy.",
 
   keywords: [
-    "one off hotels culture",
-    "boutique hotel culture",
+    "ONEOFF Hotels culture",
+    "design hotel culture",
     "experiential hospitality india",
     "wabi sabi hotels",
-    "sustainable boutique hotels",
+    "sustainable design hotels",
   ],
 
   alternates: {
@@ -27,17 +27,17 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     title:
-      "ONE-OFF Hotels Culture | One-of-a-Kind Stays Inspired by Place & Purpose",
+      "ONEOFF Hotels Culture | One-of-a-Kind Stays Inspired by Place & Purpose",
     description:
-      "Explore the philosophy and culture behind ONE-OFF Hotels’ unique boutique hospitality.",
+      "Explore the philosophy and culture behind ONEOFF Hotels’ unique design-led hospitality.",
     url: "https://oneoffhotels.com/culture/",
-    siteName: "ONE-OFF Hotels",
+    siteName: "ONEOFF Hotels",
     images: [
       {
-        url: "https://oneoffhotels.com/og-culture.jpg",
+        url: "https://oneoffhotels.com/about-us/curated-destinations.png",
         width: 1200,
         height: 630,
-        alt: "ONE-OFF Hotels Culture",
+        alt: "ONEOFF Hotels Culture",
       },
     ],
   },
@@ -45,10 +45,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "ONE-OFF Hotels Culture | One-of-a-Kind Stays Inspired by Place & Purpose",
+      "ONEOFF Hotels Culture | One-of-a-Kind Stays Inspired by Place & Purpose",
     description:
-      "Discover the culture, philosophy, and design principles behind ONE-OFF Hotels.",
-    images: ["https://oneoffhotels.com/og-culture.jpg"],
+      "Discover the culture, philosophy, and design principles behind ONEOFF Hotels.",
+    images: ["https://oneoffhotels.com/about-us/curated-destinations.png"],
   },
 };
 
@@ -61,6 +61,7 @@ export default function AboutUs() {
       <HomeAbout
         {...aboutPageData.aboutStayPage}
         wrapperClassName="max-w-4xl"
+        asH1
       />
       <CardSection {...aboutPageData.destination} />
       <StayAt {...aboutPageData.stayAt} />

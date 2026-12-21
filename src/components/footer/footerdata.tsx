@@ -79,9 +79,11 @@ export const footerData: FooterDataProps = {
     {
       title: "our hotels",
       links: [
-        { label: "The South Delhi Edition", href: "/the-south-delhi-edition/" },
-        { label: "One Off X Assi", href: "/one-off-x/" },
-        { label: "One Off Dashashwamedh", href: "/one-off-dashashwamedh/" },
+        { label: "ONEOFF The South Delhi Edition", href: "/the-south-delhi-edition/" },
+        { label: "ONEOFF X Assi", href: "/one-off-x/" },
+        { label: "ONEOFF Dashashwamedh", href: "/one-off-dashashwamedh/" },
+        { label: "ONEOFF Downtown (Opening soon)", href: "/one-off-downtown/" },
+        { label: "ONEOFF Jaipur (Coming soon)", href: "/jaipur/" },
       ],
     },
     {

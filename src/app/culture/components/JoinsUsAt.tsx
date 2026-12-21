@@ -21,7 +21,7 @@ const JoinsUsAt: React.FC<JoinsUsAtProps> = ({
   return (
     <Section defaultPadding={false}>
       <div className="relative w-full lg:aspect-[4/1.8] aspect-square">
-        <Image src={src} alt="image" className="object-cover" fill />
+        <Image src={src} alt={title} className="object-cover" fill />
         <div className="absolute inset-0 z-10 flex items-center justify-center">
           <Container>
             <div className="flex flex-col items-center gap-6">

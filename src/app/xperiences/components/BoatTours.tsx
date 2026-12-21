@@ -1,6 +1,7 @@
 "use client";
 
 import { BoatToursProps } from "@/@types/type";
+import LinkButton from "@/components/buttons/LinkButton";
 import { ArrowUpRight } from "@/components/navbars/NavBar";
 import { Container, Section } from "@/components/sectionComponents";
 import { SwiperCarousel } from "@/components/sliders";
@@ -139,13 +140,24 @@ const BoatTours: React.FC<BoatToursProps> = ({ cards }) => {
                   <p key={index}>{item}</p>
                 ))}
 
-                <button
-                  onClick={() => handleClick(card)}
-                  className="text-secondary flex items-center gap-1 underline md:mt-12"
-                >
-                  KNOW MORE
-                  <ArrowUpRight />
-                </button>
+                <div className="flex flex-wrap items-center gap-6 md:mt-12">
+                  <LinkButton
+                    href={`https://wa.me/917753042847?text=${encodeURIComponent(`I'd like to book the ${card.title} on [date]`)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    label="Enquire on WhatsApp"
+                    variant="primary"
+                    className="!w-[18.5rem] !h-12"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => handleClick(card)}
+                    className="text-secondary flex items-center gap-1 underline"
+                  >
+                    KNOW MORE
+                    <ArrowUpRight />
+                  </button>
+                </div>
               </div>
 
               {card.src && (
@@ -164,11 +176,19 @@ const BoatTours: React.FC<BoatToursProps> = ({ cards }) => {
         />
 
         <div className="absolute z-10 bottom-2 md:bottom-10 left-[40%] flex items-center gap-4">
-          <button className="button-prev w-10 aspect-square rounded-full bg-white flex items-center justify-center">
+          <button
+            type="button"
+            aria-label="Previous experience"
+            className="button-prev w-10 aspect-square rounded-full bg-white flex items-center justify-center"
+          >
             <BtnPrevIcon />
           </button>
 
-          <button className="button-next w-10 aspect-square rounded-full bg-white flex items-center justify-center">
+          <button
+            type="button"
+            aria-label="Next experience"
+            className="button-next w-10 aspect-square rounded-full bg-white flex items-center justify-center"
+          >
             <BtnNextIcon />
           </button>
         </div>

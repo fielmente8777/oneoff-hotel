@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import { contacts } from "@/utils/constant";
+
+export const metadata: Metadata = {
+  title: "Cancellation Policy | ONEOFF Hotels",
+  description:
+    "Learn about ONEOFF Hotels' cancellation windows, charges, and refund timelines.",
+  alternates: { canonical: "https://oneoffhotels.com/cancellation-policy/" },
+};
 
 export default function CancellationPolicyPage() {
   const email = contacts.emails[1];
@@ -10,7 +18,7 @@ export default function CancellationPolicyPage() {
 
         {/* Page Title */}
         <h1 className="text-3xl font-bold text-primary mb-6 font-anton">
-          Cancellation & Refund Policy – One-Off Hotels
+          Cancellation & Refund Policy – ONEOFF Hotels
         </h1>
 
         <div className="space-y-6 leading-relaxed">
@@ -21,8 +29,7 @@ export default function CancellationPolicyPage() {
           </h2>
 
           <p>
-            We understand that plans may change. To support our guests, One-Off
-            Hotels follows a clear, fair, and transparent cancellation policy.
+            We understand that plans may change. To support our guests, ONEOFF Hotels follows a clear, fair, and transparent cancellation policy.
           </p>
 
           <h3 className="text-xl font-semibold text-secondary mt-4">
@@ -145,7 +152,7 @@ export default function CancellationPolicyPage() {
           </h2>
 
           <div className="bg-white p-5 rounded-xl border border-primary/20 mt-4">
-            <p className="font-semibold text-primary">One-Off Hotels</p>
+            <p className="font-semibold text-primary">ONEOFF Hotels</p>
             <p>{hotelAddress}</p>
 
             <p className="mt-2">

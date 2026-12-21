@@ -36,15 +36,28 @@ export default function LazyLoadedVideo({ src, poster }: LazyLoadedVideoProps) {
 
   return (
     <div className="relative w-full h-full">
-      <SEOVideo
-        ref={videoRef}
-        src={src}
-        autoPlay
-        loop
-        controls={false}
-        poster={poster}
-        muted={isMuted}
-      />
+      {poster && (
+        <Image
+          src={poster}
+          alt="ONEOFF Hotels hero"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover"
+        />
+      )}
+      <div className="relative w-full h-full">
+        <SEOVideo
+          ref={videoRef}
+          src={src}
+          autoPlay
+          loop
+          controls={false}
+          poster={poster}
+          muted={isMuted}
+          preload="metadata"
+        />
+      </div>
 
       <button
         type="button"

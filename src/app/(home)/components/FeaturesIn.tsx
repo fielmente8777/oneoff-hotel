@@ -8,22 +8,17 @@ const FeaturesIn = () => {
     {
       logo: "/hospemag.png",
       link: "https://www.hospemag.me/features/aditya-samadhiya-oneoff-hotels",
-      title: "Hospemag",
-    },
-    {
-      logo: "/The-Best-List.png",
-      link: "https://www.instagram.com/p/DYUo7R6mM6y/?igsh=MW9xYzFxMGxqbHh0aw%3D%3D",
-      title: "Instagram",
+      title: "Hospemag Magazine",
     },
     {
       logo: "/nod.png",
       link: "https://thenodmag.com/content/room-rot-india-villas-hotels-airbnb-gen-z-travel-trends",
-      title: "Nod Magazine",
+      title: "The Nod Mag",
     },
   ];
   return (
     <SectionWithContainer>
-      <div className="grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 items-center gap-8 max-w-6xl mx-auto w-full">
+      <div className="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 items-center gap-8 max-w-5xl mx-auto w-full">
         <div className="">
           <SectionHeading
             subTitle="Featured In"

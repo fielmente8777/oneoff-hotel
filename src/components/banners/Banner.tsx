@@ -126,7 +126,14 @@ const Banner: FC<BannerProps> = ({
       ) : /* ✅ Case 3: Only Single Image */
       hasSingleImage ? (
         <div className="w-full relative aspect-[4/2]">
-          <Image src={images[0]} alt="image" fill className="object-cover" />
+          <Image
+            src={images[0]}
+            alt={title || "ONEOFF Hotels banner"}
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+          />
 
           <div className="absolute top-0 left-0 w-full z-10">
             <NavBar2 />
@@ -144,9 +151,16 @@ const Banner: FC<BannerProps> = ({
             autoplay={{ delay: 3000 }}
             speed={2500}
             className="w-full"
-            renderSlide={(image) => (
+            renderSlide={(image, index = 0) => (
               <div className="w-full lg:aspect-auto lg:h-dvh relative md:aspect-[4/3] aspect-square">
-                <Image src={image} alt="image" fill className="object-cover" />
+                <Image
+                  src={image}
+                  alt={title ? `${title} gallery ${index + 1}` : `ONEOFF Hotels property view ${index + 1}`}
+                  fill
+                  priority={index === 0}
+                  sizes="100vw"
+                  className="object-cover"
+                />
                 <div className="absolute inset-0 z-10 bg-black/20" />
               </div>
             )}

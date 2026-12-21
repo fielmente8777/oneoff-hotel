@@ -31,7 +31,7 @@ const Banner: React.FC<ContactBannerProps> = ({
           <div className=" w-full relative aspect-[4/2.2] lg:block hidden">
             <Image
               src={svgImg}
-              alt="image"
+              alt="ONEOFF Hotels contact illustration"
               className="object-cover"
               fill
               sizes="(max-width: 400px) 100vw, 400px"

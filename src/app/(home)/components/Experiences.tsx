@@ -21,7 +21,7 @@ const Experiences: FC<ExploreExperienceDataProps> = ({
           variant="primary"
           target="_blank"
           rel="noopener noreferrer"
-          className="lg:mx-auto max-lg:mx-4 max-lg:!w-[90%] max-lg:!h-12"
+          className="lg:mx-auto lg:!w-[18.5rem] max-lg:mx-4 max-lg:!w-[90%] max-lg:!h-12"
         />
       </div>
     </Section>

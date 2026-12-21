@@ -6,9 +6,9 @@ import Banner from "./components/Banner";
 
 export const metadata: Metadata = {
   title:
-    "Varanasi Experiences | Boat Tours, Spiritual Yatras & City Tours – ONE-OFF Hotels",
+    "Varanasi Experiences | Boat Tours, Spiritual Yatras & City Tours – ONEOFF Hotels",
   description:
-    "Explore Varanasi with curated experiences by ONE-OFF Hotels including boat tours, walking tours, spiritual yatras, and city explorations.",
+    "Explore Varanasi with curated experiences by ONEOFF Hotels including boat tours, walking tours, spiritual yatras, and city explorations.",
 
   keywords: [
     "varanasi experiences",
@@ -25,17 +25,17 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     title:
-      "Varanasi Experiences | Boat Tours, Spiritual Yatras & City Tours – ONE-OFF Hotels",
+      "Varanasi Experiences | Boat Tours, Spiritual Yatras & City Tours – ONEOFF Hotels",
     description:
-      "Curated cultural and spiritual experiences in Varanasi by ONE-OFF Hotels.",
+      "Curated cultural and spiritual experiences in Varanasi by ONEOFF Hotels.",
     url: "https://oneoffhotels.com/xperiences/",
-    siteName: "ONE-OFF Hotels",
+    siteName: "ONEOFF Hotels",
     images: [
       {
-        url: "https://oneoffhotels.com/og-xperiences.jpg",
+        url: "https://oneoffhotels.com/boat-tours.png",
         width: 1200,
         height: 630,
-        alt: "ONE-OFF Hotels Experiences",
+        alt: "ONEOFF Hotels XPERIENCES",
       },
     ],
   },
@@ -43,10 +43,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Varanasi Experiences | Boat Tours, Spiritual Yatras & City Tours – ONE-OFF Hotels",
+      "Varanasi Experiences | Boat Tours, Spiritual Yatras & City Tours – ONEOFF Hotels",
     description:
       "Discover immersive cultural and spiritual experiences in Varanasi.",
-    images: ["https://oneoffhotels.com/og-xperiences.jpg"],
+    images: ["https://oneoffhotels.com/boat-tours.png"],
   },
 };
 

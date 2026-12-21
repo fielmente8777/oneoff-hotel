@@ -1,4 +1,5 @@
 import Banner2 from "@/components/banners/Banner2";
+import { notFound } from "next/navigation";
 import { locationPageData } from "../blogPagesData";
 import BlogContent from "../components/BlogContent";
 
@@ -9,50 +10,47 @@ interface Params {
 }
 
 export async function generateStaticParams() {
-  const paths = await locationPageData?.map((data) => ({ slug: data.slug }));
-  return paths;
+  return locationPageData.map((data) => ({ slug: data.slug }));
 }
 
 export async function generateMetadata(props: Params) {
-  const params = await props.params;
-  const paramsData = await params.slug;
+  const { slug } = await props.params;
 
-  const slugPageData = locationPageData?.find(
-    (data) => data.slug === paramsData
-  );
+  const slugPageData = locationPageData.find((data) => data.slug === slug);
+  if (!slugPageData) {
+    return {
+      title: "Page Not Found | ONEOFF Hotels",
+      description: "The requested blog post could not be found.",
+      robots: { index: false, follow: false },
+    };
+  }
+  const canonical = `https://oneoffhotels.com/blog/${slug}/`;
   return {
-    title: slugPageData?.metaData?.title,
-    description: slugPageData?.metaData?.description,
-    // alternates: {
-    //   canonical: `https://immigration.theapexcodes.com/${paramsData}/`,
-    //   languages: {
-    //     "en-US": `https://immigration.theapexcodes.com/${paramsData}/`,
-    //     "fr-CA": `https://immigration.theapexcodes.com/${paramsData}/`,
-    //   },
-    // },
-    // openGraph: {
-    //   title: slugPageData?.metaData?.title,
-    //   description: slugPageData?.metaData?.description,
-    // },
+    title: `${slugPageData.metaData?.title || "Blog"} | ONEOFF Hotels`,
+    description: slugPageData.metaData?.description,
+    alternates: { canonical },
+    openGraph: {
+      title: `${slugPageData.metaData?.title || "Blog"} | ONEOFF Hotels`,
+      description: slugPageData.metaData?.description,
+      url: canonical,
+      siteName: "ONEOFF Hotels",
+      type: "article",
+    },
   };
 }
 
 export default async function Page({ params }: Params) {
   const resolvedParams = await params;
-  const pageData = await locationPageData?.find(
+  const pageData = locationPageData.find(
     (data) => data.slug === resolvedParams.slug
   );
   if (!pageData) {
-    return <div className="text-center w-full h-full">Page not found</div>;
+    notFound();
   }
   return (
     <main>
       {pageData.bannerData && <Banner2 {...pageData.bannerData} />}
-      {pageData?.blogData && <BlogContent {...pageData.blogData} />}
-      {/* {pageData.aboutLocation && <AboutLocation {...pageData.aboutLocation} />}
-      {pageData.rooms && <Rooms {...pageData.rooms} />}
-      {pageData.amenties && <Amenties amenties={pageData?.amenties} />}
-      {pageData.gallery && <Gallery {...pageData.gallery} />} */}
+      {pageData.blogData && <BlogContent {...pageData.blogData} />}
     </main>
   );
 }

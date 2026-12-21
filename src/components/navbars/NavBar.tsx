@@ -1,12 +1,11 @@
 "use client";
 import { useWebContext } from "@/contextApi/WebContext";
-import { contacts } from "@/utils/constant";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { GiHamburgerMenu } from "react-icons/gi";
 import { MdClose } from "react-icons/md";
-import LinkButton from "../buttons/LinkButton";
+import BookingChooser from "../buttons/BookingChooser";
 import { Container } from "../sectionComponents";
 import MobileNav from "./MobileNav";
 import { navBarData } from "./navBarData";
@@ -40,7 +39,7 @@ const NavBar = () => {
               >
                 <Image
                   src="/logo1.png"
-                  alt="one off hotel"
+                  alt="ONEOFF Hotels logo"
                   sizes="(max-width: 400px) 100vw, 400px"
                   fill
                 />
@@ -128,11 +127,8 @@ const NavBar = () => {
                 );
               })}
             </ul>
-            <LinkButton
+            <BookingChooser
               hide
-              target="_blank"
-              rel="noopener noreferrer"
-              href={contacts.bookingCta.oneOffDelhi}
               label="Find a Room"
               variant="primary"
             />

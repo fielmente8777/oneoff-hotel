@@ -52,7 +52,7 @@ const UpcomingCafe = ({ title, subTitle, cards }: UpcomingCafeProps) => {
               <div className="relative w-full aspect-square">
                 <Image
                   src={item.src}
-                  alt=""
+                  alt="ONEOFF upcoming café interior preview"
                   fill
                   sizes="100vw"
                   className="w-full h-full object-cover"
@@ -85,7 +85,7 @@ export const GridView = ({ cafe }: { cafe: { src: string }[] }) => {
         >
           <Image
             src={item.src}
-            alt=""
+            alt={`ONEOFF upcoming café gallery image ${index + 1}`}
             fill
             sizes="34vw"
             className="object-cover"

@@ -83,7 +83,7 @@ const LocationsCards: React.FC<LocationsCardsProps> = ({ locations }) => {
                     <div className="relative w-full aspect-[4/2.5]">
                       <Image
                         src={location.images[1]}
-                        alt={location.title}
+                        alt={`${location.subTitle} — ${location.location.trim()}`}
                         fill
                         sizes="(min-width: 1280px) 67vw, 100vw"
                         className="object-cover box-shadow"

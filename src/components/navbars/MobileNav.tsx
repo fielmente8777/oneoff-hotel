@@ -1,9 +1,10 @@
 "use client";
+import { contacts } from "@/utils/constant";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { FillDropDownIcon } from "./NavBar";
+import { ArrowUpRight, FillDropDownIcon } from "./NavBar";
 import { navBarData } from "./navBarData";
 import { useWebContext } from '../../contextApi/WebContext';
 import { lockScroll, unlockScroll } from "@/utils/scrollLock";
@@ -11,6 +12,7 @@ import { lockScroll, unlockScroll } from "@/utils/scrollLock";
 const MobileNav: React.FC = () => {
   const [openDropDown, setOpenDropDown] = useState<number | null>(null);
   const [openSubDropDown, setOpenSubDropDown] = useState<number | null>(null);
+  const [openBooking, setOpenBooking] = useState(false);
   const pathName = usePathname();
   const { setIsOpenMobileMenu, isOpenMobileMenu } = useWebContext();
 
@@ -35,7 +37,7 @@ const MobileNav: React.FC = () => {
               >
                 <Image
                   src="/logo.png"
-                  alt="logo"
+                  alt="ONEOFF Hotels logo"
                   priority={true}
                   quality={100}
                   fill
@@ -71,6 +73,8 @@ const MobileNav: React.FC = () => {
                       {link.subLinks && (
                         <button
                           type="button"
+                          aria-label={`Toggle ${link.label} menu`}
+                          aria-expanded={openDropDown === index}
                           onClick={() =>
                             setOpenDropDown(
                               openDropDown === index ? null : index
@@ -107,6 +111,8 @@ const MobileNav: React.FC = () => {
                               {subLink.subLinks && (
                                 <button
                                   type="button"
+                                  aria-label={`Toggle ${subLink.label} submenu`}
+                                  aria-expanded={openSubDropDown === subIndex}
                                   onClick={() =>
                                     setOpenSubDropDown(
                                       openSubDropDown === subIndex
@@ -151,6 +157,55 @@ const MobileNav: React.FC = () => {
                   </li>
                 );
               })}
+
+              {/* Mobile Find a Room chooser */}
+              <li className="pt-4 mt-2 border-t border-secondary/25 flex flex-col gap-3">
+                <button
+                  type="button"
+                  aria-expanded={openBooking}
+                  onClick={() => setOpenBooking((prev) => !prev)}
+                  className="w-full py-3 px-4 bg-secondary text-white uppercase text-sm tracking-widest flex items-center justify-between"
+                >
+                  <span>Find a Room</span>
+                  <svg
+                    width={18}
+                    height={18}
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    className={`transition-transform ${openBooking ? "rotate-180" : ""}`}
+                    aria-hidden="true"
+                  >
+                    <path d="M12 15L7 10H17L12 15Z" fill="currentColor" />
+                  </svg>
+                </button>
+                {openBooking && (
+                  <div className="flex flex-col divide-y divide-secondary/15 border border-secondary/20 bg-background">
+                    {contacts.bookableProperties.map((property) => (
+                      <Link
+                        key={property.slug}
+                        href={property.bookingHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={() => {
+                          setOpenBooking(false);
+                          setIsOpenMobileMenu(false);
+                        }}
+                        className="flex items-center justify-between gap-2 px-3 py-2.5 text-sm hover:bg-secondary/10 transition-colors"
+                      >
+                        <span className="flex flex-col text-left">
+                          <span className="font-semibold text-primary text-xs tracking-wide">
+                            {property.name}
+                          </span>
+                          <span className="text-xs text-foreground/80">
+                            {property.city} · {property.ctaLabel}
+                          </span>
+                        </span>
+                        <ArrowUpRight />
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </li>
             </ul>
           </nav>
         </div>
