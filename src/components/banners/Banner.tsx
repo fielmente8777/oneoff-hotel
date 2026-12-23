@@ -114,10 +114,10 @@ const Banner: FC<BannerProps> = ({
             src={videoSrc}
             poster={thumbNail || ""}
           />
-          <div className="absolute top-0 left-0 w-full z-10">
+          <div className="absolute top-0 left-0 w-full z-50">
             <NavBar2 />
           </div>
-         {showBookingForm && <div className="absolute bottom-6 inset-x-0 ">
+         {showBookingForm && <div className="absolute top-1/2 -translate-y-1/2 inset-x-0 z-20">
             <Container className="xl:max-w-5xl! mx-auto">
               <BookingForm />
             </Container>

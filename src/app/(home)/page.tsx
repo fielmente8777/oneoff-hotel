@@ -4,6 +4,7 @@ import { contacts } from "@/utils/constant";
 import Experiences from "./components/Experiences";
 import FeaturesIn from "./components/FeaturesIn";
 import HomeAbout from "./components/HomeAbout";
+import HomeAmenities from "./components/HomeAmenities";
 import LocationsCards from "./components/LocationsCards";
 import UpcomingHotels from "./components/UpcomingHotels";
 import { homePageData } from "./homePageData";
@@ -33,7 +34,9 @@ export default function Home() {
         {...homePageData.aboutHomePage}
         wrapperClassName="max-w-[45rem]"
         asH1
-      />
+      >
+        <HomeAmenities />
+      </HomeAbout>
       <LocationsCards locations={homePageData.locations} />
       <Experiences {...homePageData.exploreExperienceData} />
       <UpcomingHotels cards={homePageData.upcomingHotels} />

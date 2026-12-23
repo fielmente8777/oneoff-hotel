@@ -1,6 +1,7 @@
 import LinkButton from "@/components/buttons/LinkButton";
 import { SectionWithContainer } from "@/components/sectionComponents";
 import { SectionHeading } from "@/components/typography";
+import React from "react";
 
 interface AboutHomeProps {
   title: string;
@@ -9,6 +10,7 @@ interface AboutHomeProps {
   link?: { label: string; href: string };
   wrapperClassName?: string;
   asH1?: boolean;
+  children?: React.ReactNode;
 }
 const HomeAbout: React.FC<AboutHomeProps> = ({
   title,
@@ -17,6 +19,7 @@ const HomeAbout: React.FC<AboutHomeProps> = ({
   link,
   wrapperClassName,
   asH1 = false,
+  children,
 }) => {
   return (
     <SectionWithContainer>
@@ -27,6 +30,7 @@ const HomeAbout: React.FC<AboutHomeProps> = ({
           <LinkButton target="_blank" rel="noopener noreferrer" href={link?.href} label={link?.label} className="mx-auto max-lg:w-[90%]! max-lg:h-12!" variant="primary" />
         )}
       </div>
+      {children}
     </SectionWithContainer>
   );
 };

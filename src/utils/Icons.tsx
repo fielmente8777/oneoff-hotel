@@ -1586,3 +1586,209 @@ export const ZoomIcon = () => (
 )
 
 
+
+export const DesignLedStaysIcon = () => (
+  <svg
+    width={48}
+    height={48}
+    viewBox="0 0 36 36"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <path
+      d="M17 30V6L27 10V30"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <path
+      d="M9 30V14L17 11"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <path
+      d="M6 30H30"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinecap="round"
+    />
+    <path
+      d="M20.5 14.5H23.5M20.5 19H23.5M20.5 23.5H23.5M12.5 19H13.8M12.5 23.5H13.8"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinecap="round"
+    />
+  </svg>
+);
+
+export const AnytimeBreakfastIcon = () => (
+  <svg
+    width={48}
+    height={48}
+    viewBox="0 0 36 36"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <path
+      d="M7 24C7 17.925 11.925 13 18 13C24.075 13 29 17.925 29 24H7Z"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinejoin="round"
+    />
+    <path
+      d="M4.5 27H31.5"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinecap="round"
+    />
+    <path
+      d="M18 10V13M15.5 10H20.5"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinecap="round"
+    />
+  </svg>
+);
+
+export const ExperiencesIcon = () => (
+  <svg
+    width={48}
+    height={48}
+    viewBox="0 0 36 36"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <path
+      d="M11 8H25L20 17H16L11 8Z"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinejoin="round"
+    />
+    <path
+      d="M14.5 17H21.5L25 28H11L14.5 17Z"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinejoin="round"
+    />
+    <path
+      d="M12.2 24H23.8"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinecap="round"
+    />
+    <path
+      d="M23.5 12H25.5C26.6 12 27.5 11.1 27.5 10C27.5 8.9 26.6 8 25.5 8H25"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </svg>
+);
+
+export const DiningIcon = () => (
+  <svg
+    width={48}
+    height={48}
+    viewBox="0 0 36 36"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <path
+      d="M12.5 8L15.8 18.5C16.3 20.1 15.3 21.8 13.7 22.3C12.1 22.8 10.4 21.8 9.9 20.2L6.6 9.7L12.5 8Z"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinejoin="round"
+    />
+    <path
+      d="M13.7 22.3L15.4 28M12.7 28.8L18.1 27.1"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinecap="round"
+    />
+    <path
+      d="M23.5 8L29.4 9.7L26.1 20.2C25.6 21.8 23.9 22.8 22.3 22.3C20.7 21.8 19.7 20.1 20.2 18.5L23.5 8Z"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinejoin="round"
+    />
+    <path
+      d="M22.3 22.3L20.6 28M17.9 27.1L23.3 28.8"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinecap="round"
+    />
+    <path
+      d="M18 5.5V7.5M15.2 6.5L16.3 7.9M20.8 6.5L19.7 7.9"
+      stroke="currentColor"
+      strokeWidth={1.4}
+      strokeLinecap="round"
+    />
+  </svg>
+);
+
+export const EventsIcon = () => (
+  <svg
+    width={48}
+    height={48}
+    viewBox="0 0 36 36"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <rect
+      x={7}
+      y={9}
+      width={22}
+      height={20}
+      rx={2}
+      stroke="currentColor"
+      strokeWidth={1.6}
+    />
+    <path
+      d="M7 15H29M13 6V11M23 6V11"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinecap="round"
+    />
+    <path
+      d="M14 21.5L16.8 24.3L22.5 18.5"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </svg>
+);
+
+export const PetFriendlyHeartIcon = () => (
+  <svg
+    width={48}
+    height={48}
+    viewBox="0 0 36 36"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <path
+      d="M18 29.5C18 29.5 7 23.1 7 14.8C7 11.2 9.7 8.5 13.1 8.5C15.2 8.5 17 9.6 18 11.3C19 9.6 20.8 8.5 22.9 8.5C26.3 8.5 29 11.2 29 14.8C29 23.1 18 29.5 18 29.5Z"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinejoin="round"
+    />
+    <circle cx={14.5} cy={15.2} r={1.2} fill="currentColor" />
+    <circle cx={18} cy={13.7} r={1.2} fill="currentColor" />
+    <circle cx={21.5} cy={15.2} r={1.2} fill="currentColor" />
+    <path
+      d="M15.3 20.2C15.3 18.8 16.5 17.7 18 17.7C19.5 17.7 20.7 18.8 20.7 20.2C20.7 21.1 19.8 21.8 18 21.8C16.2 21.8 15.3 21.1 15.3 20.2Z"
+      fill="currentColor"
+    />
+  </svg>
+);

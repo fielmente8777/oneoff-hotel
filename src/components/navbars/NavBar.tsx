@@ -6,7 +6,6 @@ import { usePathname } from "next/navigation";
 import { GiHamburgerMenu } from "react-icons/gi";
 import { MdClose } from "react-icons/md";
 import BookingChooser from "../buttons/BookingChooser";
-import { Container } from "../sectionComponents";
 import MobileNav from "./MobileNav";
 import { navBarData } from "./navBarData";
 
@@ -27,32 +26,31 @@ const NavBar = () => {
   return (
     <>
     <div
-      className={`fixed flex inset-x-0 items-center justify-center top-0 z-50 bg-background`}
+      className="fixed flex inset-x-0 items-center justify-center top-0 z-50 bg-background/95 backdrop-blur-sm border-b border-secondary/20"
     >
-      <header className={`max_screen border-b border-secondary w-full`}>
-        <Container>
-          <nav className="flex items-center justify-between py-3">
-            <div className="">
-              <Link
-                href={"/"}
-                className="flex relative md:h-[4rem] h-[2.6rem]  md:aspect-[4/1.25] aspect-[3/1]"
-              >
-                <Image
-                  src="/logo1.png"
-                  alt="ONEOFF Hotels logo"
-                  sizes="(max-width: 400px) 100vw, 400px"
-                  fill
-                />
-              </Link>
-            </div>
-            <ul className="xl:flex hidden item-center gap-10">
+      <header className="w-full px-5 md:px-10 lg:px-12">
+        <nav className="flex items-center justify-between py-3">
+          <Link
+            href={"/"}
+            className="flex relative md:h-[3.5rem] h-[2.5rem] md:aspect-[4/1.25] aspect-[3/1] shrink-0"
+          >
+            <Image
+              src="/logo1.png"
+              alt="ONEOFF Hotels logo"
+              sizes="(max-width: 400px) 100vw, 400px"
+              fill
+              className="object-contain object-left"
+            />
+          </Link>
+
+          <div className="flex items-center gap-7 xl:gap-9">
+            <ul className="xl:flex hidden items-center gap-7 xl:gap-8">
               {navBarData.map((link, index) => {
-                // const id = index + 1;
                 return (
                   <li key={index + "vn"} className="relative nav">
                     <Link
                       href={link.href ? link.href : "#"}
-                      className="relative text-nowrap tracking-widest py-2 uppercase font-bold text-sm flex items-center gap-1 text-dark"
+                      className="relative text-nowrap tracking-[0.12em] py-2 uppercase font-medium text-[13px] flex items-center gap-1 text-primary hover:text-secondary transition-colors"
                     >
                       {link.label}
                       <span className="span-border"></span>
@@ -71,20 +69,19 @@ const NavBar = () => {
                               key={subIndex + "sub"}
                             >
                               {subLink.location && (
-                                <span className="ps-4 py-2 font-semibold block uppercase">
+                                <span className="ps-4 pt-3 pb-1 text-xs text-secondary font-semibold tracking-widest block uppercase">
                                   {subLink.location}
                                 </span>
                               )}
                               <Link
                                 href={subLink.href ? subLink.href : "#"}
-                                className={`w-full tracking-wider py-2 px-4 flex flex-col gap-1 group font-bold text-sm text-dark ${pathName === subLink.href ? "bg-secondary !text-white" : ""}`}
+                                className={`w-full tracking-wider py-2 px-4 flex flex-col gap-1 group font-semibold text-sm text-primary hover:bg-secondary/10 transition-colors ${pathName === subLink.href ? "bg-secondary !text-white" : ""}`}
                               >
                                 <span className="uppercase">
-                                  {" "}
                                   {subLink.label}
                                 </span>
                                 {subLink.sub && (
-                                  <span className="text-sm">{subLink.sub}</span>
+                                  <span className="text-xs font-normal opacity-85">{subLink.sub}</span>
                                 )}
                                 {subLink.subLinks && (
                                   <span className="group-hover:rotate-90 -rotate-90 duration-300 transition-all ease-in-out">
@@ -98,17 +95,14 @@ const NavBar = () => {
                                   {subLink.subLinks?.map(
                                     (nestedSubLink, nestedIndex) => {
                                       return (
-                                        <span
-                                          className=""
-                                          key={nestedIndex + 2}
-                                        >
+                                        <span key={nestedIndex + 2}>
                                           <Link
                                             href={
                                               nestedSubLink.href
                                                 ? nestedSubLink.href
                                                 : "#"
                                             }
-                                            className={`w-full text-nowrap py-2 px-4 flex items-center text-light gap-1 group uppercase font-bold text-sm hover:bg-gray-200 ${pathName === nestedSubLink.href ? "bg-primary !text-white" : ""}`}
+                                            className={`w-full text-nowrap py-2 px-4 flex items-center text-light gap-1 group uppercase font-semibold text-sm hover:bg-gray-200 ${pathName === nestedSubLink.href ? "bg-primary !text-white" : ""}`}
                                           >
                                             {nestedSubLink.label}
                                           </Link>
@@ -127,11 +121,14 @@ const NavBar = () => {
                 );
               })}
             </ul>
+
             <BookingChooser
               hide
               label="Find a Room"
               variant="primary"
+              className="!h-11 !w-[13rem]"
             />
+
             <div className="max-xl:block hidden">
               <button
                 aria-label={isOpenMobileMenu ? "Close menu" : "Open menu"}
@@ -143,12 +140,12 @@ const NavBar = () => {
 
               <MobileNav />
             </div>
-          </nav>
-        </Container>
+          </div>
+        </nav>
       </header>
     </div>
 
-    <div className="xl:h-22 lg:h-20 h-16 bg-amber-200 border-b border-primary"></div>
+    <div className="xl:h-20 lg:h-18 h-16 bg-background"></div>
     </>
   );
 };

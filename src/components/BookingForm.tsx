@@ -101,7 +101,7 @@ export default function BookingForm() {
   return (
     <div className="w-full">
       {/* Bar */}
-      <div className="grid w-full lg:grid-cols-[1.2fr_0.9fr_1fr_auto] md:grid-cols-2 grid-cols-1 items-center bg-black/35 backdrop-blur-sm ">
+      <div className="grid w-full lg:grid-cols-[1.2fr_0.9fr_1fr_auto] md:grid-cols-2 grid-cols-1 items-center bg-white/20 backdrop-blur-sm ">
         {/* Location */}
         <div
           ref={locationRef}

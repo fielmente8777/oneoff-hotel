@@ -6,7 +6,6 @@ import { usePathname } from "next/navigation";
 import { GiHamburgerMenu } from "react-icons/gi";
 import { MdClose } from "react-icons/md";
 import BookingChooser from "../buttons/BookingChooser";
-import { Container } from "../sectionComponents";
 import MobileNav from "./MobileNav";
 import { navBarData } from "./navBarData";
 import { useScrolled } from "@/hooks/useScrolled";
@@ -23,35 +22,34 @@ const NavBar2 = () => {
 
   return (
     <div
-      className={`fixed flex inset-x-0 items-center justify-center top-0 z-50 transition-[background-color] ease-in-out duration-300 ${isScrolled ? "bg-background" : "bg-transparent"}`}
+      className={`fixed flex inset-x-0 items-center justify-center top-0 z-50 transition-all ease-in-out duration-300 ${isScrolled ? "bg-background/95 backdrop-blur-sm border-b border-secondary/20" : "bg-transparent"}`}
     >
-      <header className="max_screen mx-auto w-full">
-        <Container>
-          <nav className="flex items-center justify-between py-3">
-            <div className="">
-              <Link
-                href={"/"}
-                className="block relative md:h-[4rem] h-[2.5rem] md:aspect-[4/1.25] aspect-[3/1]"
-              >
-                <Image
-                  src="/logo1.png"
-                  alt="ONEOFF Hotels logo"
-                  sizes="(max-width: 400px) 100vw, 400px"
-                  fill
-                />
-              </Link>
-            </div>
-            <ul className="xl:flex hidden item-center gap-10">
+      <header className="w-full px-5 md:px-10 lg:px-12">
+        <nav className="flex items-center justify-between py-3">
+          <Link
+            href={"/"}
+            className="block relative md:h-[3.5rem] h-[2.5rem] md:aspect-[4/1.25] aspect-[3/1] shrink-0"
+          >
+            <Image
+              src="/logo1.png"
+              alt="ONEOFF Hotels logo"
+              sizes="(max-width: 400px) 100vw, 400px"
+              fill
+              className="object-contain object-left"
+            />
+          </Link>
+
+          <div className="flex items-center gap-7 xl:gap-9">
+            <ul className="xl:flex hidden items-center gap-7 xl:gap-8">
               {navBarData.map((link, index) => {
-                // const id = index + 1;
                 return (
                   <li key={index + "vn"} className="relative nav">
                     <Link
                       href={link.href ? link.href : "#"}
-                      className={`relative text-nowrap  tracking-widest py-2 uppercase font-bold text-sm flex items-center gap-1 ${isScrolled ? "" : "text-white"}`}
+                      className={`relative text-nowrap tracking-[0.12em] py-2 uppercase font-medium text-[13px] flex items-center gap-1 transition-colors ${isScrolled ? "text-primary hover:text-secondary" : "text-white hover:text-white/80"}`}
                     >
                       {link.label}
-                      <span className="span-border bg-white!"></span>
+                      <span className={`span-border ${isScrolled ? "bg-primary!" : "bg-white!"}`}></span>
                       {link.subLinks && (
                         <span className="icon duration-300 transition-all ease-in-out">
                           <FillDropDownIcon />
@@ -67,20 +65,19 @@ const NavBar2 = () => {
                               key={subIndex + "sub"}
                             >
                               {subLink.location && (
-                                <span className="p-4 uppercase block">
+                                <span className="px-4 pt-3 pb-1 text-xs text-secondary font-semibold tracking-widest uppercase block">
                                   {subLink.location}
                                 </span>
                               )}
                               <Link
                                 href={subLink.href ? subLink.href : "#"}
-                                className={`w-full py-2 px-4 tracking-wider flex flex-col gap-1 group  font-bold  text-dark ${pathName === subLink.href ? "bg-secondary !text-white" : ""}`}
+                                className={`w-full py-2 px-4 tracking-wider flex flex-col gap-1 group font-semibold text-sm text-primary hover:bg-secondary/10 transition-colors ${pathName === subLink.href ? "bg-secondary !text-white" : ""}`}
                               >
                                 <span className="uppercase">
-                                  {" "}
                                   {subLink.label}
                                 </span>
                                 {subLink.sub && (
-                                  <span className="text-sm">{subLink.sub}</span>
+                                  <span className="text-xs font-normal opacity-85">{subLink.sub}</span>
                                 )}
                                 {subLink.subLinks && (
                                   <span className="group-hover:rotate-90 -rotate-90 duration-300 transition-all ease-in-out">
@@ -93,17 +90,14 @@ const NavBar2 = () => {
                                   {subLink.subLinks?.map(
                                     (nestedSubLink, nestedIndex) => {
                                       return (
-                                        <span
-                                          className=""
-                                          key={nestedIndex + 2}
-                                        >
+                                        <span key={nestedIndex + 2}>
                                           <Link
                                             href={
                                               nestedSubLink.href
                                                 ? nestedSubLink.href
                                                 : "#"
                                             }
-                                            className={`w-full text-nowrap py-2 px-4 flex items-center text-light gap-1 group uppercase font-bold text-sm hover:bg-gray-200 ${pathName === nestedSubLink.href ? "bg-primary !text-white" : ""}`}
+                                            className={`w-full text-nowrap py-2 px-4 flex items-center text-light gap-1 group uppercase font-semibold text-sm hover:bg-gray-200 ${pathName === nestedSubLink.href ? "bg-primary !text-white" : ""}`}
                                           >
                                             {nestedSubLink.label}
                                           </Link>
@@ -122,12 +116,14 @@ const NavBar2 = () => {
                 );
               })}
             </ul>
+
             <BookingChooser
               hide
               label="Find a Room"
               variant={!isScrolled ? "secondary" : "primary"}
-              className="duration-700 ease-in-out"
+              className="!h-11 !w-[13rem] duration-500 ease-in-out"
             />
+
             <div className="max-xl:block hidden">
               <button
                 aria-label={isOpenMobileMenu ? "Close menu" : "Open menu"}
@@ -137,18 +133,18 @@ const NavBar2 = () => {
                 {!isOpenMobileMenu ? (
                   <GiHamburgerMenu
                     color={iconColor}
-                    size={30}
+                    size={28}
                     className="transition-colors duration-300"
                   />
                 ) : (
-                  <MdClose color={iconColor} size={30} />
+                  <MdClose color={iconColor} size={28} />
                 )}
               </button>
 
               <MobileNav />
             </div>
-          </nav>
-        </Container>
+          </div>
+        </nav>
       </header>
     </div>
   );
