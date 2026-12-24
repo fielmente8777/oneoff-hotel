@@ -7,7 +7,7 @@ import BookingChooser from "../buttons/BookingChooser";
 const FooterNew = () => {
   return (
     <footer className="max_screen_width relative after:absolute after:inset-0 after:bg-secondary after:z-[-2]">
-      <Container className="w-full grid xl:grid-cols-[auto_1fr_auto] xl:gap-16 lg:gap-10 gap-8 py-10">
+      <Container className="w-full grid xl:grid-cols-[auto_1fr_auto] lg:gap-35 gap-8 py-10">
         <Link href="/" className="w-45 relative block aspect-[4/1.5]">
           <Image
             src={footerData.logo}
@@ -18,7 +18,7 @@ const FooterNew = () => {
           />
         </Link>
         {/* links */}
-        <div className="grid grid-cols-1 md:grid-cols-[1fr_auto_0.7fr] lg:gap-12 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-[1fr_1.5fr_0.6fr] lg:gap-12 gap-4">
           {footerData.listOfLinks.map((item, index) => (
             <div className="flex flex-col gap-4" key={index}>
               <h3 className="font-anton text-2xl tracking-widest uppercase text-white">
@@ -35,7 +35,7 @@ const FooterNew = () => {
                           ? "noopener noreferrer"
                           : ""
                       }
-                      className="text-white capitalize sm:whitespace-nowrap"
+                      className="text-white capitalize text-base sm:whitespace-nowrap"
                     >
                       {link.label}
                     </Link>

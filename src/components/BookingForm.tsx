@@ -96,12 +96,12 @@ export default function BookingForm() {
   // Shared field styles
   const fieldCls =
     "relative flex items-center gap-2.5 px-5 h-14 border-r-0 border-y-[0.5px] not-first:border-l-0 border-l  not-last:border-r  border-white/20 cursor-pointer hover:bg-white/5 transition-colors";
-  const labelCls = " text-white tracking-wide whitespace-nowrap truncate";
+  const labelCls = " text-white text-sm tracking-wide whitespace-nowrap truncate";
 
   return (
     <div className="w-full">
       {/* Bar */}
-      <div className="grid w-full lg:grid-cols-[1.2fr_0.9fr_1fr_auto] md:grid-cols-2 grid-cols-1 items-center bg-white/20 backdrop-blur-sm ">
+      <div className="grid w-full lg:grid-cols-[1fr_1fr_1fr_auto] md:grid-cols-2 grid-cols-1 items-center bg-white/20 backdrop-blur-sm ">
         {/* Location */}
         <div
           ref={locationRef}
