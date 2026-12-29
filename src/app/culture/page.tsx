@@ -57,7 +57,6 @@ export default function AboutUs() {
   return (
     <main>
       {/* <Banner {...aboutPageData.bannerData} /> */}
-      <Gallery images={aboutPageData.images} />
       <HomeAbout
         {...aboutPageData.aboutStayPage}
         wrapperClassName="max-w-4xl"
@@ -65,6 +64,7 @@ export default function AboutUs() {
       />
       <CardSection {...aboutPageData.destination} />
       <StayAt {...aboutPageData.stayAt} />
+      <Gallery images={aboutPageData.images} />
       <JoinsUsAt {...aboutPageData.joinUsAt} />
     </main>
   );

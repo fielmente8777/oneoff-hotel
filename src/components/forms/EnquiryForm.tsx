@@ -1,15 +1,17 @@
 "use client";
 
+import { ArrowUpRight } from "@/components/navbars/NavBar";
 import { contacts } from "@/utils/constant";
 import axios from "axios";
 import React, { useState } from "react";
 
 const properties = [
-  "ONEOFF THE SOUTH DELHI EDITION",
-  "ONEOFF X ASSI",
+  "ONEOFF DOWNTOWN",
+  "ONEOFF : THE SOUTH DELHI EDITION",
+  "ONEOFF X",
   "ONEOFF DASHASHWAMEDH",
-  "ONEOFF DOWNTOWN (Opening soon)",
   "ONEOFF Jaipur (Coming soon)",
+  "ONEOFF Indore (Coming soon)",
 ];
 
 export default function EnquiryForm() {
@@ -137,9 +139,14 @@ export default function EnquiryForm() {
       <button
         type="submit"
         disabled={status === "loading"}
-        className="w-full md:w-auto px-8 py-3 bg-secondary text-white text-sm tracking-widest uppercase hover:bg-primary transition-colors disabled:opacity-60"
+        aria-label={status === "loading" ? "Sending..." : "Send Enquiry"}
+        data-label={status === "loading" ? "Sending..." : "Send Enquiry"}
+        className="book_now grid grid-cols-[2.5fr_.85fr] items-center justify-center !w-[14rem] !h-12 disabled:opacity-60"
       >
-        {status === "loading" ? "Sending..." : "Send Enquiry"}
+        <span className="text-primary span1"></span>
+        <span className="span2">
+          <ArrowUpRight />
+        </span>
       </button>
 
       {feedback && (

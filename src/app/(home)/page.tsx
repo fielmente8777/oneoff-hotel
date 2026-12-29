@@ -6,6 +6,7 @@ import FeaturesIn from "./components/FeaturesIn";
 import HomeAbout from "./components/HomeAbout";
 import HomeAmenities from "./components/HomeAmenities";
 import LocationsCards from "./components/LocationsCards";
+import UpcomingCafe from "./components/UpcomingCafe";
 import UpcomingHotels from "./components/UpcomingHotels";
 import { homePageData } from "./homePageData";
 
@@ -41,8 +42,7 @@ export default function Home() {
       <Experiences {...homePageData.exploreExperienceData} />
       <UpcomingHotels cards={homePageData.upcomingHotels} />
       <FeaturesIn />
-      {/* Hidden until ONEOFF confirms café name (e.g. OFF-ROAST) and opening date */}
-      {/* <UpcomingCafe {...homePageData?.upcomingCafe} /> */}
+      <UpcomingCafe {...homePageData?.upcomingCafe} />
     </main>
   );
 }

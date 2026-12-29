@@ -116,12 +116,16 @@ export default function ContactUs() {
                 {contactUsData.phones.map((phone) => (
                   <li key={phone.label} className="text-lg text-primary">
                     <span className="font-semibold">{phone.label}: </span>
-                    <Link
-                      href={`tel:${phone.number}`}
-                      className="hover:text-secondary transition-colors"
-                    >
-                      {phone.number}
-                    </Link>
+                    {/^[+\d]/.test(phone.number) ? (
+                      <Link
+                        href={`tel:${phone.number}`}
+                        className="hover:text-secondary transition-colors"
+                      >
+                        {phone.number}
+                      </Link>
+                    ) : (
+                      <span className="text-foreground">{phone.number}</span>
+                    )}
                   </li>
                 ))}
               </ul>
@@ -147,14 +151,18 @@ export default function ContactUs() {
                     <p className="font-semibold text-primary text-base">
                       {loc.name}
                     </p>
-                    <Link
-                      href={loc.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-base text-foreground hover:text-secondary underline-offset-4 hover:underline transition-colors"
-                    >
-                      {loc.address}
-                    </Link>
+                    {loc.link ? (
+                      <Link
+                        href={loc.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-base text-foreground hover:text-secondary underline-offset-4 hover:underline transition-colors"
+                      >
+                        {loc.address}
+                      </Link>
+                    ) : (
+                      <p className="text-base text-foreground">{loc.address}</p>
+                    )}
                   </div>
                 ))}
               </div>

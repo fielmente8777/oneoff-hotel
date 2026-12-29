@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/one-off-dashashwamedh/",
     "/one-off-downtown/",
     "/jaipur/",
+    "/indore/",
     "/culture/",
     "/xperiences/",
     "/develop-with-us/",

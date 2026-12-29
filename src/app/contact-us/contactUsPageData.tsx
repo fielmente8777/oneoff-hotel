@@ -23,6 +23,7 @@ export const contactUsPageData = {
     whatsappHref: contacts.whatsAppCta.reservations,
     phones: contacts.labelledPhones,
     addresses: [
+      contacts.locationsAddress.downtown,
       contacts.locationsAddress.delhi,
       contacts.locationsAddress.assiGhat,
       contacts.locationsAddress.dashashwamedh,

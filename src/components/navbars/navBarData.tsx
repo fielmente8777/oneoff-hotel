@@ -7,15 +7,15 @@ export const navBarData: NavLinksProps[] = [
     subLinks: [
       {
         location: "Delhi",
-        label: "The South Delhi Edition",
+        label: "ONEOFF : The South Delhi Edition",
         href: "/the-south-delhi-edition/",
         sub: "A 13-room design hotel in the vibrant heart of Greater Kailash II.",
       },
       {
         location: "Varanasi",
-        label: "ONEOFF DOWNTOWN (Opening soon)",
+        label: "ONEOFF DOWNTOWN",
         href: "/one-off-downtown/",
-        sub: "ONEOFF's newest Varanasi address, opening soon.",
+        sub: "ONEOFF's newest Varanasi address.",
       },
       {
         label: "ONEOFF DASHASHWAMEDH",
@@ -23,7 +23,7 @@ export const navBarData: NavLinksProps[] = [
         sub: "A serene design-led retreat steps from Varanasi's iconic ghats.",
       },
       {
-        label: "ONEOFF X ASSI",
+        label: "ONEOFF X",
         href: "/one-off-x/",
         sub: "A restored ancestral bungalow inspired by Wabi Sabi living.",
       },
@@ -32,6 +32,11 @@ export const navBarData: NavLinksProps[] = [
         label: "ONEOFF Jaipur (Coming soon)",
         href: "/jaipur/",
         sub: "An upcoming minimalist stay inspired by the Pink City’s heritage.",
+      },
+      {
+        label: "ONEOFF Indore (Coming soon)",
+        href: "/indore/",
+        sub: "A new ONEOFF design-led stay coming soon to Indore.",
       },
     ],
   },

@@ -41,7 +41,7 @@ export default function NotFound() {
               href="/one-off-x/"
               className="px-6 py-3 border border-primary text-primary text-sm tracking-widest uppercase hover:bg-primary hover:text-white transition-colors"
             >
-              X Assi
+              ONEOFF X
             </Link>
             <Link
               href="/one-off-dashashwamedh/"

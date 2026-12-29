@@ -25,13 +25,30 @@ export const homePageData = {
   locations: [
     {
       title: "Our Hotels",
-      location: "DELHI ",
-      subTitle: "ONEOFF THE SOUTH DELHI EDITION",
+      location: "VARANASI",
+      subTitle: "ONEOFF DOWNTOWN",
       description:
-        "ONEOFF THE SOUTH DELHI EDITION is a 13-room design hotel set in the beating heart of Greater Kailash II - where South Delhi's most storied residential lanes meet its most exciting cultural and culinary energy. For the modern traveler who refuses to choose between beauty and belonging, this is your base.",
+        "ONEOFF DOWNTOWN is our newest design-led address in Varanasi. Final details, photos, and opening date will be updated shortly.",
+      src: "/home/upcoming-1.jpeg",
+      images: [
+        "/home/upcoming-2.jpeg",
+        "/home/upcoming-1.jpeg",
+      ],
+      link: {
+        label: "EXPLORE HOTEL",
+        href: "/one-off-downtown/",
+      },
+    },
+
+    {
+      title: "Our Hotels",
+      location: "DELHI",
+      subTitle: "ONEOFF : THE SOUTH DELHI EDITION",
+      description:
+        "ONEOFF : THE SOUTH DELHI EDITION is a 13-room design hotel set in the beating heart of Greater Kailash II - where South Delhi's most storied residential lanes meet its most exciting cultural and culinary energy. For the modern traveler who refuses to choose between beauty and belonging, this is your base.",
       src: "/card1.jpg",
       images: [
-        "https://media.eazotel.com/one-off-hotels/home/img-22.png",
+        "/the-south-delhi-edition/banner/Rectangle-4079.png",
         "/card1.jpg",
       ],
       link: {
@@ -43,13 +60,13 @@ export const homePageData = {
     {
       title: "Our Hotels",
       location: "VARANASI",
-      subTitle: "ONEOFF X ASSI",
+      subTitle: "ONEOFF X",
       description:
-        "Tucked away in Ravindrapuri’s quiet lanes, ONEOFF X ASSI is an 80-year-old ancestral bungalow, once filled with the laughter of the Koirala family and a childhood refuge for actress Manisha Koirala, now restored. Rooted in Wabi Sabi philosophy, it celebrates natural textures and understated comfort, offering a calm lifestyle amid Varanasi’s vibrant energy.",
-      src: "/gallery.jpg",
+        "Tucked away in Ravindrapuri’s quiet lanes, ONEOFF X is an 80-year-old ancestral bungalow, once filled with the laughter of the Koirala family and a childhood refuge for actress Manisha Koirala, now restored. Rooted in Wabi Sabi philosophy, it celebrates natural textures and understated comfort, offering a calm lifestyle amid Varanasi’s vibrant energy.",
+      src: "/vns/assi1.jpg",
       images: [
-        "/gallery4.jpg",
-        "https://media.eazotel.com/one-off-hotels/home/img-22.png",
+        "/vns/assi2.jpg",
+        "/vns/assi1.jpg",
       ],
       link: {
         label: "EXPLORE HOTEL",
@@ -63,10 +80,10 @@ export const homePageData = {
       subTitle: "ONEOFF DASHASHWAMEDH",
       description:
         "ONEOFF DASHASHWAMEDH offers a calm, design-led retreat just steps from the ghats and the spiritual heart of Varanasi. Thoughtfully crafted interiors, modern comforts, and attentive service create a peaceful counterpoint to the city’s vibrant energy. Ideal for conscious travelers, it’s a stay where culture, location, and understated living come together effortlessly.",
-      src: "/gallery4.jpg",
+      src: "/vns/img1.jpg",
       images: [
-        "/slider1.jpg",
-        "https://media.eazotel.com/one-off-hotels/home/img-21.png",
+        "/vns/das1.jpg",
+        "/vns/img1.jpg",
       ],
       link: {
         label: "EXPLORE HOTEL",
@@ -156,20 +173,18 @@ export const homePageData = {
       ],
     },
     {
-      title: "VARANASI",
-      subTitle: "ONEOFF DOWNTOWN",
+      title: "INDORE",
+      subTitle: "UPCOMING HOTEL",
       description:
-        "ONEOFF DOWNTOWN – Varanasi · Opening soon. A new design-led address in the city.",
-      href: "/one-off-downtown/",
-      images: [
-        "/home/upcoming-1.jpeg",
-        "/home/upcoming-2.jpeg",
-      ],
+        "Experience timeless charm and modern design at ONEOFF Indore, coming soon.",
+      href: "/indore/",
+      // TODO: Replace with Indore photos once shared by team
+      images: ["/home/upcoming-4.jpeg", "/home/upcoming-3.jpeg"],
     },
   ],
   upcomingCafe: {
     title: "CAFE CULTURE, REDEFINED",
-    subTitle: "UPCOMING CAFE",
+    subTitle: "OFF ROAST CAFE",
     cards: [
       {
         cafe: [

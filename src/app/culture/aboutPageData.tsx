@@ -87,7 +87,30 @@ export const aboutPageData = {
 
       "ONEOFF Hotels is my canvas for reinvention, a place where individuality is celebrated, stories are crafted through design and detail, and every stay feels like a one-of-a-kind experience.",
     ],
-    src: "/about-us/founder.png",
+    src: "/new-founder.webp",
+    // TODO: Replace demo URLs with Aditya's official profile links once shared
+    socialLinks: [
+      {
+        label: "Instagram",
+        href: "https://www.instagram.com/founder-handle-demo/",
+        platform: "instagram" as const,
+      },
+      {
+        label: "LinkedIn",
+        href: "https://www.linkedin.com/in/founder-handle-demo/",
+        platform: "linkedin" as const,
+      },
+      {
+        label: "Facebook",
+        href: "https://www.facebook.com/founder-handle-demo/",
+        platform: "facebook" as const,
+      },
+      {
+        label: "X",
+        href: "https://x.com/founder-handle-demo",
+        platform: "twitter" as const,
+      },
+    ],
     link: {
       label: "Develop with us",
       href: "/develop-with-us/",

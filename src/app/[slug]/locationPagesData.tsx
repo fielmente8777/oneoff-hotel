@@ -48,7 +48,7 @@ const varanasiFaqs = [
   {
     question: "Is there a kitchen or food on site?",
     answer:
-      "Dining options vary by property (ONEOFF X ASSI apartments include a fully equipped kitchen). Please ask our team for current dining options during your stay.",
+      "Dining options vary by property (ONEOFF X apartments include a fully equipped kitchen). Please ask our team for current dining options during your stay.",
   },
 ];
 
@@ -213,7 +213,7 @@ export const locationPageData = [
   {
     slug: "one-off-x",
     metaData: {
-      title: "ONEOFF X ASSI | Apartments near Assi Ghat, Varanasi",
+      title: "ONEOFF X | Apartments near Assi Ghat, Varanasi",
       description:
         "Two-bedroom apartments with kitchens in a restored 80-year-old bungalow in Ravindrapuri, minutes from Assi Ghat.",
       ogImage: "/vns/assi1.jpg",
@@ -221,7 +221,7 @@ export const locationPageData = [
     hotelSchema: {
       "@context": "https://schema.org",
       "@type": "Hotel",
-      name: "ONEOFF X ASSI",
+      name: "ONEOFF X",
       description:
         "Two-bedroom apartments with kitchens in a restored 80-year-old bungalow in Ravindrapuri, minutes from Assi Ghat.",
       url: "https://oneoffhotels.com/one-off-x/",
@@ -259,9 +259,9 @@ export const locationPageData = [
         "Every guest deserves an exceptional stay, including the four-legged ones. Enjoy stylish spaces, thoughtful comforts, and a design-led experience you'll both love.",
     },
     aboutLocation: {
-      title: "ONEOFF X ASSI",
+      title: "ONEOFF X",
       description: [
-        "ONEOFF X ASSI is a thoughtfully restored 80-year-old ancestral bungalow offering spacious, design-led apartments in Ravindrapuri—Varanasi’s most prestigious and serene residential neighborhood. Rooted in Wabi-Sabi philosophy, the property blends heritage character, handcrafted interiors, and modern comforts, just minutes from Assi Ghat. Ravindrapuri’s wide, tree-lined streets, cultural spaces, yoga centres, bookstores, and celebrated cafés create a calm yet connected setting, allowing guests to experience the spiritual rhythm of Kashi while returning to a quiet, refined sanctuary.",
+        "ONEOFF X is a thoughtfully restored 80-year-old ancestral bungalow offering spacious, design-led apartments in Ravindrapuri—Varanasi’s most prestigious and serene residential neighborhood. Rooted in Wabi-Sabi philosophy, the property blends heritage character, handcrafted interiors, and modern comforts, just minutes from Assi Ghat. Ravindrapuri’s wide, tree-lined streets, cultural spaces, yoga centres, bookstores, and celebrated cafés create a calm yet connected setting, allowing guests to experience the spiritual rhythm of Kashi while returning to a quiet, refined sanctuary.",
       ],
       link: {
         label: "VARANASI",
@@ -270,7 +270,7 @@ export const locationPageData = [
       },
     },
     rooms: {
-      title: "ONEOFF X ASSI",
+      title: "ONEOFF X",
       description: [
         "Each apartment is a spacious private residence featuring two large bedrooms with premium linens, a sunlit living area with deep seating and handcrafted jute, rattan, and linen details, and en-suite bathrooms fitted with high-quality fixtures and organic, artisanal toiletries. A fully equipped kitchen and dedicated dining space complete the experience, offering the comfort of home elevated by thoughtful design.",
       ],
@@ -364,7 +364,7 @@ export const locationPageData = [
   {
     slug: "the-south-delhi-edition",
     metaData: {
-      title: "ONEOFF THE SOUTH DELHI EDITION | GK II, New Delhi",
+      title: "ONEOFF : THE SOUTH DELHI EDITION | GK II, New Delhi",
       description:
         "A 13-room design hotel in Greater Kailash II with a private theatre, co-working space and pet-friendly rooms.",
       ogImage: "/the-south-delhi-edition/banner/Rectangle-4079.png",
@@ -372,7 +372,7 @@ export const locationPageData = [
     hotelSchema: {
       "@context": "https://schema.org",
       "@type": "Hotel",
-      name: "ONEOFF THE SOUTH DELHI EDITION",
+      name: "ONEOFF : THE SOUTH DELHI EDITION",
       description:
         "A 13-room design hotel in Greater Kailash II with a private theatre, co-working space and pet-friendly rooms.",
       url: "https://oneoffhotels.com/the-south-delhi-edition/",
@@ -407,11 +407,11 @@ export const locationPageData = [
     },
 
     aboutLocation: {
-      title: "ONEOFF THE SOUTH DELHI EDITION",
+      title: "ONEOFF : THE SOUTH DELHI EDITION",
       tagLine:
         "Design hotel in the heart of South Delhi's most coveted address.",
       description: [
-        "Rooted in the soul of Greater Kailash II, The South Delhi Edition is designed for those who know that how you stay shapes how you see a city. Set in a thoughtfully curated space where every room is a considered gesture and every corner carries character, this is not just a hotel - it is an extension of the neighbourhood itself. With individually designed rooms, the property embodies the ONEOFF ethos of singular spaces and intentional design. From handpicked textiles to locally sourced art, every element reflects the layered, confident personality of South Delhi - cosmopolitan yet rooted, refined yet real.",
+        "Rooted in the soul of Greater Kailash II, ONEOFF : The South Delhi Edition is designed for those who know that how you stay shapes how you see a city. Set in a thoughtfully curated space where every room is a considered gesture and every corner carries character, this is not just a hotel - it is an extension of the neighbourhood itself. With individually designed rooms, the property embodies the ONEOFF ethos of singular spaces and intentional design. From handpicked textiles to locally sourced art, every element reflects the layered, confident personality of South Delhi - cosmopolitan yet rooted, refined yet real.",
       ],
       link: {
         label: "DELHI",
@@ -424,7 +424,7 @@ export const locationPageData = [
       title: "DESIGN AS AN EXPERIENCE",
       subTitle: "SLEEP WITH US",
       description: [
-        "The modern traveller deserves more than a place to sleep. ONEOFF THE SOUTH DELHI EDITION is a space to think, unwind, host, and feel genuinely at home in one of India's most dynamic cities.",
+        "The modern traveller deserves more than a place to sleep. ONEOFF : THE SOUTH DELHI EDITION is a space to think, unwind, host, and feel genuinely at home in one of India's most dynamic cities.",
       ],
       links: [
         {
@@ -774,21 +774,39 @@ export const locationPageData = [
     slug: "one-off-downtown",
     metaData: {
       title: "ONEOFF DOWNTOWN | New Hotel in Varanasi",
-      description: "ONEOFF's newest Varanasi address. Opening soon.",
+      description: "ONEOFF's newest Varanasi address. Book direct with ONEOFF.",
       ogImage: "/home/upcoming-1.jpeg",
+    },
+    hotelSchema: {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      name: "ONEOFF DOWNTOWN",
+      description: "ONEOFF's newest Varanasi address. Book direct with ONEOFF.",
+      url: "https://oneoffhotels.com/one-off-downtown/",
+      image: "https://oneoffhotels.com/home/upcoming-1.jpeg",
+      telephone: contacts.contactCta.downtown,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "B-37/120, Jagannathpuri Colony, Mahmoorganj Road",
+        addressLocality: "Varanasi",
+        addressRegion: "Uttar Pradesh",
+        postalCode: "221010",
+        addressCountry: "IN",
+      },
+      hasMap: contacts.locationsAddress.downtown.link,
     },
     upComingData: {
       location: "VARANASI",
       title: "ONEOFF DOWNTOWN",
       description:
-        "ONEOFF's newest Varanasi address — Opening soon. Final room details, address, and opening date will be updated shortly.",
+        "ONEOFF's newest Varanasi address — B-37/120, Jagannathpuri Colony, Mahmoorganj Road, Varanasi, Uttar Pradesh 221010. Book direct or reach out to our team for details.",
       booking: {
-        label: "GET NOTIFIED",
-        href: contacts.bookingCta.downtownEnquiry,
+        label: "BOOK NOW",
+        href: contacts.bookingCta.downtownBooking,
       },
       link: {
-        label: "ENQUIRE: " + contacts.contactCta.reservations,
-        href: "tel:" + contacts.contactCta.reservations,
+        label: "ENQUIRE: " + contacts.contactCta.downtown,
+        href: "tel:" + contacts.contactCta.downtown,
       },
       images: ["/home/upcoming-1.jpeg", "/home/upcoming-2.jpeg"],
     },
@@ -802,7 +820,7 @@ export const locationPageData = [
     },
     upComingData: {
       location: "JAIPUR",
-      title: "ONEOFF JAIPUR — COMING SOON",
+      title: "ONEOFF JAIPUR COMING SOON",
       description:
         "A new ONEOFF design-led stay is coming to Jaipur. Register your interest below to be the first to know when bookings open.",
       booking: {
@@ -813,6 +831,30 @@ export const locationPageData = [
         label: "ENQUIRE: " + contacts.contactCta.reservations,
         href: "tel:" + contacts.contactCta.reservations,
       },
+      images: ["/upcoming1.png", "/upcoming2.png"],
+    },
+  },
+  {
+    slug: "indore",
+    metaData: {
+      title: "ONEOFF Indore | Coming Soon",
+      description: "A new ONEOFF hotel is coming to Indore.",
+      ogImage: "/upcoming1.png",
+    },
+    upComingData: {
+      location: "INDORE",
+      title: "ONEOFF INDORE COMING SOON",
+      description:
+        "A new ONEOFF design-led stay is coming to Indore. Register your interest below to be the first to know when bookings open.",
+      booking: {
+        label: "GET NOTIFIED",
+        href: contacts.bookingCta.indoreEnquiry,
+      },
+      link: {
+        label: "ENQUIRE: " + contacts.contactCta.reservations,
+        href: "tel:" + contacts.contactCta.reservations,
+      },
+      // TODO: Replace with Indore photos once shared by team
       images: ["/upcoming1.png", "/upcoming2.png"],
     },
   },

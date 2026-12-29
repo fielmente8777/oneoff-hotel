@@ -5,12 +5,12 @@ export const contacts = {
   ],
   locationsAddress: {
     delhi: {
-      name: "ONEOFF THE SOUTH DELHI EDITION",
+      name: "ONEOFF : THE SOUTH DELHI EDITION",
       address: "E-574, Greater Kailash II, New Delhi - 110048",
       link: "https://maps.app.goo.gl/hHhrw43xmbfPhzsC6",
     },
     assiGhat: {
-      name: "ONEOFF X ASSI",
+      name: "ONEOFF X",
       address:
         "B-1/84-P, Ravindrapuri Extension, opposite Bankati Hanuman Ji Temple, Varanasi",
       link: "https://maps.app.goo.gl/FgD9MJPbjd9bpYT67",
@@ -21,6 +21,12 @@ export const contacts = {
       address:
         "D-38/26-1NM, Hauz Katora, Varanasi, Next to Baba Thandai, Gadoliya, Varanasi - 221001",
       link: "https://maps.app.goo.gl/iJq98ec8oR4Cbg2X6",
+    },
+    downtown: {
+      name: "ONEOFF DOWNTOWN",
+      address:
+        "B-37/120, Jagannathpuri Colony, Mahmoorganj Road, Varanasi, Uttar Pradesh 221010, India",
+      link: "https://www.google.com/maps/search/?api=1&query=B-37%2F120%2C+Jagannathpuri+Colony%2C+Mahmoorganj+Road%2C+Varanasi%2C+Uttar+Pradesh+221010%2C+India",
     },
   },
 
@@ -33,16 +39,17 @@ export const contacts = {
   ],
   labelledPhones: [
     { label: "Reservations", number: "+91 99183 70278" },
-    { label: "South Delhi", number: "+91 92898 92779" },
-    { label: "X Assi", number: "+91 91199 50776" },
-    { label: "Dashashwamedh", number: "+91 77530 42847" },
+    { label: "ONEOFF DOWNTOWN", number: "+91 95595 68479" },
+    { label: "ONEOFF : THE SOUTH DELHI EDITION", number: "+91 92898 92779" },
+    { label: "ONEOFF X", number: "+91 91199 50776" },
+    { label: "ONEOFF DASHASHWAMEDH", number: "+91 77530 42847" },
   ],
   emails: ["reservations@oneoffhotels.com", "bookings@oneoffhotels.com"],
   socialMediaUrls: {
     // TODO: Update Facebook to https://www.facebook.com/oneoffhotels once username is set, and replace pin.it short link with full Pinterest profile URL
     facebook: "https://www.facebook.com/people/Oneoff-Hotels/61582249198787/",
     instagram:
-      "https://www.instagram.com/oneoffhotels?igsh=MTZ6aGp6c2NhYTd0YQ%3D%3D&utm_source=qr",
+      "https://www.instagram.com/oneoffhotels?bqrl=MTZ6aGp6c2NhYTd0YQ%3D%3D&utm_source=qr",
     linkedin:
       "https://www.linkedin.com/company/oneoff-hotels/posts/?feedView=all&viewAsMember=true",
     pinterest: "https://pin.it/6TqDiIPKL",
@@ -57,18 +64,29 @@ export const contacts = {
     oneOffDashashwamedh:
       "https://wa.me/917753042847?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20DASHASHWAMEDH.",
     oneOffXAssi:
-      "https://wa.me/919119950776?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20X%20ASSI.",
+      "https://wa.me/919119950776?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20X.",
     oneOffDelhi: "https://letsbook.me/booking/oneoffthesouthdelhiedition",
-    downtownEnquiry:
-      "https://wa.me/919918370278?text=Hi%2C%20please%20notify%20me%20when%20ONEOFF%20DOWNTOWN%20opens.",
+    downtownBooking: "https://letsbook.me/booking/oneoffdowntown",
+    downtownEnquiry: "https://letsbook.me/booking/oneoffdowntown",
     jaipurEnquiry:
       "https://wa.me/919918370278?text=Hi%2C%20please%20notify%20me%20when%20ONEOFF%20Jaipur%20opens.",
+    indoreEnquiry:
+      "https://wa.me/919918370278?text=Hi%2C%20please%20notify%20me%20when%20ONEOFF%20Indore%20opens.",
     toursEnquiry:
       "https://wa.me/917753042847?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20ONEOFF%20XPERIENCES%20tours.",
   },
   bookableProperties: [
     {
-      name: "ONEOFF THE SOUTH DELHI EDITION",
+      name: "ONEOFF DOWNTOWN",
+      city: "Varanasi",
+      slug: "oneoffdowntown",
+      pageHref: "/one-off-downtown/",
+      bookingType: "engine" as const,
+      bookingHref: "https://letsbook.me/booking/oneoffdowntown",
+      ctaLabel: "Book direct",
+    },
+    {
+      name: "ONEOFF : THE SOUTH DELHI EDITION",
       city: "New Delhi",
       slug: "oneoffthesouthdelhiedition",
       pageHref: "/the-south-delhi-edition/",
@@ -77,14 +95,14 @@ export const contacts = {
       ctaLabel: "Book direct",
     },
     {
-      name: "ONEOFF X ASSI",
+      name: "ONEOFF X",
       city: "Varanasi",
       slug: "one-off-x",
       pageHref: "/one-off-x/",
       bookingType: "whatsapp" as const,
       whatsappNumber: "919119950776",
       bookingHref:
-        "https://wa.me/919119950776?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20X%20ASSI.",
+        "https://wa.me/919119950776?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20X.",
       ctaLabel: "Book on WhatsApp",
     },
     {
@@ -101,6 +119,7 @@ export const contacts = {
   ],
   contactCta: {
     reservations: "+91 99183 70278",
+    downtown: "+91 95595 68479",
     delhi: "+91 92898 92779",
     xAssi: "+91 91199 50776",
     dashashwamedh: "+91 77530 42847",
@@ -112,7 +131,7 @@ export const contacts = {
     reservations: "https://wa.me/919918370278",
     delhi: "https://wa.me/message/G2JQBLWQB52KC1",
     xAssi:
-      "https://wa.me/919119950776?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20X%20ASSI.",
+      "https://wa.me/919119950776?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20X.",
     dashashwamedh:
       "https://wa.me/917753042847?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20DASHASHWAMEDH.",
     varanasi: "https://wa.me/message/OGSNGP4SG3LDE1",
