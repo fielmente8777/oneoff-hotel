@@ -22,7 +22,7 @@ export const DevelopBanner = ({
     <SectionWithContainer sectionClassName="relative">
       <div className="grid lg:grid-cols-5 grid-cols-1 gap-8 items-center">
         <div className="space-y-4 lg:col-span-3 col-span-1">
-          <p className=" ">{title}</p>
+          <p className="text-secondary">{title}</p>
           <h1 className="md:text-6xl text-3xl text-primary font-anton tracking-wider">
             {subTitle}
           </h1>

@@ -361,6 +361,20 @@
   }
 }
 
+footer {
+  .book_now,
+  .book_now::before,
+  .book_now::after,
+  .book_now_2,
+  .book_now_2::before,
+  .book_now_2::after,
+  .font-medium,
+  .font-semibold,
+  .font-bold {
+    font-weight: 400;
+  }
+}
+
 .pagination_serving,
 .pagination_testimonials {
   .swiper-pagination-bullet {
@@ -588,10 +602,18 @@
     justify-content: center;
     align-items: center;
     cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
     svg {
       color: var(--primary);
       width: 20px;
       height: 20px;
+      transition: color 0.3s ease;
+    }
+    &:hover {
+      background-color: var(--secondary);
+      svg {
+        color: #fff;
+      }
     }
     @media (width < 768px) {
       width: 30px;

@@ -10,6 +10,7 @@ interface UpcomingCafeProps {
   title: string;
   subTitle: string;
   cards: {
+    layout?: "center-tall" | "sides-tall";
     cafe: {
       src: string;
     }[];
@@ -17,7 +18,12 @@ interface UpcomingCafeProps {
 }
 
 const UpcomingCafe = ({ title, subTitle, cards }: UpcomingCafeProps) => {
-  const phoneViewCardsData = [...cards.flatMap((item) => item.cafe)];
+  // Deduplicate so mobile swipe shows each unique photo once
+  const phoneViewCardsData = Array.from(
+    new Map(
+      cards.flatMap((item) => item.cafe).map((photo) => [photo.src, photo])
+    ).values()
+  );
   return (
     <Section className="pb-0!">
       <div>
@@ -68,24 +74,34 @@ const UpcomingCafe = ({ title, subTitle, cards }: UpcomingCafeProps) => {
 
 export default UpcomingCafe;
 
-export const GridView = ({ cafe }: { cafe: { src: string }[] }) => {
-  const gridPattern = [
-    "row-span-2",
-    "row-span-4",
-    "row-span-2",
-    "row-span-2",
-    "row-span-2",
-  ];
+export const GridView = ({
+  cafe,
+  layout = "center-tall",
+}: {
+  cafe: { src: string }[];
+  layout?: "center-tall" | "sides-tall";
+}) => {
+  const gridPattern =
+    layout === "sides-tall"
+      ? ["row-span-4", "row-span-2", "row-span-4", "row-span-2"]
+      : [
+          "row-span-2",
+          "row-span-4",
+          "row-span-2",
+          "row-span-2",
+          "row-span-2",
+        ];
+
   return (
     <div className="grid grid-cols-3 grid-flow-row auto-rows-[11rem] gap-px">
       {cafe.map((item, index) => (
         <div
-          key={index}
-          className={`relative w-full h-full aspect-auto ${gridPattern[index]}`}
+          key={item.src + index}
+          className={`relative w-full h-full overflow-hidden ${gridPattern[index] || "row-span-2"}`}
         >
           <Image
             src={item.src}
-            alt={`ONEOFF upcoming café gallery image ${index + 1}`}
+            alt={`OFF-ROAST Cafe gallery image ${index + 1}`}
             fill
             sizes="34vw"
             className="object-cover"

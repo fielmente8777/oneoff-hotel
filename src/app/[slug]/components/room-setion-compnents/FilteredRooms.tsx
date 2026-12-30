@@ -89,11 +89,11 @@ const FilteredRooms: React.FC<{ rooms: NewRoomsProps["rooms"] }> = ({
           <span className="sr-only">Gallery</span>
         </button>
         <div className="absolute max-lg:inset-x-0 lg:max-w-[52rem] w-full text-secondary z-10 top-1/2 lg:left-1/2 lg:-translate-x-1/2 -translate-y-1/2 flex items-center justify-between">
-          <button className="new-room-prev md:w-12 w-8 aspect-square rounded-full bg-white flex items-center justify-center">
+          <button className="new-room-prev md:w-12 w-8 aspect-square rounded-full bg-white text-secondary hover:bg-secondary hover:text-white transition-colors duration-300 flex items-center justify-center">
             <span className="sr-only">previous</span>
             <GrPrevious />
           </button>
-          <button className="new-room-next md:w-12 w-8 aspect-square rounded-full bg-white flex items-center justify-center">
+          <button className="new-room-next md:w-12 w-8 aspect-square rounded-full bg-white text-secondary hover:bg-secondary hover:text-white transition-colors duration-300 flex items-center justify-center">
             <span className="sr-only">next</span>
             <GrNext />
           </button>

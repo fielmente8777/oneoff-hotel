@@ -53,6 +53,10 @@ export const navBarData: NavLinksProps[] = [
     href: "/develop-with-us/",
   },
   {
+    label: "Gallery",
+    href: "/gallery/",
+  },
+  {
     label: "Contact Us",
     href: "/contact-us/",
   },

@@ -32,15 +32,17 @@ const DevelopWithUsComponent = ({
               </h3>
             </div> */}
 
-            <div className="relative w-full aspect-[4/4.2] custom-shadow">
-              <Image
-                src={src}
-                alt="Develop with ONEOFF Hotels"
-                className="object-contain"
-                fill
-              />
-
-              {/* <div className="absolute -right-5 top-12 w-20 h-[95%] bg-secondary -z-10 lg:block hidden" /> */}
+            <div className="relative w-full md:aspect-[4/4.2] flex items-center justify-center custom-shadow">
+              <div className="relative w-fit max-w-full md:h-full">
+                <Image
+                  src={src}
+                  alt="Develop with ONEOFF Hotels"
+                  width={2624}
+                  height={3936}
+                  className="relative z-10 w-full h-auto md:w-auto md:h-full max-w-full block object-contain"
+                />
+                <div className="absolute -right-4 top-12 -bottom-4 left-6 bg-secondary z-0 hidden md:block" />
+              </div>
             </div>
             {/* {description && (
               <p className="md:text-lg text-center">{description[0]}</p>

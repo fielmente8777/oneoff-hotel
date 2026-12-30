@@ -98,6 +98,7 @@ export const locationPageData = [
         // "https://media.eazotel.com/one-off-hotels/vns/img-5.jpg",
         // "https://media.eazotel.com/one-off-hotels/vns/img-10.png",
       ],
+      galleryHref: "/gallery/?category=dashashwamedh",
     },
 
     aboutLocation: {
@@ -251,6 +252,8 @@ export const locationPageData = [
       //   "https://media.eazotel.com/one-off-hotels/ONE+OFF+MAIN+FILM/master.m3u8",
       videoSrc: "/video/ONE-OFF-X-ASSI.mp4",
       thumbNail: "/video/ONE-OFF-X-ASSI.webp",
+      showWatchFilm: true,
+      galleryHref: "/gallery/?category=oneoff-x",
     },
     petFriendly: {
       image: "/pets/Rectangle-4122.png",
@@ -404,6 +407,7 @@ export const locationPageData = [
         // "/develop-with-us/develop/Rectangle-4031.png",
         // "/the-south-delhi-edition/banner/Rectangle-4081.png",
       ],
+      galleryHref: "/gallery/?category=south-delhi",
     },
 
     aboutLocation: {
@@ -768,47 +772,6 @@ export const locationPageData = [
           image: "/the-south-delhi-edition/Rectangle-43.png",
         },
       ],
-    },
-  },
-  {
-    slug: "one-off-downtown",
-    metaData: {
-      title: "ONEOFF DOWNTOWN | New Hotel in Varanasi",
-      description: "ONEOFF's newest Varanasi address. Book direct with ONEOFF.",
-      ogImage: "/home/upcoming-1.jpeg",
-    },
-    hotelSchema: {
-      "@context": "https://schema.org",
-      "@type": "Hotel",
-      name: "ONEOFF DOWNTOWN",
-      description: "ONEOFF's newest Varanasi address. Book direct with ONEOFF.",
-      url: "https://oneoffhotels.com/one-off-downtown/",
-      image: "https://oneoffhotels.com/home/upcoming-1.jpeg",
-      telephone: contacts.contactCta.downtown,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "B-37/120, Jagannathpuri Colony, Mahmoorganj Road",
-        addressLocality: "Varanasi",
-        addressRegion: "Uttar Pradesh",
-        postalCode: "221010",
-        addressCountry: "IN",
-      },
-      hasMap: contacts.locationsAddress.downtown.link,
-    },
-    upComingData: {
-      location: "VARANASI",
-      title: "ONEOFF DOWNTOWN",
-      description:
-        "ONEOFF's newest Varanasi address — B-37/120, Jagannathpuri Colony, Mahmoorganj Road, Varanasi, Uttar Pradesh 221010. Book direct or reach out to our team for details.",
-      booking: {
-        label: "BOOK NOW",
-        href: contacts.bookingCta.downtownBooking,
-      },
-      link: {
-        label: "ENQUIRE: " + contacts.contactCta.downtown,
-        href: "tel:" + contacts.contactCta.downtown,
-      },
-      images: ["/home/upcoming-1.jpeg", "/home/upcoming-2.jpeg"],
     },
   },
   {

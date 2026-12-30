@@ -6,6 +6,7 @@ interface CardSectionProps {
     image: string;
     title: string;
     description: string[];
+    positionClass?: string;
   }[];
 }
 
@@ -27,6 +28,7 @@ export const Card: React.FC<CardSectionProps["cards"][0]> = ({
   image,
   title,
   description,
+  positionClass = "object-center",
 }) => {
   return (
     <div className="flex flex-col gap-4">
@@ -34,7 +36,7 @@ export const Card: React.FC<CardSectionProps["cards"][0]> = ({
         <Image
           src={image}
           alt={title}
-          className="object-cover"
+          className={`object-cover ${positionClass}`}
           fill
           sizes="(max-width: 400px) 100vw, 400px"
         />

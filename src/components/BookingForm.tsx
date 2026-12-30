@@ -96,12 +96,12 @@ export default function BookingForm() {
   // Shared field styles
   const fieldCls =
     "relative flex items-center gap-2.5 px-5 h-14 border-r-0 border-y-[0.5px] not-first:border-l-0 border-l  not-last:border-r  border-white/20 cursor-pointer hover:bg-white/5 transition-colors";
-  const labelCls = " text-white text-sm tracking-wide whitespace-nowrap truncate";
+  const labelCls = "text-white text-sm font-normal tracking-normal whitespace-nowrap truncate";
 
   return (
     <div className="w-full">
       {/* Bar */}
-      <div className="grid w-full lg:grid-cols-[1fr_1fr_1fr_auto] md:grid-cols-2 grid-cols-1 items-center bg-white/20 backdrop-blur-sm ">
+      <div className="grid w-full lg:grid-cols-[1fr_1fr_1fr_auto] md:grid-cols-2 grid-cols-1 items-center bg-white/10 backdrop-blur-[2px] ">
         {/* Location */}
         <div
           ref={locationRef}
@@ -142,7 +142,7 @@ export default function BookingForm() {
                   }}
                   className="block w-full px-4 py-3 text-left text-sm hover:bg-secondary/10 transition-colors"
                 >
-                  <span className="block font-semibold">{item.name}</span>
+                  <span className="block font-normal">{item.name}</span>
                   <span className="block text-xs text-foreground/80">
                     {item.city} · {item.ctaLabel}
                   </span>
@@ -213,7 +213,7 @@ export default function BookingForm() {
             placeholderText="Select Dates"
             dateFormat="MMM d, yyyy"
             ariaLabelledBy="booking-dates"
-            className="w-full bg-transparent placeholder:text-white text-white outline-none cursor-pointer"
+            className="w-full bg-transparent placeholder:text-white text-white text-sm font-normal outline-none cursor-pointer"
             wrapperClassName="w-full"
           />
         </div>
@@ -222,7 +222,7 @@ export default function BookingForm() {
         <button
           type="button"
           onClick={handleSearch}
-          className="h-14 px-7 bg-[#8b5a43] text-white text-[13px] font-medium tracking-widest uppercase hover:bg-[#734937] transition-colors whitespace-nowrap"
+          className="h-14 px-7 bg-[#8b5a43] text-white text-[13px] font-normal tracking-normal uppercase hover:bg-[#734937] transition-colors whitespace-nowrap"
         >
           Find a Room
         </button>

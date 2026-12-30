@@ -64,10 +64,10 @@ const Rooms: React.FC<RoomsProps> = ({
               )}
             />
             <div className="absolute z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 transform flex items-center justify-between w-[95%] gap-4">
-              <button className="button-prev w-10 box-shadow aspect-square bg-white rounded-full flex items-center justify-center">
+              <button className="button-prev w-10 box-shadow aspect-square bg-white text-secondary hover:bg-secondary hover:text-white transition-colors duration-300 rounded-full flex items-center justify-center">
                 <BtnPrevIcon />
               </button>
-              <button className="button-next w-10 box-shadow aspect-square bg-white rounded-full flex items-center justify-center">
+              <button className="button-next w-10 box-shadow aspect-square bg-white text-secondary hover:bg-secondary hover:text-white transition-colors duration-300 rounded-full flex items-center justify-center">
                 <BtnNextIcon />
               </button>
             </div>

@@ -22,7 +22,7 @@ const NavBar2 = () => {
 
   return (
     <div
-      className={`fixed flex inset-x-0 items-center justify-center top-0 z-50 transition-all ease-in-out duration-300 ${isScrolled ? "bg-background/95 backdrop-blur-sm border-b border-secondary/20" : "bg-transparent"}`}
+      className={`fixed flex inset-x-0 items-center justify-center top-0 z-50 transition-all ease-in-out duration-300 ${isScrolled ? "bg-background/95 backdrop-blur-sm" : "bg-transparent"}`}
     >
       <header className="w-full px-5 md:px-10 lg:px-12">
         <nav className="flex items-center justify-between py-3">
@@ -39,14 +39,14 @@ const NavBar2 = () => {
             />
           </Link>
 
-          <div className="flex items-center gap-7 xl:gap-9">
-            <ul className="xl:flex hidden items-center gap-7 xl:gap-8">
+          <div className="flex items-center gap-4 xl:gap-5">
+            <ul className="xl:flex hidden items-center gap-3 xl:gap-4">
               {navBarData.map((link, index) => {
                 return (
                   <li key={index + "vn"} className="relative nav">
                     <Link
                       href={link.href ? link.href : "#"}
-                      className={`relative text-nowrap tracking-[0.12em] py-2 uppercase font-medium text-[13px] flex items-center gap-1 transition-colors ${isScrolled ? "text-primary hover:text-secondary" : "text-white hover:text-white/80"}`}
+                      className={`relative text-nowrap tracking-normal py-2 uppercase font-normal text-[13px] flex items-center gap-0 transition-colors ${isScrolled ? "text-primary hover:text-secondary" : "text-white hover:text-white/80"}`}
                     >
                       {link.label}
                       <span className={`span-border ${isScrolled ? "bg-primary!" : "bg-white!"}`}></span>
@@ -65,13 +65,13 @@ const NavBar2 = () => {
                               key={subIndex + "sub"}
                             >
                               {subLink.location && (
-                                <span className="px-4 pt-3 pb-1 text-xs text-secondary font-semibold tracking-widest uppercase block">
+                                <span className="px-4 pt-3 pb-1 text-xs text-secondary font-normal tracking-normal uppercase block">
                                   {subLink.location}
                                 </span>
                               )}
                               <Link
                                 href={subLink.href ? subLink.href : "#"}
-                                className={`w-full py-2 px-4 tracking-wider flex flex-col gap-1 group font-semibold text-sm text-primary hover:bg-secondary/10 transition-colors ${pathName === subLink.href ? "bg-secondary !text-white" : ""}`}
+                                className={`w-full py-2 px-4 tracking-normal flex flex-col gap-1 group font-normal text-sm text-primary hover:bg-secondary/10 transition-colors ${pathName === subLink.href ? "bg-secondary !text-white" : ""}`}
                               >
                                 <span className="uppercase">
                                   {subLink.label}
@@ -97,7 +97,7 @@ const NavBar2 = () => {
                                                 ? nestedSubLink.href
                                                 : "#"
                                             }
-                                            className={`w-full text-nowrap py-2 px-4 flex items-center text-light gap-1 group uppercase font-semibold text-sm hover:bg-gray-200 ${pathName === nestedSubLink.href ? "bg-primary !text-white" : ""}`}
+                                            className={`w-full text-nowrap py-2 px-4 flex items-center text-light gap-1 group uppercase font-normal text-sm hover:bg-gray-200 ${pathName === nestedSubLink.href ? "bg-primary !text-white" : ""}`}
                                           >
                                             {nestedSubLink.label}
                                           </Link>
@@ -121,7 +121,7 @@ const NavBar2 = () => {
               hide
               label="Find a Room"
               variant={!isScrolled ? "secondary" : "primary"}
-              className="!h-11 !w-[13rem] duration-500 ease-in-out"
+              className="!h-10 !w-[10.5rem] duration-500 ease-in-out"
             />
 
             <div className="max-xl:block hidden">
@@ -169,8 +169,8 @@ export const ArrowUpRight = () => (
 
 export const FillDropDownIcon = () => (
   <svg
-    width={25}
-    height={24}
+    width={18}
+    height={18}
     viewBox="0 0 25 24"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"

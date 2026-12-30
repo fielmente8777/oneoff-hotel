@@ -179,7 +179,7 @@ const BoatTours: React.FC<BoatToursProps> = ({ cards }) => {
           <button
             type="button"
             aria-label="Previous experience"
-            className="button-prev w-10 aspect-square rounded-full bg-white flex items-center justify-center"
+            className="button-prev w-10 aspect-square rounded-full bg-white text-secondary hover:bg-secondary hover:text-white transition-colors duration-300 flex items-center justify-center"
           >
             <BtnPrevIcon />
           </button>
@@ -187,7 +187,7 @@ const BoatTours: React.FC<BoatToursProps> = ({ cards }) => {
           <button
             type="button"
             aria-label="Next experience"
-            className="button-next w-10 aspect-square rounded-full bg-white flex items-center justify-center"
+            className="button-next w-10 aspect-square rounded-full bg-white text-secondary hover:bg-secondary hover:text-white transition-colors duration-300 flex items-center justify-center"
           >
             <BtnNextIcon />
           </button>

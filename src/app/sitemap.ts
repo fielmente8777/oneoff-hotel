@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/jaipur/",
     "/indore/",
     "/culture/",
+    "/gallery/",
     "/xperiences/",
     "/develop-with-us/",
     "/contact-us/",

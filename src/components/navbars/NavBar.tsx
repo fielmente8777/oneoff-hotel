@@ -18,6 +18,8 @@ const NavBar = () => {
     "/one-off-dashashwamedh/",
     "/one-off-x/",
     "/the-south-delhi-edition/",
+    "/one-off-downtown/",
+    "/gallery/",
   ];
 
   if (pathName ? paths.includes(pathName) || pathName.includes("blog") : false)
@@ -26,7 +28,7 @@ const NavBar = () => {
   return (
     <>
     <div
-      className="fixed flex inset-x-0 items-center justify-center top-0 z-50 bg-background/95 backdrop-blur-sm border-b border-secondary/20"
+      className="fixed flex inset-x-0 items-center justify-center top-0 z-50 bg-background/95 backdrop-blur-sm"
     >
       <header className="w-full px-5 md:px-10 lg:px-12">
         <nav className="flex items-center justify-between py-3">
@@ -43,14 +45,14 @@ const NavBar = () => {
             />
           </Link>
 
-          <div className="flex items-center gap-7 xl:gap-9">
-            <ul className="xl:flex hidden items-center gap-7 xl:gap-8">
+          <div className="flex items-center gap-4 xl:gap-5">
+            <ul className="xl:flex hidden items-center gap-3 xl:gap-4">
               {navBarData.map((link, index) => {
                 return (
                   <li key={index + "vn"} className="relative nav">
                     <Link
                       href={link.href ? link.href : "#"}
-                      className="relative text-nowrap tracking-[0.12em] py-2 uppercase font-medium text-[13px] flex items-center gap-1 text-primary hover:text-secondary transition-colors"
+                      className="relative text-nowrap tracking-normal py-2 uppercase font-normal text-[13px] flex items-center gap-0 text-primary hover:text-secondary transition-colors"
                     >
                       {link.label}
                       <span className="span-border"></span>
@@ -69,13 +71,13 @@ const NavBar = () => {
                               key={subIndex + "sub"}
                             >
                               {subLink.location && (
-                                <span className="ps-4 pt-3 pb-1 text-xs text-secondary font-semibold tracking-widest block uppercase">
+                                <span className="ps-4 pt-3 pb-1 text-xs text-secondary font-normal tracking-normal block uppercase">
                                   {subLink.location}
                                 </span>
                               )}
                               <Link
                                 href={subLink.href ? subLink.href : "#"}
-                                className={`w-full tracking-wider py-2 px-4 flex flex-col gap-1 group font-semibold text-sm text-primary hover:bg-secondary/10 transition-colors ${pathName === subLink.href ? "bg-secondary !text-white" : ""}`}
+                                className={`w-full tracking-normal py-2 px-4 flex flex-col gap-1 group font-normal text-sm text-primary hover:bg-secondary/10 transition-colors ${pathName === subLink.href ? "bg-secondary !text-white" : ""}`}
                               >
                                 <span className="uppercase">
                                   {subLink.label}
@@ -102,7 +104,7 @@ const NavBar = () => {
                                                 ? nestedSubLink.href
                                                 : "#"
                                             }
-                                            className={`w-full text-nowrap py-2 px-4 flex items-center text-light gap-1 group uppercase font-semibold text-sm hover:bg-gray-200 ${pathName === nestedSubLink.href ? "bg-primary !text-white" : ""}`}
+                                            className={`w-full text-nowrap py-2 px-4 flex items-center text-light gap-1 group uppercase font-normal text-sm hover:bg-gray-200 ${pathName === nestedSubLink.href ? "bg-primary !text-white" : ""}`}
                                           >
                                             {nestedSubLink.label}
                                           </Link>
@@ -126,7 +128,7 @@ const NavBar = () => {
               hide
               label="Find a Room"
               variant="primary"
-              className="!h-11 !w-[13rem]"
+              className="!h-10 !w-[10.5rem]"
             />
 
             <div className="max-xl:block hidden">
@@ -169,8 +171,8 @@ export const ArrowUpRight = () => (
 
 export const FillDropDownIcon = () => (
   <svg
-    width={25}
-    height={24}
+    width={18}
+    height={18}
     viewBox="0 0 25 24"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"

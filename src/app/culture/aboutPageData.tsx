@@ -63,7 +63,8 @@ export const aboutPageData = {
   destination: {
     cards: [
       {
-        image: "/about-us/curated-destinations.png",
+        image: "/downtown/35_11zon.webp",
+        positionClass: "object-bottom",
         title: "CURATED DESTINATIONS",
         description: [
           "Every destination has a story waiting to be discovered. We curate remarkable stays that immerse you in local culture, timeless landscapes, and authentic experiences, turning every journey into a meaningful memory.",
@@ -71,7 +72,8 @@ export const aboutPageData = {
         ],
       },
       {
-        image: "/about-us/designed.png",
+        image: "/downtown/40.webp",
+        positionClass: "object-[50%_70%]",
         title: "DESIGNED FOR MODERN TRAVELLERS",
         description: [
           "Every room and shared space is thoughtfully designed with contemporary interiors, premium amenities, high-speed connectivity, and personalized service creating the perfect balance between work, relaxation, and exploration.",

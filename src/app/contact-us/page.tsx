@@ -1,10 +1,10 @@
 import EnquiryForm from "@/components/forms/EnquiryForm";
-import { AddressIcon, EmailIcon, PhoneIcon } from "@/utils/Icons";
+import SectionHeading from "@/components/typography/SectionHeading";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { FaWhatsapp } from "react-icons/fa";
 import Banner from "./components/Banner";
+import HotelAccordion from "./components/HotelAccordion";
 import { contactUsPageData } from "./contactUsPageData";
 
 export const metadata: Metadata = {
@@ -52,124 +52,199 @@ export default function ContactUs() {
 
   return (
     <main>
+      {/* Keep First Banner Component Unchanged */}
       <Banner {...contactUsPageData.bannerData} />
-      <div className="md:grid grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-secondary items-start">
-        {/* left side */}
-        <div className="space-y-4 p-6 md:p-10">
-          <h2 className="text-lg uppercase tracking-wider">
-            {contactUsData.title}
-          </h2>
 
-          <h3 className="md:text-5xl text-3xl text-primary font-anton tracking-wider">
-            {contactUsData.subTitle}
-          </h3>
+      {/* Centered Cream Intro Band with Bell Illustration */}
+      <section className="w-full bg-background pt-[56px] pb-[55px] px-6">
+        <div className="mx-auto max-w-4xl flex flex-col items-center text-center">
+          <SectionHeading
+            title={contactUsData.title}
+            subTitle={contactUsData.subTitle}
+            textCenter
+            wrapperClassName="gap-[8px]"
+            titleClassName="uppercase"
+            subTitleClassName="uppercase leading-tight"
+          />
 
-          <div className="relative w-full aspect-[4/2]">
+          <div className="relative w-full max-w-[420px] md:max-w-[520px] aspect-[4/1.5] mt-[40px]">
             <Image
               src="/Contact-Form-Image.png"
-              alt="Contact ONEOFF Hotels"
-              className="object-contain"
+              alt="Contact ONEOFF Hotels desk bell illustration"
               fill
+              sizes="(max-width: 768px) 90vw, 520px"
+              className="object-contain"
             />
           </div>
+        </div>
+      </section>
 
-          <div className="pt-4">
-            <h3 className="text-2xl font-anton uppercase tracking-wider text-primary mb-2">
-              Send an Enquiry
-            </h3>
-            <p className="text-sm text-foreground mb-4">
-              Enquiries go directly to our reservations team (
+      {/* Terracotta OUR HOTELS Interactive Accordion */}
+      <HotelAccordion hotels={contactUsData.hotels} />
+
+      {/* Reservations & Enquiry — Exact Figma node 1542:1599 */}
+      <section className="w-full bg-background py-14 lg:pt-[70px] lg:pb-[74px] px-6 md:px-12 lg:px-[102px]">
+        <div className="mx-auto max-w-[1236px] grid grid-cols-1 lg:grid-cols-[minmax(0,405px)_1px_minmax(0,653px)] gap-y-12 lg:gap-x-[60px] xl:gap-x-[88px] items-start justify-between">
+          {/* Left: Reservations */}
+          <div>
+            <h2 className="font-anton uppercase text-primary text-[2.25rem] md:text-[51px] leading-[1.2]">
+              RESERVATIONS
+            </h2>
+
+            <ul className="mt-[39px] space-y-[35px]">
+              <li className="flex items-center gap-[22px]">
+                <span className="relative w-[56px] h-[56px] shrink-0 flex items-center justify-center">
+                  <Image
+                    src="/contact-us/icons/circle.svg"
+                    alt=""
+                    width={56}
+                    height={56}
+                    unoptimized
+                    aria-hidden="true"
+                    className="absolute inset-0"
+                  />
+                  <Image
+                    src="/contact-us/icons/phone.svg"
+                    alt=""
+                    width={26}
+                    height={26}
+                    unoptimized
+                    aria-hidden="true"
+                    className="relative"
+                  />
+                </span>
+                <div>
+                  <span className="block text-[14px] leading-[1.35] text-secondary uppercase">
+                    CALL US
+                  </span>
+                  <Link
+                    href={`tel:${contactUsData.reservationsPhone}`}
+                    className="block text-[19px] sm:text-[21px] md:text-[23px] leading-[1.35] text-primary hover:text-secondary transition-colors whitespace-nowrap"
+                  >
+                    {contactUsData.reservationsPhone}
+                  </Link>
+                </div>
+              </li>
+
+              <li className="flex items-center gap-[22px]">
+                <span className="relative w-[56px] h-[56px] shrink-0 flex items-center justify-center">
+                  <Image
+                    src="/contact-us/icons/circle.svg"
+                    alt=""
+                    width={56}
+                    height={56}
+                    unoptimized
+                    aria-hidden="true"
+                    className="absolute inset-0"
+                  />
+                  <Image
+                    src="/contact-us/icons/mail.svg"
+                    alt=""
+                    width={26}
+                    height={26}
+                    unoptimized
+                    aria-hidden="true"
+                    className="relative"
+                  />
+                </span>
+                <div className="min-w-0">
+                  <span className="block text-[14px] leading-[1.35] text-secondary uppercase">
+                    EMAIL US
+                  </span>
+                  <Link
+                    href={`mailto:${contactUsData.email}`}
+                    className="block text-[19px] sm:text-[21px] md:text-[23px] leading-[1.35] text-primary hover:text-secondary transition-colors break-all sm:break-normal"
+                  >
+                    {contactUsData.email}
+                  </Link>
+                </div>
+              </li>
+
+              <li className="flex items-center gap-[22px]">
+                <span className="relative w-[56px] h-[56px] shrink-0 flex items-center justify-center">
+                  <Image
+                    src="/contact-us/icons/circle.svg"
+                    alt=""
+                    width={56}
+                    height={56}
+                    unoptimized
+                    aria-hidden="true"
+                    className="absolute inset-0"
+                  />
+                  <Image
+                    src="/contact-us/icons/whatsapp.svg"
+                    alt=""
+                    width={26}
+                    height={26}
+                    unoptimized
+                    aria-hidden="true"
+                    className="relative"
+                  />
+                </span>
+                <div>
+                  <span className="block text-[14px] leading-[1.35] text-secondary uppercase">
+                    WHATSAPP
+                  </span>
+                  <Link
+                    href={contactUsData.whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block text-[19px] sm:text-[21px] md:text-[23px] leading-[1.35] text-primary hover:text-secondary transition-colors"
+                  >
+                    Chat with us
+                  </Link>
+                </div>
+              </li>
+            </ul>
+
+            <div className="mt-[48px] lg:mt-[60px]">
               <Link
-                href={`mailto:${contactUsData.email}`}
-                className="underline text-secondary"
+                href="#our-hotels"
+                className="inline-flex items-center gap-[12px] text-[18px] leading-[1.35] text-primary underline underline-offset-4 hover:text-secondary transition-colors"
               >
-                {contactUsData.email}
+                <Image
+                  src="/contact-us/icons/pin.svg"
+                  alt=""
+                  width={21}
+                  height={21}
+                  unoptimized
+                  aria-hidden="true"
+                  className="shrink-0"
+                />
+                <span>Contact a hotel directly</span>
               </Link>
-              ).
-            </p>
-            <EnquiryForm />
+            </div>
+          </div>
+
+          {/* Exact Figma Vertical Rule */}
+          <div
+            aria-hidden="true"
+            className="hidden lg:block w-px h-[444px] bg-primary opacity-[0.27] mt-[2px]"
+          />
+
+          {/* Right: Send an Enquiry */}
+          <div className="pt-10 border-t border-primary/20 lg:border-t-0 lg:pt-0">
+            <div className="relative flex items-start justify-between gap-4">
+              <h2 className="font-anton uppercase text-primary text-[2.25rem] md:text-[51px] leading-[1.2]">
+                SEND AN ENQUIRY
+              </h2>
+              <Image
+                src="/contact-us/icons/monogram-rust.png"
+                alt=""
+                width={121}
+                height={83}
+                unoptimized
+                aria-hidden="true"
+                className="hidden sm:block shrink-0 -mt-[18px] sm:-mr-[27px] lg:-mr-[34px] w-[121px] h-[83px] object-contain"
+              />
+            </div>
+
+            <div className="mt-[36px] lg:mt-[49px]">
+              <EnquiryForm />
+            </div>
           </div>
         </div>
-
-        {/* right side */}
-        <div className="p-6 md:p-10">
-          <ul className="divide-y divide-secondary">
-            <li className="flex flex-col gap-3 py-6">
-              <span className="flex items-center gap-2 text-2xl font-anton uppercase tracking-wider">
-                <EmailIcon />
-                Email Address:
-              </span>
-              <Link
-                href={`mailto:${contactUsData.email}`}
-                className="text-lg text-primary hover:text-secondary transition-colors"
-              >
-                {contactUsData.email}
-              </Link>
-            </li>
-
-            <li className="flex flex-col gap-3 py-6">
-              <span className="flex items-center gap-2 text-2xl font-anton uppercase tracking-wider">
-                <PhoneIcon />
-                Phone Numbers:
-              </span>
-              <ul className="space-y-2">
-                {contactUsData.phones.map((phone) => (
-                  <li key={phone.label} className="text-lg text-primary">
-                    <span className="font-semibold">{phone.label}: </span>
-                    {/^[+\d]/.test(phone.number) ? (
-                      <Link
-                        href={`tel:${phone.number}`}
-                        className="hover:text-secondary transition-colors"
-                      >
-                        {phone.number}
-                      </Link>
-                    ) : (
-                      <span className="text-foreground">{phone.number}</span>
-                    )}
-                  </li>
-                ))}
-              </ul>
-              <Link
-                href={contactUsData.whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-2 w-fit px-5 py-2.5 bg-green-600 text-white text-sm uppercase tracking-wider hover:bg-green-700 transition-colors flex items-center gap-2"
-              >
-                <FaWhatsapp size={18} />
-                WhatsApp Reservations
-              </Link>
-            </li>
-
-            <li className="flex flex-col gap-4 py-6">
-              <span className="flex items-center gap-2 text-2xl font-anton uppercase tracking-wider">
-                <AddressIcon />
-                Our Addresses:
-              </span>
-              <div className="space-y-4">
-                {contactUsData.addresses.map((loc) => (
-                  <div key={loc.name} className="space-y-1">
-                    <p className="font-semibold text-primary text-base">
-                      {loc.name}
-                    </p>
-                    {loc.link ? (
-                      <Link
-                        href={loc.link}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-base text-foreground hover:text-secondary underline-offset-4 hover:underline transition-colors"
-                      >
-                        {loc.address}
-                      </Link>
-                    ) : (
-                      <p className="text-base text-foreground">{loc.address}</p>
-                    )}
-                  </div>
-                ))}
-              </div>
-            </li>
-          </ul>
-        </div>
-      </div>
+      </section>
     </main>
   );
 }

@@ -12,8 +12,8 @@ const UpcomingHotelsCard: React.FC<UpcomingHotelsProps["cards"][0]> = ({
   images,
 }) => {
   return (
-    <div className="grid w-full md:grid-cols-2 grid-cols-1 gap-4 md:gap-14">
-      <div className="flex flex-col gap-8 justify-between md:gap-14">
+    <div className="grid w-full md:grid-cols-2 grid-cols-1 gap-4 md:gap-14 items-stretch">
+      <div className="flex flex-col gap-8 md:gap-14">
         <div className="flex flex-col gap-4">
           <div className="flex items-center gap-1">
             <span className="text-secondary text-lg">
@@ -58,7 +58,7 @@ const UpcomingHotelsCard: React.FC<UpcomingHotelsProps["cards"][0]> = ({
             </Link>
           )}
         </div>
-        <div className="relative w-full aspect-[4/2.62] max-md:hidden">
+        <div className="relative w-full aspect-[4/2.62] mt-auto max-md:hidden">
           <Image
             src={(images ?? [])[0] || ""}
             alt={`${subTitle} — ${title} exterior preview`}
@@ -68,7 +68,7 @@ const UpcomingHotelsCard: React.FC<UpcomingHotelsProps["cards"][0]> = ({
           />
         </div>
       </div>
-      <div className="w-full relative md:aspect-[4/4.17] aspect-[4/4] max-md:hidden">
+      <div className="w-full relative md:aspect-[4/4.17] aspect-[4/4] md:self-end max-md:hidden">
         <Image
           src={(images ?? [])[1] || ""}
           alt={`${subTitle} — ${title} interior preview`}

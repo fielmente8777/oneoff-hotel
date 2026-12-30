@@ -34,7 +34,7 @@ const SectionHeading: React.FC<SectionHeadingDescProps> = ({
       {title && (
         <Headings
           level={asH1 ? 1 : 2}
-          className={`${titleClassName} ${mdTextCenter ? "md:text-center" : ""} ${textCenter ? "text-center mx-auto" : ""} ${smTextCenter ? "max-md:text-center" : ""} ${titleColor ? `text-${titleColor}` : "text-tertiary"}  text-lg `}
+          className={`${titleClassName} ${mdTextCenter ? "md:text-center" : ""} ${textCenter ? "text-center mx-auto" : ""} ${smTextCenter ? "max-md:text-center" : ""} ${titleColor ? `text-${titleColor}` : titleClassName.includes("text-") ? "" : "text-secondary"}  text-lg `}
           heading={title}
         />
       )}

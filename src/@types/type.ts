@@ -14,6 +14,10 @@ export interface BannerProps {
   subTitle?: string;
   description?: string;
   showBookingForm?: boolean;
+  showWatchFilm?: boolean;
+  filmLabel?: string;
+  galleryHref?: string;
+  galleryLabel?: string;
 }
 
 export interface ExploreExperienceDataProps {

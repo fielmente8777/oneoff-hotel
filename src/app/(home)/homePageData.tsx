@@ -5,6 +5,7 @@ export const homePageData = {
   bannerData: {
     videoSrc: "/video/ONE-OFF-GK-MAIN-VIDEO.mp4",
     thumbNail: "/video/ONE-OFF-GK-MAIN-VIDEO.webp",
+    showWatchFilm: true,
     // images: [
     //
     // "https://media.eazotel.com/one-off-hotels/home/img-5.jpg",
@@ -28,11 +29,11 @@ export const homePageData = {
       location: "VARANASI",
       subTitle: "ONEOFF DOWNTOWN",
       description:
-        "ONEOFF DOWNTOWN is our newest design-led address in Varanasi. Final details, photos, and opening date will be updated shortly.",
-      src: "/home/upcoming-1.jpeg",
+        "Our third hotel in Varanasi brings 14 design-led rooms, OFF-ROAST specialty coffee bar, and a curated design store to Mahmoorganj Road. Step inside for warm accents, good coffee, and a quiet sanctuary away from the city's rush.",
+      src: "/downtown/13.webp",
       images: [
-        "/home/upcoming-2.jpeg",
-        "/home/upcoming-1.jpeg",
+        "/downtown/25_11zon_11zon.webp",
+        "/downtown/13.webp",
       ],
       link: {
         label: "EXPLORE HOTEL",
@@ -184,65 +185,35 @@ export const homePageData = {
   ],
   upcomingCafe: {
     title: "CAFE CULTURE, REDEFINED",
-    subTitle: "OFF ROAST CAFE",
+    subTitle: "OFF-ROAST CAFE",
     cards: [
       {
+        layout: "center-tall" as const,
         cafe: [
-          {
-            src: "/cafe/0.webp",
-          },
-          {
-            src: "/cafe/9.webp",
-          },
-          {
-            src: "/cafe/2.webp",
-          },
-          {
-            src: "/cafe/6.webp",
-          },
-          {
-            src: "/cafe/10.webp",
-          },
+          { src: "/downtown/50.webp" },
+          { src: "/downtown/52_11zon.webp" },
+          { src: "/downtown/51.webp" },
+          { src: "/downtown/26_11zon.webp" },
+          { src: "/downtown/27_11zon_11zon.webp" },
         ],
       },
       {
+        layout: "sides-tall" as const,
         cafe: [
-          {
-            src: "https://media.eazotel.com/one-off-hotels/home/img-17.png",
-          },
-          {
-            src: "https://media.eazotel.com/one-off-hotels/home/img-15.png",
-          },
-          {
-            src: "https://media.eazotel.com/one-off-hotels/home/img-18.png",
-          },
-          {
-            src: "https://media.eazotel.com/one-off-hotels/home/img-20.png",
-          },
-
-          {
-            src: "https://media.eazotel.com/one-off-hotels/home/img-19.png",
-          },
+          { src: "/downtown/54.webp" },
+          { src: "/downtown/53_11zon.webp" },
+          { src: "/downtown/55_11zon.webp" },
+          { src: "/downtown/57.webp" },
         ],
       },
       {
+        layout: "center-tall" as const,
         cafe: [
-          {
-            src: "/home/cafe/cafe-1.webp",
-          },
-          {
-            src: "/home/cafe/cafe-2.webp",
-          },
-          {
-            src: "/home/cafe/cafe-3.webp",
-          },
-          {
-            src: "/home/cafe/cafe-4.webp",
-          },
-
-          {
-            src: "/home/cafe/cafe-5.webp",
-          },
+          { src: "/downtown/53_11zon.webp" },
+          { src: "/downtown/56.webp" },
+          { src: "/downtown/57.webp" },
+          { src: "/downtown/50.webp" },
+          { src: "/downtown/51.webp" },
         ],
       },
     ],

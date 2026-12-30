@@ -43,7 +43,7 @@ const Banner: React.FC<BannerProps> = ({ cards }) => {
           </div>
 
           <div className="flex flex-col gap-8">
-            <p className="text-lg ">{selectedCard?.title}</p>
+            <p className="text-lg text-secondary">{selectedCard?.title}</p>
             <h1 className="text-3xl lg:text-5xl font-anton tracking-widest">
               {selectedCard?.subtitle}
             </h1>

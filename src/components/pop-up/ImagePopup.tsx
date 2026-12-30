@@ -157,9 +157,9 @@ const ImagePopup = () => {
               onClick={handlePrev}
               aria-label="Previous image"
               className="absolute left-1 sm:left-3 md:left-5 z-50 text-white
-                bg-black/40 hover:bg-black/70 active:scale-95
+                bg-black/40 hover:bg-secondary hover:text-background active:scale-95
                 rounded-full p-2 sm:p-3
-                transition-[background-color,transform] duration-200 touch-manipulation"
+                transition-[background-color,color,transform] duration-200 touch-manipulation"
             >
               <FaChevronLeft className="text-base sm:text-xl md:text-2xl" />
             </button>
@@ -205,9 +205,9 @@ const ImagePopup = () => {
               onClick={handleNext}
               aria-label="Next image"
               className="absolute right-1 sm:right-3 md:right-5 z-50 text-white
-                bg-black/40 hover:bg-black/70 active:scale-95
+                bg-black/40 hover:bg-secondary hover:text-background active:scale-95
                 rounded-full p-2 sm:p-3
-                transition-[background-color,transform] duration-200 touch-manipulation"
+                transition-[background-color,color,transform] duration-200 touch-manipulation"
             >
               <FaChevronRight className="text-base sm:text-xl md:text-2xl" />
             </button>
@@ -221,7 +221,7 @@ const ImagePopup = () => {
             className="relative z-10 flex gap-2 sm:gap-3
               overflow-x-auto
               max-w-[calc(100vw-1rem)] sm:max-w-[85vw] md:max-w-3xl
-              px-2 pb-1
+              px-2 py-2
               scrollbar-none"
             style={{ scrollbarWidth: "none" }}
             onClick={(e) => e.stopPropagation()}

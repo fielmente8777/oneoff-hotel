@@ -28,7 +28,7 @@ const MobileNav: React.FC = () => {
     >
       <div className="w-[80%] h-full relative pointer-events-auto">
         <div className="w-full h-full bg-background py-4 ps-4">
-          <nav className="flex flex-col gap-2 h-full w-full  font-semibold text-primary">
+          <nav className="flex flex-col gap-2 h-full w-full font-normal text-primary">
             <div className="mb-4">
               <Link
                 href={"/"}
@@ -164,7 +164,7 @@ const MobileNav: React.FC = () => {
                   type="button"
                   aria-expanded={openBooking}
                   onClick={() => setOpenBooking((prev) => !prev)}
-                  className="w-full py-3 px-4 bg-secondary text-white uppercase text-sm tracking-widest flex items-center justify-between"
+                  className="w-full py-3 px-4 bg-secondary text-white uppercase text-sm tracking-normal font-normal flex items-center justify-between"
                 >
                   <span>Find a Room</span>
                   <svg
@@ -193,7 +193,7 @@ const MobileNav: React.FC = () => {
                         className="flex items-center justify-between gap-2 px-3 py-2.5 text-sm hover:bg-secondary/10 transition-colors"
                       >
                         <span className="flex flex-col text-left">
-                          <span className="font-semibold text-primary text-xs tracking-wide">
+                          <span className="font-normal text-primary text-xs tracking-normal">
                             {property.name}
                           </span>
                           <span className="text-xs text-foreground/80">
