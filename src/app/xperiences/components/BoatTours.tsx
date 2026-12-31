@@ -127,7 +127,7 @@ const BoatTours: React.FC<BoatToursProps> = ({ cards }) => {
                 id={makeId(card.title)}
                 className="grid md:grid-cols-2 grid-cols-1 gap-8 md:gap-14 items-stretch"
               >
-                <div className="flex flex-col gap-6 md:pb-16">
+                <div className="flex flex-col gap-6 md:pb-24 md:h-full">
                   <h2 className="md:text-5xl/tight text-2xl font-anton tracking-wider uppercase">
                     {card.title}
                   </h2>
@@ -148,7 +148,7 @@ const BoatTours: React.FC<BoatToursProps> = ({ cards }) => {
                     <p key={index}>{item}</p>
                   ))}
 
-                  <div className="flex flex-wrap items-center gap-6 md:mt-12">
+                  <div className="flex flex-wrap items-center gap-6 md:mt-auto md:pt-6">
                     <LinkButton
                       href={`https://wa.me/917753042847?text=${encodeURIComponent(`I'd like to book the ${card.title} on [date]`)}`}
                       target="_blank"

@@ -35,6 +35,7 @@ export default function Home() {
         {...homePageData.aboutHomePage}
         wrapperClassName="max-w-[45rem]"
         asH1
+        showLogo={false}
       >
         <HomeAmenities />
       </HomeAbout>

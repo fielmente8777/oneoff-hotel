@@ -74,9 +74,9 @@ const UpcomingCafe: React.FC<UpcomingCafeProps> = ({
   }, [isPaused, slideCount]);
 
   return (
-    <Section className="bg-background" defaultPadding={false}>
+    <Section className="bg-background border-b border-secondary" defaultPadding={false}>
       <div
-        className="w-full px-4 md:px-8 lg:px-8 py-12 md:py-16 lg:py-20"
+        className="w-full px-4 md:px-8 lg:px-8 2xl:max-w-[100rem] 2xl:mx-auto py-12 md:py-16 lg:py-20"
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
       >
@@ -138,11 +138,15 @@ const UpcomingCafe: React.FC<UpcomingCafeProps> = ({
             />
 
             <div className="flex-1 flex items-center lg:justify-end">
-              <p className="md:text-lg text-primary lg:text-right max-w-[540px]">
+              <p className="md:text-lg text-primary lg:text-right max-w-[620px]">
                 Good vibes, strong coffee and a table with your name
-                <br className="hidden lg:block" /> on it. &ldquo;OFF ROAST&rdquo; is
-                ONEOFF&apos;s own cafe, made for slow
-                <br className="hidden lg:block" /> mornings and long conversations.
+                <br className="hidden lg:block" />{" "}
+                <span className="2xl:whitespace-nowrap">
+                  on it. &ldquo;OFF ROAST&rdquo; is ONEOFF&apos;s own cafe, made
+                  for slow
+                </span>
+                <br className="hidden lg:block" /> mornings and long
+                conversations.
               </p>
             </div>
           </div>

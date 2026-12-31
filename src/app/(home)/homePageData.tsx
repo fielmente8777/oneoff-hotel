@@ -17,7 +17,7 @@ export const homePageData = {
     // ],
   },
   aboutHomePage: {
-    title: "HOTELS, EXPERIENCE THE EXTRAORDINARY",
+    title: "EXPERIENCE THE EXTRAORDINARY",
     subTitle: "DESIGN-LED STAYS",
     description:
       "In a world of cookie-cutter hotels and predictable stays, ONEOFF dares to be different. We craft spaces that break the mold, designed not just to be seen but to be felt. Every room, and every experience is a one-of-a-kind creation, blending design, comfort, and a deep connection to its surroundings. Our brand embodies individuality and personalization. Here, your stay is never just a room, it’s a bespoke experience, a mood, a moment.",
@@ -199,12 +199,12 @@ export const homePageData = {
           alt: "OFF ROAST Cafe gallery image 4",
         },
         {
-          src: "/downtown/cafe-5.png",
-          alt: "OFF ROAST Cafe gallery image 5",
-        },
-        {
           src: "/downtown/cafe-6.png",
           alt: "OFF ROAST Cafe gallery image 6",
+        },
+        {
+          src: "/downtown/cafe-5.png",
+          alt: "OFF ROAST Cafe gallery image 5",
         },
       ],
       right: [

@@ -24,11 +24,11 @@ const NavBar2 = () => {
     <div
       className={`fixed flex inset-x-0 items-center justify-center top-0 z-50 transition-all ease-in-out duration-300 ${isScrolled ? "bg-background/95 backdrop-blur-sm border-b border-secondary/20" : "bg-transparent"}`}
     >
-      <header className="w-full px-5 md:px-10 lg:px-12">
-        <nav className="flex items-center justify-between py-3">
+      <header className="w-full px-5 md:px-10 lg:px-12 min-[2000px]:px-16">
+        <nav className="flex items-center justify-between py-3 min-[2000px]:py-4">
           <Link
             href={"/"}
-            className="block relative md:h-[3.5rem] h-[2.5rem] md:aspect-[4/1.25] aspect-[3/1] shrink-0"
+            className="block relative md:h-[3.5rem] min-[2000px]:h-[4.25rem] h-[2.5rem] md:aspect-[4/1.25] aspect-[3/1] shrink-0"
           >
             <Image
               src="/logo1.png"
@@ -39,14 +39,14 @@ const NavBar2 = () => {
             />
           </Link>
 
-          <div className="flex items-center gap-4 xl:gap-5">
-            <ul className="xl:flex hidden items-center gap-3 xl:gap-4">
+          <div className="flex items-center gap-4 xl:gap-5 min-[2000px]:gap-7">
+            <ul className="xl:flex hidden items-center gap-3 xl:gap-4 min-[2000px]:gap-6">
               {navBarData.map((link, index) => {
                 return (
                   <li key={index + "vn"} className="relative nav">
                     <Link
                       href={link.href ? link.href : "#"}
-                      className={`relative text-nowrap tracking-[0.12em] py-2 uppercase font-normal text-[13px] flex items-center gap-0 transition-colors ${isScrolled ? "text-primary hover:text-secondary" : "text-white hover:text-white/80"}`}
+                      className={`relative text-nowrap tracking-[0.12em] py-2 uppercase font-normal text-[13px] min-[2000px]:text-[16px] flex items-center gap-0 transition-colors ${isScrolled ? "text-primary hover:text-secondary" : "text-white hover:text-white/80"}`}
                     >
                       {link.label}
                       <span className={`span-border ${isScrolled ? "bg-primary!" : "bg-white!"}`}></span>
@@ -121,7 +121,7 @@ const NavBar2 = () => {
               hide
               label="Find a Room"
               variant={!isScrolled ? "secondary" : "primary"}
-              className="!h-10 !w-[10.5rem] duration-500 ease-in-out"
+              className="!h-10 !w-[10.5rem] min-[2000px]:!h-12 min-[2000px]:!w-[12.5rem] min-[2000px]:!text-[15px] duration-500 ease-in-out"
             />
 
             <div className="max-xl:block hidden">

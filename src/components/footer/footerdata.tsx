@@ -69,7 +69,7 @@ export const footerData: FooterDataProps = {
         { label: "Culture", href: "/culture/" },
         { label: "Xperiences", href: "/xperiences/" },
         { label: "Gallery", href: "/gallery/" },
-        { label: "Contact", href: "/contact-us/" },
+        { label: "Contact Us", href: "/contact-us/" },
         { label: "Blog", href: "/blog/" },
         { label: "Develop with us", href: "/develop-with-us/" },
         { label: "Privacy Policy", href: "/privacy-policy/" },
