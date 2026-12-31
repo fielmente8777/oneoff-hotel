@@ -22,7 +22,7 @@ export const downtownPageData = {
   metaData: {
     title: "ONEOFF DOWNTOWN | Design Hotel on Mahmoorganj Road, Varanasi",
     description:
-      "Our third hotel in Varanasi brings 14 rooms, OFF-ROAST specialty coffee bar, and a curated design store to Mahmoorganj Road. Book direct with ONEOFF.",
+      "Our third hotel in Varanasi brings 14 rooms, OFF ROAST specialty coffee bar, and a curated design store to Mahmoorganj Road. Book direct with ONEOFF.",
     ogImage: "/home/upcoming-1.jpeg",
   },
   hotelSchema: {
@@ -30,7 +30,7 @@ export const downtownPageData = {
     "@type": "Hotel",
     name: "ONEOFF DOWNTOWN",
     description:
-      "Our third hotel in Varanasi brings 14 rooms, OFF-ROAST specialty coffee bar, and a curated design store to Mahmoorganj Road. Book direct with ONEOFF.",
+      "Our third hotel in Varanasi brings 14 rooms, OFF ROAST specialty coffee bar, and a curated design store to Mahmoorganj Road. Book direct with ONEOFF.",
     url: "https://oneoffhotels.com/one-off-downtown/",
     image: "https://oneoffhotels.com/home/upcoming-1.jpeg",
     telephone: contacts.contactCta.downtown,
@@ -48,15 +48,15 @@ export const downtownPageData = {
     title: "ONEOFF DOWNTOWN",
     filmLabel: "WATCH FILM",
     filmVideoSrc: "/downtown/downtown-banner-video.mp4",
-    filmPoster: "/downtown/25_11zon_11zon.webp",
+    filmPoster: "/downtown/new-1.webp",
     galleryLabel: "VIEW GALLERY",
   },
   about: {
     eyebrow: "THE HOTEL",
     title: "A NEW SIDE OF VARANASI",
     description: [
-      "Our third hotel in Varanasi brings 14 rooms, a specialty coffee bar and a design store to Mahmoorganj Road. Step inside and you’ll spot the things we fell for first. A curved mirror on the landing. A pair of bright red chairs. Painted horses above the bed.",
-      "Come downstairs for a coffee with the neighbours, then head out to the ghats. We’ll keep a quiet room ready for you.",
+      "Named after the idea of Downtown as a city’s evolving urban lifestyle centre, our third hotel in Varanasi introduces a cosmopolitan sensibility alongside the city’s rich cultural identity. Bringing 14 thoughtfully designed rooms, specialty coffee bar OFF ROAST, and our in-house design and merchandise store OFF SUPPLY under one roof, it is a hotel shaped to be much more than a place to check in and check out.",
+      "Contemporary elements sit comfortably alongside antique pieces, creating an intimate, personal stay where old and new coexist without overpowering each other. Come downstairs for a morning coffee, discover something unusual in the store, then head out to explore the ghats.",
     ],
     image: "/downtown/25_11zon_11zon.webp",
     imageAlt: "ONEOFF DOWNTOWN seating corner and warm interior",
@@ -65,7 +65,7 @@ export const downtownPageData = {
     eyebrow: "DESIGN AS AN EXPERIENCE",
     title: "SLEEP WITH US",
     description:
-      "Five ways to stay, from a hideaway for two to a 500 sq. ft. studio. Every room comes with crisp percale cotton sheets, handpicked bath amenities and a little peace and quiet.",
+      "Five ways to stay, every room comes with crisp percale cotton sheets, handpicked bath amenities and a little peace and quiet.",
     // TODO: Replace placeholder room images & confirm exact room numbers/specs per category
     items: [
       {
@@ -192,18 +192,18 @@ export const downtownPageData = {
   petFriendly: {
     eyebrow: "PET FRIENDLY",
     title: "BRING THE WHOLE PACK",
-    image: "/downtown/39.webp",
+    image: "/downtown/new-2.webp",
     imageAlt: "Pet-friendly stay at ONEOFF DOWNTOWN",
   },
   offRoast: {
     eyebrow: "Specialty coffee bar",
-    title: "OFF-ROAST",
+    title: "OFF ROAST",
     description:
-      "Tucked into our foyer, OFF-ROAST brings true specialty coffee culture to Varanasi. With top-tier espresso equipment and carefully sourced beans, it’s designed to be the city’s new living room, whether you’re a hotel guest starting your morning or a local dropping in for the best pour in town.",
+      "Tucked into our foyer, OFF ROAST brings true specialty coffee culture and a cosmopolitan cafe sensibility to Varanasi. Built for slow mornings, casual meetings, and long conversations, it is designed as an everyday social space welcoming both hotel guests and the city’s evolving local audience.",
     secondaryImage: "/downtown/26_11zon.webp",
-    secondaryImageAlt: "OFF-ROAST specialty coffee bar seating",
+    secondaryImageAlt: "OFF ROAST specialty coffee bar seating",
     primaryImage: "/downtown/27_11zon_11zon.webp",
-    primaryImageAlt: "OFF-ROAST specialty coffee bar interior",
+    primaryImageAlt: "OFF ROAST specialty coffee bar interior",
   },
   retailCards: [
     {
@@ -211,15 +211,15 @@ export const downtownPageData = {
       title: "THE DESIGN STORE",
       description:
         "We noticed guests kept asking where we sourced our decor. So, we made the hotel shoppable. Featuring 50 to 60+ curated pieces, from sculptural vases to candle stands and signature accents, our in-house Design Store lets you take a piece of the ONEOFF aesthetic home with you.",
-      highlight: "50–60+ Curated Pieces",
+      highlight: "50 to 60+ Curated Pieces",
       image: "/downtown/28_11zon_11zon.webp",
     },
     {
-      eyebrow: "Lifestyle & Merch Label",
-      title: "OFF-SUPPLY",
+      eyebrow: "Design & Merchandise Store",
+      title: "OFF SUPPLY",
       description:
-        "Our dedicated lifestyle and merch label, offering signature ONEOFF goods crafted for everyday life beyond the checkout desk. We want all our guests to take a bit of ONEOFF to their homes.",
-      highlight: "Signature ONEOFF Goods",
+        "More than a conventional hotel retail outlet, OFF SUPPLY brings together thoughtfully curated merchandise and distinctive pieces, including one-of-a-kind antique finds that lend the space a sense of discovery. It is an invitation to take home a little piece of the ONEOFF universe.",
+      highlight: "Curated Goods & Antique Finds",
       image: "/downtown/29_11zon_11zon.webp",
     },
   ],
@@ -286,7 +286,7 @@ export const downtownPageData = {
       {
         question: "Can I visit the coffee bar without staying?",
         answer:
-          "Yes — OFF-ROAST in our foyer welcomes both hotel guests and Varanasi locals dropping in for specialty coffee.",
+          "Yes, OFF ROAST in our foyer welcomes both hotel guests and Varanasi locals dropping in for specialty coffee.",
       },
       {
         question: "Is parking available?",
@@ -299,7 +299,7 @@ export const downtownPageData = {
     title: "COME GET YOUR KEY",
     buttonLabel: "FIND A ROOM",
     buttonHref: contacts.bookingCta.downtownBooking,
-    image: "/downtown/38_11zon.webp",
+    image: "/downtown/new-3.webp",
     imageAlt: "Check in to ONEOFF DOWNTOWN in Varanasi",
   },
 };

@@ -42,7 +42,7 @@ const HomeAmenities: React.FC = () => {
         {items.map((item) => (
           <div
             key={item.label}
-            className="group flex flex-col items-center gap-3.5 text-primary hover:text-secondary transition-colors duration-200"
+            className="group flex flex-col items-center gap-3.5 text-primary hover:text-secondary active:text-secondary transition-colors duration-200 cursor-default"
           >
             <div className="flex items-center justify-center text-secondary">{item.icon}</div>
             <span className="text-xs md:text-[13px] font-medium tracking-[0.14em] uppercase text-center whitespace-pre-line leading-relaxed">

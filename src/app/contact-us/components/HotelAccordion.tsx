@@ -49,7 +49,7 @@ const HotelAccordion: React.FC<HotelAccordionProps> = ({ hotels }) => {
             <br className="hidden lg:block" />
             Call the front desk directly.
           </p>
-          <div className="pt-8 hidden sm:block">
+          <div className="pt-6 sm:pt-8">
             <OurHotelsRouteIcon />
           </div>
         </div>

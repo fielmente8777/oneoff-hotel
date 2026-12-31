@@ -33,11 +33,6 @@ export const navBarData: NavLinksProps[] = [
         href: "/jaipur/",
         sub: "An upcoming minimalist stay inspired by the Pink City’s heritage.",
       },
-      {
-        label: "ONEOFF Indore (Coming soon)",
-        href: "/indore/",
-        sub: "A new ONEOFF design-led stay coming soon to Indore.",
-      },
     ],
   },
   {

@@ -1589,9 +1589,9 @@ export const ZoomIcon = () => (
 
 export const DesignLedStaysIcon = () => (
   <svg
-    width={48}
-    height={48}
-    viewBox="0 0 36 36"
+    width={64}
+    height={64}
+    viewBox="3 3 30 30"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
     aria-hidden="true"
@@ -1599,27 +1599,27 @@ export const DesignLedStaysIcon = () => (
     <path
       d="M17 30V6L27 10V30"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinecap="round"
       strokeLinejoin="round"
     />
     <path
       d="M9 30V14L17 11"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinecap="round"
       strokeLinejoin="round"
     />
     <path
       d="M6 30H30"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinecap="round"
     />
     <path
       d="M20.5 14.5H23.5M20.5 19H23.5M20.5 23.5H23.5M12.5 19H13.8M12.5 23.5H13.8"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinecap="round"
     />
   </svg>
@@ -1627,9 +1627,9 @@ export const DesignLedStaysIcon = () => (
 
 export const AnytimeBreakfastIcon = () => (
   <svg
-    width={48}
-    height={48}
-    viewBox="0 0 36 36"
+    width={64}
+    height={64}
+    viewBox="3 3 30 30"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
     aria-hidden="true"
@@ -1637,19 +1637,19 @@ export const AnytimeBreakfastIcon = () => (
     <path
       d="M7 24C7 17.925 11.925 13 18 13C24.075 13 29 17.925 29 24H7Z"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinejoin="round"
     />
     <path
       d="M4.5 27H31.5"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinecap="round"
     />
     <path
       d="M18 10V13M15.5 10H20.5"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinecap="round"
     />
   </svg>
@@ -1657,9 +1657,9 @@ export const AnytimeBreakfastIcon = () => (
 
 export const ExperiencesIcon = () => (
   <svg
-    width={48}
-    height={48}
-    viewBox="0 0 36 36"
+    width={64}
+    height={64}
+    viewBox="3 3 30 30"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
     aria-hidden="true"
@@ -1667,25 +1667,25 @@ export const ExperiencesIcon = () => (
     <path
       d="M11 8H25L20 17H16L11 8Z"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinejoin="round"
     />
     <path
       d="M14.5 17H21.5L25 28H11L14.5 17Z"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinejoin="round"
     />
     <path
       d="M12.2 24H23.8"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinecap="round"
     />
     <path
       d="M23.5 12H25.5C26.6 12 27.5 11.1 27.5 10C27.5 8.9 26.6 8 25.5 8H25"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinecap="round"
       strokeLinejoin="round"
     />
@@ -1694,9 +1694,9 @@ export const ExperiencesIcon = () => (
 
 export const DiningIcon = () => (
   <svg
-    width={48}
-    height={48}
-    viewBox="0 0 36 36"
+    width={64}
+    height={64}
+    viewBox="3 3 30 30"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
     aria-hidden="true"
@@ -1704,31 +1704,31 @@ export const DiningIcon = () => (
     <path
       d="M12.5 8L15.8 18.5C16.3 20.1 15.3 21.8 13.7 22.3C12.1 22.8 10.4 21.8 9.9 20.2L6.6 9.7L12.5 8Z"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinejoin="round"
     />
     <path
       d="M13.7 22.3L15.4 28M12.7 28.8L18.1 27.1"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinecap="round"
     />
     <path
       d="M23.5 8L29.4 9.7L26.1 20.2C25.6 21.8 23.9 22.8 22.3 22.3C20.7 21.8 19.7 20.1 20.2 18.5L23.5 8Z"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinejoin="round"
     />
     <path
       d="M22.3 22.3L20.6 28M17.9 27.1L23.3 28.8"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinecap="round"
     />
     <path
       d="M18 5.5V7.5M15.2 6.5L16.3 7.9M20.8 6.5L19.7 7.9"
       stroke="currentColor"
-      strokeWidth={1.4}
+      strokeWidth={0.9}
       strokeLinecap="round"
     />
   </svg>
@@ -1736,9 +1736,9 @@ export const DiningIcon = () => (
 
 export const EventsIcon = () => (
   <svg
-    width={48}
-    height={48}
-    viewBox="0 0 36 36"
+    width={64}
+    height={64}
+    viewBox="3 3 30 30"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
     aria-hidden="true"
@@ -1750,18 +1750,18 @@ export const EventsIcon = () => (
       height={20}
       rx={2}
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
     />
     <path
       d="M7 15H29M13 6V11M23 6V11"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinecap="round"
     />
     <path
       d="M14 21.5L16.8 24.3L22.5 18.5"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinecap="round"
       strokeLinejoin="round"
     />
@@ -1770,9 +1770,9 @@ export const EventsIcon = () => (
 
 export const PetFriendlyHeartIcon = () => (
   <svg
-    width={48}
-    height={48}
-    viewBox="0 0 36 36"
+    width={64}
+    height={64}
+    viewBox="3 3 30 30"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
     aria-hidden="true"
@@ -1780,7 +1780,7 @@ export const PetFriendlyHeartIcon = () => (
     <path
       d="M18 29.5C18 29.5 7 23.1 7 14.8C7 11.2 9.7 8.5 13.1 8.5C15.2 8.5 17 9.6 18 11.3C19 9.6 20.8 8.5 22.9 8.5C26.3 8.5 29 11.2 29 14.8C29 23.1 18 29.5 18 29.5Z"
       stroke="currentColor"
-      strokeWidth={1.6}
+      strokeWidth={1}
       strokeLinejoin="round"
     />
     <circle cx={14.5} cy={15.2} r={1.2} fill="currentColor" />
@@ -1952,27 +1952,33 @@ export const OurHotelsRouteIcon = () => (
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
     aria-hidden="true"
+    className="overflow-visible"
   >
     <path
+      pathLength={100}
+      className="route-draw-path"
       d="M7.8418 102.143C32.9327 86.4286 70.5691 124.143 94.0918 102.143C112.91 83.2858 75.2736 66.0001 72.1373 88.0001C67.4327 117.857 114.478 127.286 158.387 103.714"
       strokeWidth="2.5"
       strokeLinecap="round"
       strokeLinejoin="round"
       stroke="#FBF6E3"
     />
-    <path
-      d="M158.387 103.714C153.682 94.2856 122.318 64.4285 122.318 42.4285C122.318 32.8428 126.118 23.6497 132.882 16.8716C139.647 10.0935 148.821 6.28564 158.387 6.28564C167.952 6.28564 177.127 10.0935 183.891 16.8716C190.655 23.6497 194.455 32.8428 194.455 42.4285C194.455 64.4285 163.091 94.2856 158.387 103.714Z"
-      strokeWidth="2.5"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      stroke="#FBF6E3"
-    />
-    <path
-      d="M170.933 42.4286C170.933 49.3716 165.316 55 158.387 55C151.459 55 145.842 49.3716 145.842 42.4286C145.842 35.4856 151.459 29.8572 158.387 29.8572C165.316 29.8572 170.933 35.4856 170.933 42.4286Z"
-      strokeWidth="2.5"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      stroke="#FBF6E3"
-    />
+    <g className="route-pin-float">
+      <path
+        d="M158.387 103.714C153.682 94.2856 122.318 64.4285 122.318 42.4285C122.318 32.8428 126.118 23.6497 132.882 16.8716C139.647 10.0935 148.821 6.28564 158.387 6.28564C167.952 6.28564 177.127 10.0935 183.891 16.8716C190.655 23.6497 194.455 32.8428 194.455 42.4285C194.455 64.4285 163.091 94.2856 158.387 103.714Z"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        stroke="#FBF6E3"
+      />
+      <path
+        className="route-pin-dot"
+        d="M170.933 42.4286C170.933 49.3716 165.316 55 158.387 55C151.459 55 145.842 49.3716 145.842 42.4286C145.842 35.4856 151.459 29.8572 158.387 29.8572C165.316 29.8572 170.933 35.4856 170.933 42.4286Z"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        stroke="#FBF6E3"
+      />
+    </g>
   </svg>
 );

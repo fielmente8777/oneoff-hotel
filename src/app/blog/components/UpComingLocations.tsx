@@ -21,11 +21,11 @@ const UpComingLocations: React.FC<UpComingLocationsProps> = ({
   return (
     <SectionWithContainer sectionClassName="upcoming-class">
       <div className="flex flex-col md:flex-row items-center justify-between gap-8">
-        <div className="relative max-w-[360px] aspect-[4/5] w-full">
+        <div className="group relative max-w-[360px] aspect-[4/5] w-full overflow-hidden">
           <Image
             src={images[0]}
             alt="image"
-            className="object-contain"
+            className="object-contain transition-transform duration-700 ease-out group-hover:scale-[1.07] group-active:scale-[1.07]"
             fill
             sizes="(max-width: 400px) 100vw, 400px"
           />
@@ -44,11 +44,11 @@ const UpComingLocations: React.FC<UpComingLocationsProps> = ({
             {link.label}
           </Link>
         </div>
-        <div className="relative max-w-[360px] aspect-[4/5] w-full">
+        <div className="group relative max-w-[360px] aspect-[4/5] w-full overflow-hidden">
           <Image
             src={images[1]}
             alt="image"
-            className="object-contain"
+            className="object-contain transition-transform duration-700 ease-out group-hover:scale-[1.07] group-active:scale-[1.07]"
             fill
             sizes="(max-width: 400px) 100vw, 400px"
           />

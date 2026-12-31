@@ -16,7 +16,7 @@ export const locationPageData = [
       blogContent: [
         {
           description:
-            "Varanasi, the eternal city of Kashi, unfolds along the Ganges like a living tapestry of devotion and design, where ancient stone ghats meet the river's timeless flow. For first-time seekers of spiritual depth and serene knowledge, this guide reveals its subtle rhythms—from meditative dawn rituals to harmonious evening ceremonies. Stay grounded amid the city's quiet intensity, finding peace in its crafted spaces and sacred geometry.​",
+            "Varanasi, the eternal city of Kashi, unfolds along the Ganges like a living tapestry of devotion and design, where ancient stone ghats meet the river's timeless flow. For first-time seekers of spiritual depth and serene knowledge, this guide reveals its subtle rhythms, from meditative dawn rituals to harmonious evening ceremonies. Stay grounded amid the city's quiet intensity, finding peace in its crafted spaces and sacred geometry.​",
         },
         {
           title: "AWAKENING WITH THE RIVER",
@@ -32,7 +32,7 @@ export const locationPageData = [
         {
           title: "SACRED TEMPLES AND GHAT HARMONY",
           description:
-            "Approach Kashi Vishwanath Temple early through the luminous corridor to experience the Jyotirlinga shrine, a focal point of Shiva's enduring presence (non-Hindus observe externally). Trace the 88 ghats' deliberate layout, each with unique steps and pavilions blending Mughal and Hindu design—Manikarnika's contemplative fires offer profound reflection on life's cycle.​",
+            "Approach Kashi Vishwanath Temple early through the luminous corridor to experience the Jyotirlinga shrine, a focal point of Shiva's enduring presence (non-Hindus observe externally). Trace the 88 ghats' deliberate layout, each with unique steps and pavilions blending Mughal and Hindu design. Manikarnika's contemplative fires offer profound reflection on life's cycle.​",
         },
         {
           title: "THE GRACE OF GANGA AARTI",
@@ -46,7 +46,7 @@ export const locationPageData = [
         {
           title: "SARNATH’S QUIET WISDOM",
           description:
-            "​Venture 10km to Sarnath for a balanced contrast—circumambulate the Dhamek Stupa's intricate carvings, reflect at Ashoka's polished pillar, and wander deer-enclosed gardens where Buddha shared his first teachings. These measured spaces embody spiritual clarity amid Varanasi's denser energies.​",
+            "​Venture 10km to Sarnath for a balanced contrast. Circumambulate the Dhamek Stupa's intricate carvings, reflect at Ashoka's polished pillar, and wander deer-enclosed gardens where Buddha shared his first teachings. These measured spaces embody spiritual clarity amid Varanasi's denser energies.​",
         },
         {
           title: "MINDFUL CULINARY MOMENTS",
@@ -56,7 +56,7 @@ export const locationPageData = [
         {
           title: "STAY AT ONEOFF",
           description:
-            "Choose ONEOFF DASHASHWAMEDH for thoughtfully designed rooms near the ghats—air-conditioned sanctuaries with workspaces, WiFi, and private baths that harmonise comfort with location. Their curated boat tours, walking paths, and spiritual yatras provide structured access to Varanasi's essence, ideal for discerning travellers.",
+            "Choose ONEOFF DASHASHWAMEDH for thoughtfully designed rooms near the ghats, air-conditioned sanctuaries with workspaces, WiFi, and private baths that harmonise comfort with location. Their curated boat tours, walking paths, and spiritual yatras provide structured access to Varanasi's essence, ideal for discerning travellers.",
           image: {
             src: "/blogs/Blog1img3.jpg",
             alt: "Blog Banner",
@@ -66,7 +66,7 @@ export const locationPageData = [
         {
           title: "ESSENTIAL TRAVELLER NOTES",
           description:
-            "​Visit October to March for mild 5-25°C days suited to exploration; arrive via airport taxi to the ghat district. Wear modest attire, carry small bills for alleys, and honour cremation sites with silence—cycle rickshaws and boats navigate with elegant efficiency.​",
+            "​Visit October to March for mild 5-25°C days suited to exploration; arrive via airport taxi to the ghat district. Wear modest attire, carry small bills for alleys, and honour cremation sites with silence. Cycle rickshaws and boats navigate with elegant efficiency.​",
         },
       ],
     },

@@ -14,30 +14,66 @@ const ScrollReveal: React.FC<ScrollRevealProps> = ({
   delayMs = 0,
 }) => {
   const ref = useRef<HTMLDivElement>(null);
-  const [isVisible, setIsVisible] = useState(false);
+  const [state, setState] = useState<"visible" | "bottom" | "top">("bottom");
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
 
-    const observer = new IntersectionObserver(
+    const revealObserver = new IntersectionObserver(
       ([entry]) => {
-        setIsVisible(entry.isIntersecting);
+        if (entry.isIntersecting) {
+          setState("visible");
+        }
       },
-      { threshold: 0.05, rootMargin: "0px 0px -30px 0px" }
+      { threshold: 0, rootMargin: "0px 0px -12% 0px" }
     );
 
-    observer.observe(el);
-    return () => observer.disconnect();
+    const resetObserver = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) {
+          setState(entry.boundingClientRect.bottom <= 0 ? "top" : "bottom");
+        }
+      },
+      { threshold: 0, rootMargin: "0px" }
+    );
+
+    const rect = el.getBoundingClientRect();
+    const vh = window.innerHeight || 800;
+    if (rect.top < vh * 0.88 && rect.bottom > 0) {
+      setState("visible");
+    } else {
+      setState(rect.bottom <= 0 ? "top" : "bottom");
+    }
+
+    revealObserver.observe(el);
+    resetObserver.observe(el);
+    return () => {
+      revealObserver.disconnect();
+      resetObserver.disconnect();
+    };
   }, []);
+
+  const isVisible = state === "visible";
 
   return (
     <div
       ref={ref}
-      style={{ transitionDelay: isVisible && delayMs ? `${delayMs}ms` : "0ms" }}
-      className={`transition-[opacity,transform] duration-700 ease-out will-change-[opacity,transform] motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none ${
-        isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-      } ${className}`}
+      data-scroll-reveal
+      style={{
+        transition: isVisible
+          ? "opacity 900ms cubic-bezier(0.22, 1, 0.36, 1), transform 900ms cubic-bezier(0.22, 1, 0.36, 1)"
+          : "none",
+        transitionDelay: isVisible && delayMs ? `${delayMs}ms` : "0ms",
+        opacity: isVisible ? 1 : 0,
+        transform: isVisible
+          ? "translate3d(0, 0, 0)"
+          : state === "top"
+            ? "translate3d(0, -36px, 0)"
+            : "translate3d(0, 48px, 0)",
+        willChange: "opacity, transform",
+      }}
+      className={className}
     >
       {children}
     </div>

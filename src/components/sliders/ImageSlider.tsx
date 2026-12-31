@@ -3,7 +3,10 @@ import Image from "next/image";
 import { Autoplay } from "swiper/modules";
 import SwiperCarousel from "./SwiperCarousel";
 
-const ImageSlider: React.FC<{ images: string[] }> = ({ images }) => {
+const ImageSlider: React.FC<{
+  images: string[];
+  imagePositions?: Record<string, string>;
+}> = ({ images, imagePositions }) => {
   return (
     <div className="w-full">
       <SwiperCarousel
@@ -27,7 +30,7 @@ const ImageSlider: React.FC<{ images: string[] }> = ({ images }) => {
             <Image
               src={src}
               alt="Image"
-              className="object-cover"
+              className={`object-cover ${imagePositions?.[src] || "object-center"}`}
               fill
               sizes="(min-width: 768px) 50vw, 100vw"
             />

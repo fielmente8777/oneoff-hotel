@@ -19,7 +19,7 @@ export default function PrivacyPolicyPage() {
 
         {/* Page Title */}
         <h1 className="text-3xl font-bold text-primary mb-6 font-anton">
-          Privacy Policy – ONEOFF Hotels
+          Privacy Policy | ONEOFF Hotels
         </h1>
 
         <div className="space-y-6 leading-relaxed">

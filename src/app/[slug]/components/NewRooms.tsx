@@ -6,6 +6,7 @@ import {
 } from "@/components/sectionComponents";
 import { SectionHeading } from "@/components/typography";
 import Link from "next/link";
+import { FiMapPin, FiPhone } from "react-icons/fi";
 import FilteredRooms from "./room-setion-compnents/FilteredRooms";
 
 const NewRooms: React.FC<NewRoomsProps> = ({
@@ -29,11 +30,27 @@ const NewRooms: React.FC<NewRoomsProps> = ({
       <FilteredRooms rooms={rooms} />
       <Container className="flex flex-col items-center gap-4 text-center text-white">
         <p className="md:text-lg tracking-wider text-center">{description}</p>
-        <Link href={links[0].href} className="w-fit tracking-wider">
-          {links[0].label}
+        <Link
+          href={links[0].href}
+          className="group inline-flex items-center gap-3 w-fit tracking-wider text-left"
+        >
+          <span className="w-10 h-10 rounded-full border border-white flex items-center justify-center shrink-0 transition-colors duration-300 group-hover:bg-white group-active:bg-white">
+            <FiMapPin className="w-4 h-4 text-white transition-colors duration-300 group-hover:text-secondary group-active:text-secondary" />
+          </span>
+          <span className="transition-opacity duration-300 group-hover:opacity-85 group-active:opacity-85">
+            {links[0].label}
+          </span>
         </Link>
-        <Link href={links[1].href} className="w-fit tracking-wider ">
-          {links[1].label}
+        <Link
+          href={links[1].href}
+          className="group inline-flex items-center gap-3 w-fit tracking-wider"
+        >
+          <span className="w-10 h-10 rounded-full border border-white flex items-center justify-center shrink-0 transition-colors duration-300 group-hover:bg-white group-active:bg-white">
+            <FiPhone className="w-4 h-4 text-white transition-colors duration-300 group-hover:text-secondary group-active:text-secondary" />
+          </span>
+          <span className="transition-opacity duration-300 group-hover:opacity-85 group-active:opacity-85">
+            {links[1].label}
+          </span>
         </Link>
         <LinkButton
           href={links[2].href}

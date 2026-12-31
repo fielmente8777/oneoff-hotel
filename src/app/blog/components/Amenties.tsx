@@ -19,9 +19,12 @@ const Amenties = ({ amenties }: AmentiesProps) => {
 
         <div className="md:grid grid-cols-4 mt-12 gap-16 hidden">
           {amenties.map((amentie, index) => (
-            <div key={index} className="flex flex-col items-center gap-2">
+            <div
+              key={index}
+              className="group flex flex-col items-center gap-2 text-primary hover:text-secondary active:text-secondary transition-colors duration-200 cursor-default"
+            >
               {amentie.icon}
-              <span className="uppercase">{amentie.label}</span>
+              <span className="uppercase text-center">{amentie.label}</span>
             </div>
           ))}
         </div>
@@ -35,9 +38,12 @@ const Amenties = ({ amenties }: AmentiesProps) => {
             modules={[Autoplay]}
             slidesPerView={2}
             renderSlide={(amentie, index) => (
-              <div key={index} className="flex flex-col items-center gap-2">
+              <div
+                key={index}
+                className="group flex flex-col items-center gap-2 text-primary hover:text-secondary active:text-secondary transition-colors duration-200 cursor-default"
+              >
                 {amentie.icon}
-                <span>{amentie.label}</span>
+                <span className="text-center">{amentie.label}</span>
               </div>
             )}
           />

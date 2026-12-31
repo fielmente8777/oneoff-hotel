@@ -32,13 +32,13 @@ export const contacts = {
 
   phoneNumbers: [
     "+91 92898 92779",
-    "+91 99183 70278",
+    "+91 95595 68479",
     "+91 77530 42847",
     "+91 91199 50776",
     "+91 98676 03699",
   ],
   labelledPhones: [
-    { label: "Reservations", number: "+91 99183 70278" },
+    { label: "Reservations", number: "+91 95595 68479" },
     { label: "ONEOFF DOWNTOWN", number: "+91 95595 68479" },
     { label: "ONEOFF : THE SOUTH DELHI EDITION", number: "+91 92898 92779" },
     { label: "ONEOFF X", number: "+91 91199 50776" },
@@ -69,9 +69,7 @@ export const contacts = {
     downtownBooking: "https://letsbook.me/booking/oneoffdowntown",
     downtownEnquiry: "https://letsbook.me/booking/oneoffdowntown",
     jaipurEnquiry:
-      "https://wa.me/919918370278?text=Hi%2C%20please%20notify%20me%20when%20ONEOFF%20Jaipur%20opens.",
-    indoreEnquiry:
-      "https://wa.me/919918370278?text=Hi%2C%20please%20notify%20me%20when%20ONEOFF%20Indore%20opens.",
+      "https://wa.me/919559568479?text=Hi%2C%20please%20notify%20me%20when%20ONEOFF%20Jaipur%20opens.",
     toursEnquiry:
       "https://wa.me/917753042847?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20ONEOFF%20XPERIENCES%20tours.",
   },
@@ -118,7 +116,7 @@ export const contacts = {
     },
   ],
   contactCta: {
-    reservations: "+91 99183 70278",
+    reservations: "+91 95595 68479",
     downtown: "+91 95595 68479",
     delhi: "+91 92898 92779",
     xAssi: "+91 91199 50776",
@@ -126,9 +124,8 @@ export const contacts = {
     varanasi: "+91 77530 42847",
   },
   whatsAppCta: {
-    // Central reservations line (same number as Instagram bio +91 99183 70278)
-    // TODO: Replace with Instagram bio wa.me short link if different
-    reservations: "https://wa.me/919918370278",
+    // Central reservations line (same number as ONEOFF DOWNTOWN: +91 95595 68479)
+    reservations: "https://wa.me/919559568479",
     delhi: "https://wa.me/message/G2JQBLWQB52KC1",
     xAssi:
       "https://wa.me/919119950776?text=Hi%2C%20I%27d%20like%20to%20book%20a%20stay%20at%20ONEOFF%20X.",

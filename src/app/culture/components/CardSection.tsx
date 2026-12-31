@@ -12,7 +12,7 @@ interface CardSectionProps {
 
 const CardSection: React.FC<CardSectionProps> = ({ cards }) => {
   return (
-    <SectionWithContainer>
+    <SectionWithContainer sectionClassName="bg-secondary text-background">
       <div className="grid lg:grid-cols-2 grid-cols-1 gap-8">
         {cards.map((card, index) => (
           <Card key={index} {...card} />
@@ -41,8 +41,8 @@ export const Card: React.FC<CardSectionProps["cards"][0]> = ({
           sizes="(max-width: 400px) 100vw, 400px"
         />
       </div>
-      <h2 className="text-2xl font-anton tracking-widest">{title}</h2>
-      <div className="space-y-3 max-w-xl w-full">
+      <h2 className="text-2xl font-anton tracking-widest text-white">{title}</h2>
+      <div className="space-y-3 max-w-xl w-full text-background/95">
         {description.map((item, index) => (
           <p key={index}>{item}</p>
         ))}

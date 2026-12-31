@@ -1,5 +1,6 @@
 import Whatsapp from "@/components/ContactButton/WhatsApp";
 import FooterNew from "@/components/footer/FooterNew";
+import GlobalScrollReveal from "@/components/GlobalScrollReveal";
 import NavBar from "@/components/navbars/NavBar";
 import ImagePopup from "@/components/pop-up/ImagePopup";
 import XperiencesPopUp from "@/components/pop-up/XperiencesPopUp";
@@ -90,6 +91,7 @@ export default function RootLayout({
         suppressHydrationWarning={true}
       >
         <WebContextProvider>
+          <GlobalScrollReveal />
           <NavBar />
           {children}
           <FooterNew />

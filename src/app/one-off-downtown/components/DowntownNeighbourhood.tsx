@@ -38,7 +38,7 @@ const DowntownNeighbourhood: React.FC<DowntownNeighbourhoodProps> = ({
           alt={imageAlt}
           fill
           sizes="(max-width: 1024px) 100vw, 50vw"
-          className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05]"
+          className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05] group-active:scale-[1.05]"
         />
       </div>
 
@@ -66,25 +66,34 @@ const DowntownNeighbourhood: React.FC<DowntownNeighbourhoodProps> = ({
           {description}
         </p>
 
-        <div className="space-y-3 text-[18px] text-white/95 pt-1">
-          <div className="flex items-start gap-3">
-            <FiMapPin className="w-5 h-5 shrink-0 mt-1 text-white/85" />
+        <div className="space-y-4 text-[18px] text-white/95 pt-1">
+          <Link
+            href={directionsHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex items-start gap-3.5 w-fit"
+          >
+            <span className="w-10 h-10 rounded-full border border-white flex items-center justify-center shrink-0 mt-0.5 transition-colors duration-300 group-hover:bg-white group-active:bg-white">
+              <FiMapPin className="w-4 h-4 text-white transition-colors duration-300 group-hover:text-secondary group-active:text-secondary" />
+            </span>
             <div className="leading-relaxed">
               <p className="font-medium">{name}</p>
               <p className="text-white/90">{addressLine1}</p>
               <p className="text-white/90">{addressLine2}</p>
             </div>
-          </div>
+          </Link>
 
-          <div className="flex items-center gap-3">
-            <FiPhone className="w-5 h-5 shrink-0 text-white/85" />
-            <Link
-              href={`tel:${phone.replace(/\s+/g, "")}`}
-              className="text-white/90 hover:text-white underline-offset-4 hover:underline transition-colors"
-            >
+          <Link
+            href={`tel:${phone.replace(/\s+/g, "")}`}
+            className="group flex items-center gap-3.5 w-fit"
+          >
+            <span className="w-10 h-10 rounded-full border border-white flex items-center justify-center shrink-0 transition-colors duration-300 group-hover:bg-white group-active:bg-white">
+              <FiPhone className="w-4 h-4 text-white transition-colors duration-300 group-hover:text-secondary group-active:text-secondary" />
+            </span>
+            <span className="text-white/90 group-hover:text-white group-active:text-white underline-offset-4 group-hover:underline group-active:underline transition-colors">
               {phone}
-            </Link>
-          </div>
+            </span>
+          </Link>
         </div>
 
         <div className="pt-2">

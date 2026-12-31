@@ -80,7 +80,7 @@ const DowntownOffRoast: React.FC<DowntownOffRoastProps> = ({
                   alt={secondaryImageAlt}
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05]"
+                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05] group-active:scale-[1.05]"
                 />
               </div>
             </div>
@@ -93,7 +93,7 @@ const DowntownOffRoast: React.FC<DowntownOffRoastProps> = ({
                   alt={primaryImageAlt}
                   fill
                   sizes="(max-width: 1024px) 100vw, 58vw"
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05]"
+                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05] group-active:scale-[1.05]"
                 />
               </div>
             </div>

@@ -14,7 +14,7 @@ export const ExperiencePageData = {
 
     cards: [
       {
-        title:"ONEOFF A KIND",
+        title:"A KIND",
         subtitle:"XPERIENCES",
         description:"Go beyond sightseeing with handcrafted experiences that celebrate local culture, history, and authentic connections. Every moment is thoughtfully curated to make your stay truly one of a kind.",
         images: [
@@ -24,7 +24,7 @@ export const ExperiencePageData = {
         location:"VARANASI",
       },
       {
-        title:"ONEOFF A KIND",
+        title:"A KIND",
         subtitle:"XPERIENCES",
         description:"Go beyond sightseeing with handcrafted experiences that celebrate local culture, history, and authentic connections. Every moment is thoughtfully curated to make your stay truly one of a kind.",
         images: [
@@ -95,17 +95,17 @@ export const ExperiencePageData = {
       location: "VARANASI",
       title: "BOAT TOURS",
       descriptionlist: [
-        "Experience Varanasi from the Ganges with our curated boat tours—serene sunrise rides, soulful evening Aarti views, or luxury cruises on the Bajra. Celebrate special moments, capture timeless photos, or simply soak in the city’s spiritual essence from the water. Each journey is guided by local boatmen who share stories of faith and tradition. Discover Varanasi’s timeless charm as the river reflects the rhythm of life itself.",
+        "Experience Varanasi from the Ganges with our curated boat tours: serene sunrise rides, soulful evening Aarti views, or luxury cruises on the Bajra. Celebrate special moments, capture timeless photos, or simply soak in the city’s spiritual essence from the water. Each journey is guided by local boatmen who share stories of faith and tradition. Discover Varanasi’s timeless charm as the river reflects the rhythm of life itself.",
       ],
       src: "/img.jpg",
       images: ["/img.jpg", "/BoatTour1.jpg", "/exp/one-off-exp13.jpg"],
       popUpData: [
         {
-          title: "1. Subah ‘e’ Banaras – Sunrise Boat Tour",
+          title: "1. Subah ‘e’ Banaras: Sunrise Boat Tour",
           desc: "Drift along the calm Ganges as the first rays of dawn paint the ghats in gold. Witness the city awaken with chants, bells, and the magic of morning rituals.",
         },
         {
-          title: "2. Sham ‘e’ Banaras – Sunset/Evening with Ganga Aarti",
+          title: "2. Sham ‘e’ Banaras: Sunset/Evening with Ganga Aarti",
           desc: " Experience the divine glow of lamps and chants during the iconic Ganga Aarti. As the sun sets, the river transforms into a canvas of light and devotion.",
         },
         {
@@ -126,7 +126,7 @@ export const ExperiencePageData = {
         },
         {
           title: "7. Photography Boat Tours",
-          desc: " Capture Varanasi’s magic from the best vantage point—the river. Perfect for sunrise hues, ghats’ life, and candid moments of devotion.",
+          desc: " Capture Varanasi’s magic from the best vantage point: the river. Perfect for sunrise hues, ghats’ life, and candid moments of devotion.",
         },
         {
           title: "8. Houseboat/Bajra for Parties",
@@ -149,7 +149,7 @@ export const ExperiencePageData = {
       ],
       popUpData: [
         {
-          title: "1. Gupta Kashi – Ancient and Hidden Varanasi",
+          title: "1. Gupta Kashi: Ancient and Hidden Varanasi",
           desc: "Uncover the city’s secret temples, forgotten shrines, and ancient alleys that whisper tales of old Kashi. A walk through time and timeless faith.",
         },
         {
@@ -169,8 +169,8 @@ export const ExperiencePageData = {
           desc: "End your journey with a soulful stroll through the city’s heart. A perfect blend of stories, sights, and moments that stay with you.",
         },
         {
-          title: "6. A Walk to Feel the City – Night Walk",
-          desc: "Experience Varanasi after dusk—tranquil ghats, glowing lamps, and the mystical charm of the city under starlit skies.",
+          title: "6. A Walk to Feel the City: Night Walk",
+          desc: "Experience Varanasi after dusk: tranquil ghats, glowing lamps, and the mystical charm of the city under starlit skies.",
         },
         {
           title: "7. Food Tour",
@@ -223,7 +223,7 @@ export const ExperiencePageData = {
       popUpData: [
         {
           title: "1. Full Day City",
-          desc: "Tour Discover Varanasi in its entirety—from sacred temples and lively ghats to hidden alleys and cultural landmarks. A complete immersion into the city’s spirit and soul.",
+          desc: "Tour Discover Varanasi in its entirety, from sacred temples and lively ghats to hidden alleys and cultural landmarks. A complete immersion into the city’s spirit and soul.",
         },
         {
           title: "2. South City Tour",
@@ -323,11 +323,11 @@ export const ExperiencePageData = {
       popUpData: [
         {
           title: "1. A Day in Varanasi",
-          desc: "Experience the best of Varanasi in a single day—from sunrise on the Ganges to evening Aarti and everything in between. Perfect for a short yet soulful visit.",
+          desc: "Experience the best of Varanasi in a single day, from sunrise on the Ganges to evening Aarti and everything in between. Perfect for a short yet soulful visit.",
         },
         {
           title:
-            "2. Complete Varanasi – Hinduism, Buddhism, Culture, Wisdom & Liberation",
+            "2. Complete Varanasi: Hinduism, Buddhism, Culture, Wisdom & Liberation",
           desc: "Dive deep into the spiritual and cultural essence of Kashi. Explore sacred temples, ancient monasteries, and the philosophies that define India’s oldest living city.",
         },
         {
@@ -336,15 +336,15 @@ export const ExperiencePageData = {
         },
         {
           title: "4. Golden Triangle",
-          desc: "Explore India’s most iconic circuit—Delhi, Agra, and Jaipur—where history, architecture, and heritage come alive in royal splendour.",
+          desc: "Explore India’s most iconic circuit, Delhi, Agra, and Jaipur, where history, architecture, and heritage come alive in royal splendour.",
         },
         {
-          title: "5. 2N / 3D Varanasi–Prayagraj Trip",
+          title: "5. 2N / 3D Varanasi, Prayagraj Trip",
           desc: "Journey through two sacred cities where faith meets the flow of rivers. Witness the confluence at Triveni Sangam and the divine aura of Kashi.",
         },
         {
-          title: "6. 4N / 5D Varanasi–Prayagraj–Ayodhya",
-          desc: "A spiritual odyssey through three holy cities—Varanasi, Prayagraj, and Ayodhya. Discover India’s deep-rooted traditions, temples, and timeless tales of devotion.",
+          title: "6. 4N / 5D Varanasi, Prayagraj, Ayodhya",
+          desc: "A spiritual odyssey through three holy cities: Varanasi, Prayagraj, and Ayodhya. Discover India’s deep-rooted traditions, temples, and timeless tales of devotion.",
         },
       ],
     },
@@ -435,8 +435,8 @@ export const ExperiencePageData = {
         //   desc: "End your journey with a soulful stroll through the city’s heart. A perfect blend of stories, sights, and moments that stay with you.",
         // },
         // {
-        //   title: "6. A Walk to Feel the City – Night Walk",
-        //   desc: "Experience Varanasi after dusk—tranquil ghats, glowing lamps, and the mystical charm of the city under starlit skies.",
+        //   title: "6. A Walk to Feel the City: Night Walk",
+        //   desc: "Experience Varanasi after dusk: tranquil ghats, glowing lamps, and the mystical charm of the city under starlit skies.",
         // },
         // {
         //   title: "7. Food Tour",

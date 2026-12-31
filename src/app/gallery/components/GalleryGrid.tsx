@@ -100,12 +100,12 @@ const GalleryGrid: React.FC<GalleryGridProps> = ({
           <ul
             role="tablist"
             aria-label="Filter gallery by property"
-            className="flex flex-wrap items-center justify-center gap-2.5 md:gap-3"
+            className="flex flex-nowrap md:flex-wrap items-center justify-start md:justify-center gap-2.5 md:gap-3 w-max md:w-full"
           >
             {categories.map((cat) => {
               const isActive = activeCategory === cat.id;
               return (
-                <li key={cat.id} role="presentation">
+                <li key={cat.id} role="presentation" className="shrink-0">
                   <button
                     type="button"
                     role="tab"
@@ -142,7 +142,7 @@ const GalleryGrid: React.FC<GalleryGridProps> = ({
                 alt={photo.alt}
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.07] group-active:scale-[1.07]"
               />
             </button>
           ))}

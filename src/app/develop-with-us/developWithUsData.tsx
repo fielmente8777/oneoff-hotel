@@ -2,7 +2,7 @@ import { contacts } from "@/utils/constant";
 
 export const DevelopWithUsPageData = {
   bannerData: {
-    title: "ONEOFF HOTELS",
+    title: "HOTELS",
     subTitle: "DEVELOP WITH US",
     description:
       "From design-led hotels to undeveloped properties, ONEOFF Hotels offers a partnership that transforms your vision into a distinctive hospitality experience driven by creativity and individuality.",
@@ -41,7 +41,7 @@ export const DevelopWithUsPageData = {
     description:
       "Partnering with ONEOFF Hotels means aligning with a brand that dares to redefine hospitality. We believe in creating spaces that inspire, connect, and leave a lasting impression. As a hotel brand driven by design, individuality, and meaningful experiences, we bring a distinctive identity and proven operational expertise to every collaboration. With ONEOFF Hotels, you don’t just partner with a brand, you join a movement that turns ordinary stays into extraordinary stories.",
     link: {
-      label: "CONTACT: " + contacts.phoneNumbers[3],
+      label: contacts.phoneNumbers[3],
       href: "tel:" + contacts.phoneNumbers[3],
     },
     cards: [
@@ -52,14 +52,12 @@ export const DevelopWithUsPageData = {
       // "https://media.eazotel.com/one-off-hotels/develop/img-9.jpg",
       // "https://media.eazotel.com/one-off-hotels/develop/img-12.jpg",
       // "https://media.eazotel.com/one-off-hotels/develop/img-7.jpg",
-      "/downtown/46.webp",
-      "/downtown/43.webp",
-      "/downtown/41.webp",
       "/downtown/45.webp",
-      "/downtown/32_11zon_11zon.webp",
-      "/downtown/29_11zon_11zon.webp",
+      "/downtown/49.webp",
       "/downtown/13.webp",
-      "/downtown/33_11zon.webp",
+      "/downtown/8.webp",
+      "/downtown/46.webp",
+      "/downtown/22_11zon.webp",
     ],
   },
   lifestyleData: {
@@ -90,7 +88,7 @@ export const DevelopWithUsPageData = {
     title: "TRANSFORM SPACES INTO EXPERIENCES!",
     subTitle: "WHY DEVELOP WITH US ?",
     description: [
-      "Partnering with ONEOFF Hotels means aligning with a brand that dares to redefine hospitality. We believe in creating spaces that inspire, connect, and leave a lasting impression. As a hotel brand driven by design, individuality, and meaningful experiences, we bring a distinctive identity and proven operational expertise to every collaboration. With ONEOFF Hotels, you don’t just partner with a brand—you join a movement that turns ordinary stays into extraordinary stories.",
+      "Partnering with ONEOFF Hotels means aligning with a brand that dares to redefine hospitality. We believe in creating spaces that inspire, connect, and leave a lasting impression. As a hotel brand driven by design, individuality, and meaningful experiences, we bring a distinctive identity and proven operational expertise to every collaboration. With ONEOFF Hotels, you don’t just partner with a brand, you join a movement that turns ordinary stays into extraordinary stories.",
       "Join us for a one-on-one chat with the ONEOFF Hotels team to explore your ideas and opportunities.",
     ],
     src: "/downtown/44.webp",

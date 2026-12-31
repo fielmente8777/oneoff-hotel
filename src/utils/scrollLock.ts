@@ -6,8 +6,10 @@ let locks = 0;
 export const lockScroll = () => {
   if (typeof document === "undefined") return;
   if (locks++ > 0) return;
+  const html = document.documentElement;
   const body = document.body;
-  const scrollbar = window.innerWidth - document.documentElement.clientWidth;
+  const scrollbar = window.innerWidth - html.clientWidth;
+  html.style.overflow = "hidden";
   body.style.overflow = "hidden";
   if (scrollbar > 0) body.style.paddingRight = `${scrollbar}px`;
 };
@@ -15,7 +17,9 @@ export const lockScroll = () => {
 export const unlockScroll = () => {
   if (typeof document === "undefined" || locks === 0) return;
   if (--locks > 0) return;
+  const html = document.documentElement;
   const body = document.body;
+  html.style.overflow = "";
   body.style.overflow = "";
   body.style.paddingRight = "";
 };

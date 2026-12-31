@@ -30,14 +30,23 @@ export const aboutPageData = {
       src: "/about-us/Rectangle-4071.png",
     },
     {
+      src: "/downtown/47.webp",
+    },
+    {
+      videoSrc: "/downtown/new-reel1.mp4",
+    },
+    {
       src: "/about-us/Rectangle-4074.png",
+    },
+    {
+      src: "/about-us/Rectangle-4073.png",
     },
     {
       videoSrc:
         "https://media.eazotel.com/one-off-hotels/MODEL+REEL+2.mp4",
     },
     {
-      src: "/about-us/Rectangle-4073.png",
+      src: "/downtown/40.webp",
     },
     {
       src: "/about-us/Rectangle-4075.png",
@@ -50,14 +59,23 @@ export const aboutPageData = {
       src: "/about-us/Rectangle-4098.png",
     },
     {
+      src: "/downtown/56.webp",
+    },
+    {
+      videoSrc: "/downtown/new-reel2.mp4",
+    },
+    {
       src: "/about-us/Rectangle-4078.png",
+    },
+    {
+      src: "/about-us/Rectangle-4100.png",
     },
     {
       videoSrc:
         "https://media.eazotel.com/one-off-hotels/ModelReel1.mp4",
     },
     {
-      src: "/about-us/Rectangle-4100.png",
+      src: "/downtown/52_11zon.webp",
     },
   ],
   destination: {
@@ -82,10 +100,10 @@ export const aboutPageData = {
     ],
   },
   stayAt: {
-    title: "OUR FOUNDER",
-    subTitle: "ADITYA",
+    title: "FOUNDER & CHIEF VISIONARY",
+    subTitle: "ADITYA SAMADHIYA",
     description: [
-      `I’m Aditya, a lawyer turned entrepreneur who traded the courtroom for building brands and experiences that spark curiosity and connection. Guided by the mantra “Stay Foolish, Stay Hungry,” I build ventures that blend global influences with fresh, future focused thinking.`,
+      `I’m Aditya Samadhiya, Founder and Chief Visionary of ONEOFF Hotels, a lawyer turned entrepreneur who traded the courtroom for building hospitality brands rooted in individuality rather than uniformity. Having grown up in Gwalior, studied at NMIMS, Mumbai, and gained professional experience with Minimalist Hotels, I built ONEOFF around creating spaces that extend beyond conventional luxury.`,
 
       "ONEOFF Hotels is my canvas for reinvention, a place where individuality is celebrated, stories are crafted through design and detail, and every stay feels like a one-of-a-kind experience.",
     ],

@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { UpcomingHotelsProps } from "../../@types/type";
 import { IoLocationSharp } from "react-icons/io5";
+import ScrollReveal from "../ScrollReveal";
 import { SwiperCarousel } from "../sliders";
 import { Autoplay } from "swiper/modules";
 const UpcomingHotelsCard: React.FC<UpcomingHotelsProps["cards"][0]> = ({
@@ -24,7 +25,7 @@ const UpcomingHotelsCard: React.FC<UpcomingHotelsProps["cards"][0]> = ({
           <h3 className="md:text-[4rem] text-[2rem] text-primary font-anton">
             {subTitle}
           </h3>
-          <div className="md:hidden">
+          <ScrollReveal delayMs={150} className="md:hidden">
             <SwiperCarousel
               data={images ?? []}
               slidesPerView={1}
@@ -40,14 +41,14 @@ const UpcomingHotelsCard: React.FC<UpcomingHotelsProps["cards"][0]> = ({
               renderSlide={(image, index = 0) => (
                 <Image
                   src={image}
-                  alt={`${subTitle} — ${title} preview ${index + 1}`}
+                  alt={`${subTitle}, ${title} preview ${index + 1}`}
                   fill
                   sizes="100vw"
                   className="object-cover"
                 />
               )}
             />
-          </div>
+          </ScrollReveal>
           <p className="md:text-lg">{description}</p>
           {href && (
             <Link
@@ -58,25 +59,31 @@ const UpcomingHotelsCard: React.FC<UpcomingHotelsProps["cards"][0]> = ({
             </Link>
           )}
         </div>
-        <div className="relative w-full aspect-[4/2.62] mt-auto max-md:hidden">
+        <ScrollReveal
+          delayMs={150}
+          className="relative w-full aspect-[4/2.62] mt-auto max-md:hidden overflow-hidden group"
+        >
           <Image
             src={(images ?? [])[0] || ""}
-            alt={`${subTitle} — ${title} exterior preview`}
+            alt={`${subTitle}, ${title} exterior preview`}
             fill
             sizes="(min-width: 768px) 50vw, 100vw"
-            className="object-cover"
+            className="object-cover transition-transform duration-700 ease-out group-hover:scale-105 group-active:scale-105"
           />
-        </div>
+        </ScrollReveal>
       </div>
-      <div className="w-full relative md:aspect-[4/4.17] aspect-[4/4] md:self-end max-md:hidden">
+      <ScrollReveal
+        delayMs={250}
+        className="w-full relative md:aspect-[4/4.17] aspect-[4/4] md:self-end max-md:hidden overflow-hidden group"
+      >
         <Image
           src={(images ?? [])[1] || ""}
-          alt={`${subTitle} — ${title} interior preview`}
+          alt={`${subTitle}, ${title} interior preview`}
           fill
           sizes="(min-width: 768px) 50vw, 100vw"
-          className="object-cover"
+          className="object-cover transition-transform duration-700 ease-out group-hover:scale-105 group-active:scale-105"
         />
-      </div>
+      </ScrollReveal>
     </div>
   );
 };

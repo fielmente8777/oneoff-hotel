@@ -67,7 +67,7 @@ const DowntownRetail: React.FC<DowntownRetailProps> = ({ cards }) => {
                         alt={card.title}
                         fill
                         sizes="(max-width: 1024px) 100vw, 58vw"
-                        className="object-cover transition-transform duration-700 ease-out will-change-transform group-hover/img:scale-[1.05]"
+                        className="object-cover transition-transform duration-700 ease-out will-change-transform group-hover/img:scale-[1.05] group-active/img:scale-[1.05]"
                       />
                     </div>
                   </div>
@@ -109,7 +109,7 @@ const DowntownRetail: React.FC<DowntownRetailProps> = ({ cards }) => {
                     {/* Expanding Accent Hairline */}
                     <div
                       aria-hidden="true"
-                      className="h-[2px] w-14 bg-secondary my-5 md:my-6 transition-all duration-500 ease-out group-hover:w-28"
+                      className="h-[2px] w-14 bg-secondary my-5 md:my-6 transition-all duration-500 ease-out group-hover:w-28 group-active:w-28"
                     />
 
                     {/* Description */}

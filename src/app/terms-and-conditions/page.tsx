@@ -18,7 +18,7 @@ export default function TermsAndConditionsPage() {
 
         {/* Page Title */}
         <h1 className="text-3xl font-bold text-primary mb-6 font-anton">
-          Terms & Conditions – ONEOFF Hotels
+          Terms & Conditions | ONEOFF Hotels
         </h1>
 
         <div className="space-y-6 leading-relaxed">
@@ -129,7 +129,7 @@ export default function TermsAndConditionsPage() {
             8. Intellectual Property Rights
           </h2>
           <p>
-            All website content—including text, images, logos, designs, and branding—
+            All website content, including text, images, logos, designs, and branding,
             is owned by ONEOFF Hotels or its licensors. You may not copy, republish,
             sell, or distribute content without authorization.
           </p>

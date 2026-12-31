@@ -15,14 +15,14 @@ const GalleryBanner: React.FC<GalleryBannerProps> = ({
   imageAlt,
 }) => {
   return (
-    <section className="relative w-full lg:h-dvh md:aspect-[4/3] aspect-square lg:aspect-auto overflow-hidden bg-primary flex items-center justify-center">
+    <section className="group relative w-full lg:h-dvh md:aspect-[4/3] aspect-square lg:aspect-auto overflow-hidden bg-primary flex items-center justify-center">
       <Image
         src={image}
         alt={imageAlt}
         fill
         priority
         sizes="100vw"
-        className="object-cover"
+        className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.07] group-active:scale-[1.07]"
       />
       <div
         aria-hidden="true"

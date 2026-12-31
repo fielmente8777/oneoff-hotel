@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Headings from "./Headings";
 
 interface SectionHeadingDescProps {
@@ -13,6 +14,7 @@ interface SectionHeadingDescProps {
   subTitleClassName?: string;
   line?: boolean;
   asH1?: boolean;
+  showLogo?: boolean;
 }
 
 const SectionHeading: React.FC<SectionHeadingDescProps> = ({
@@ -28,15 +30,38 @@ const SectionHeading: React.FC<SectionHeadingDescProps> = ({
   subTitleClassName = "",
   line = false,
   asH1 = false,
+  showLogo = true,
 }) => {
+  const isLightTitle =
+    titleColor === "white" ||
+    titleColor === "background" ||
+    titleClassName.includes("text-white") ||
+    titleClassName.includes("text-background");
+
   return (
     <div className={`flex flex-col w-full ${wrapperClassName}`}>
       {title && (
-        <Headings
-          level={asH1 ? 1 : 2}
-          className={`${titleClassName} ${mdTextCenter ? "md:text-center" : ""} ${textCenter ? "text-center mx-auto" : ""} ${smTextCenter ? "max-md:text-center" : ""} ${titleColor ? `text-${titleColor}` : titleClassName.includes("text-") ? "" : "text-secondary"}  text-lg `}
-          heading={title}
-        />
+        <div
+          className={`flex items-center gap-2 sm:gap-3 ${textCenter ? "justify-center mx-auto" : ""} ${mdTextCenter ? "md:justify-center" : ""} ${smTextCenter ? "max-md:justify-center" : ""}`}
+        >
+          {showLogo && (
+            <span className="relative w-[30px] h-[27px] sm:w-[36px] sm:h-[33px] md:w-[42px] md:h-[38.35px] shrink-0">
+              <Image
+                src="/downtown/stacked logo.png"
+                alt=""
+                aria-hidden="true"
+                fill
+                sizes="42px"
+                className={`object-contain object-left ${isLightTitle ? "brightness-0 invert" : ""}`}
+              />
+            </span>
+          )}
+          <Headings
+            level={asH1 ? 1 : 2}
+            className={`${titleClassName} ${mdTextCenter ? "md:text-center" : ""} ${textCenter ? "text-left sm:text-center" : ""} ${smTextCenter ? "max-md:text-left" : ""} ${titleColor ? `text-${titleColor}` : titleClassName.includes("text-") ? "" : "text-secondary"} text-[13px] sm:text-base md:text-lg tracking-[0.02em] sm:tracking-[0.07em] leading-snug`}
+            heading={title}
+          />
+        </div>
       )}
       {subTitle && (
         <div className={line ? "flex items-center justify-center gap-5 w-full overflow-clip" : ""}>

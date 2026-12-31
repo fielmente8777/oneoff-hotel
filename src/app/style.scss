@@ -361,16 +361,27 @@
   }
 }
 
+.book_now_compact {
+  &::after,
+  &::before {
+    width: calc(100% - 3rem);
+  }
+
+  &:hover {
+    &::after,
+    &::before {
+      width: 100%;
+    }
+  }
+}
+
 footer {
   .book_now,
   .book_now::before,
   .book_now::after,
   .book_now_2,
   .book_now_2::before,
-  .book_now_2::after,
-  .font-medium,
-  .font-semibold,
-  .font-bold {
+  .book_now_2::after {
     font-weight: 400;
   }
 }
@@ -634,15 +645,17 @@ footer {
 .experience {
   .swiper-pagination {
     display: flex;
+    flex-wrap: wrap;
     justify-content: flex-start;
     align-items: center;
     gap: 0.5rem;
-    // margin-top: 4rem;
-    height: 1.5rem;
     font-family: "Poppins", sans-serif;
-    position: relative !important;
+    position: static !important;
+    inset: auto !important;
+    transform: none !important;
+    width: auto !important;
+    margin: 0 !important;
     z-index: 1;
-    bottom: 70px !important;
 
     .swiper-pagination-bullet {
       font-size: 16px;

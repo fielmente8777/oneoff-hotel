@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title:
     "ONEOFF Hotels Culture | One-of-a-Kind Stays Inspired by Place & Purpose",
   description:
-    "Discover the culture behind ONEOFF Hotels—design-led stays inspired by individuality, sustainability, and the Wabi-Sabi philosophy.",
+    "Discover the culture behind ONEOFF Hotels: design-led stays inspired by individuality, sustainability, and the Wabi-Sabi philosophy.",
 
   keywords: [
     "ONEOFF Hotels culture",
@@ -61,6 +61,8 @@ export default function AboutUs() {
         {...aboutPageData.aboutStayPage}
         wrapperClassName="max-w-4xl"
         asH1
+        theme="secondary"
+        showLogo={false}
       />
       <CardSection {...aboutPageData.destination} />
       <StayAt {...aboutPageData.stayAt} />

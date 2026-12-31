@@ -31,7 +31,7 @@ const DowntownAmenities: React.FC<DowntownAmenitiesProps> = ({
           {items.map((item) => (
             <li
               key={item.label}
-              className="flex flex-col items-center gap-[14px] text-center"
+              className="group flex flex-col items-center gap-[14px] text-center text-primary hover:text-secondary active:text-secondary transition-colors duration-200 cursor-default"
             >
               <Image
                 src={item.iconSrc}
@@ -43,7 +43,7 @@ const DowntownAmenities: React.FC<DowntownAmenitiesProps> = ({
                 aria-hidden="true"
               />
               <span
-                className={`${inter.className} font-medium text-[13px] md:text-[15px] leading-[20.25px] tracking-[0.75px] uppercase text-primary`}
+                className={`${inter.className} font-medium text-[13px] md:text-[15px] leading-[20.25px] tracking-[0.75px] uppercase`}
               >
                 {item.label}
               </span>

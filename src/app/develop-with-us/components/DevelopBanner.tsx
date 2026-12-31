@@ -22,7 +22,19 @@ export const DevelopBanner = ({
     <SectionWithContainer sectionClassName="relative">
       <div className="grid lg:grid-cols-5 grid-cols-1 gap-8 items-center">
         <div className="space-y-4 lg:col-span-3 col-span-1">
-          <p className="text-secondary">{title}</p>
+          <div className="flex items-center gap-3">
+            <span className="relative w-[34px] h-[31px] md:w-[42px] md:h-[38.35px] shrink-0">
+              <Image
+                src="/downtown/stacked logo.png"
+                alt=""
+                aria-hidden="true"
+                fill
+                sizes="42px"
+                className="object-contain object-left"
+              />
+            </span>
+            <p className="text-secondary">{title}</p>
+          </div>
           <h1 className="md:text-6xl text-3xl text-primary font-anton tracking-wider">
             {subTitle}
           </h1>
@@ -33,6 +45,7 @@ export const DevelopBanner = ({
             src={svgImg}
             alt="Develop with ONEOFF Hotels illustration"
             className="object-cover"
+            data-no-zoom
             fill
             sizes="(max-width: 400px) 100vw, 400px"
           />

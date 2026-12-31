@@ -95,13 +95,13 @@ export default function BookingForm() {
 
   // Shared field styles
   const fieldCls =
-    "relative flex items-center gap-2.5 px-5 h-14 border-r-0 border-y-[0.5px] not-first:border-l-0 border-l  not-last:border-r  border-white/20 cursor-pointer hover:bg-white/5 transition-colors";
+    "relative flex items-center gap-2.5 px-4 h-14 border-r-0 border-y-[0.5px] not-first:border-l-0 border-l  not-last:border-r  border-white/20 cursor-pointer hover:bg-white/5 transition-colors";
   const labelCls = "text-white text-sm font-normal tracking-normal whitespace-nowrap truncate";
 
   return (
-    <div className="w-full">
+    <div className="flex justify-center w-full">
       {/* Bar */}
-      <div className="grid w-full lg:grid-cols-[1fr_1fr_1fr_auto] md:grid-cols-2 grid-cols-1 items-center bg-white/10 backdrop-blur-[2px] ">
+      <div className="grid w-full lg:w-fit lg:max-w-full lg:grid-cols-[19.5rem_12.5rem_14.5rem_auto] md:grid-cols-2 grid-cols-1 items-center bg-white/10 backdrop-blur-[2px] ">
         {/* Location */}
         <div
           ref={locationRef}
@@ -199,7 +199,9 @@ export default function BookingForm() {
           className={fieldCls}
           style={{ borderRight: "0.5px solid rgba(255,255,255,0.15)" }}
         >
-          <FillCalenderIcon />
+          <span className="shrink-0">
+            <FillCalenderIcon />
+          </span>
           <DatePicker
             selected={startDate}
             onChange={(dates: [Date | null, Date | null]) => {
@@ -213,8 +215,8 @@ export default function BookingForm() {
             placeholderText="Select Dates"
             dateFormat="MMM d, yyyy"
             ariaLabelledBy="booking-dates"
-            className="w-full bg-transparent placeholder:text-white text-white text-sm font-normal outline-none cursor-pointer"
-            wrapperClassName="w-full"
+            className="w-full bg-transparent placeholder:text-white text-white text-sm font-normal tracking-normal outline-none cursor-pointer"
+            wrapperClassName="w-full min-w-0"
           />
         </div>
 
@@ -222,7 +224,7 @@ export default function BookingForm() {
         <button
           type="button"
           onClick={handleSearch}
-          className="h-14 px-7 bg-[#8b5a43] text-white text-[13px] font-normal tracking-normal uppercase hover:bg-[#734937] transition-colors whitespace-nowrap"
+          className="h-14 px-5 bg-[#8b5a43] text-white text-[13px] font-normal tracking-normal uppercase hover:bg-[#734937] transition-colors whitespace-nowrap"
         >
           Find a Room
         </button>

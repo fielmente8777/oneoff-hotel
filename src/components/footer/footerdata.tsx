@@ -130,12 +130,12 @@ export const footerData: FooterDataProps = {
   ],
   images: [
     "/Rectangle-17.png",
-    "/Rectangle-18.jpg",
+    "/Rectangle-18.webp",
     // "https://media.eazotel.com/one-off-hotels/home/img-24.png",
     // "https://media.eazotel.com/one-off-hotels/home/img-23.png",
     // "https://media.eazotel.com/one-off-hotels/home/img-13.png",
     "/Rectangle-20.png",
-    "/Rectangle-21.png",
+    "/Rectangle-21.webp",
     // "https://media.eazotel.com/one-off-hotels/home/img-14.png",
   ],
 };

@@ -28,7 +28,7 @@ const varanasiFaqs = [
   {
     question: "How far are the nearest ghat and Kashi Vishwanath Temple on foot?",
     answer:
-      "Distances vary by property — message our team for exact walking routes to the nearest ghat and Kashi Vishwanath Temple.",
+      "Distances vary by property. Message our team for exact walking routes to the nearest ghat and Kashi Vishwanath Temple.",
   },
   {
     question: "Is there parking, or how close can a car come?",
@@ -43,7 +43,7 @@ const varanasiFaqs = [
   {
     question: "Do you arrange boat rides, tours and airport pick-ups?",
     answer:
-      "Yes — explore our curated boat rides, walking tours, and spiritual yatras on ONEOFF XPERIENCES, or contact us to arrange airport transfers.",
+      "Yes, explore our curated boat rides, walking tours, and spiritual yatras on ONEOFF XPERIENCES, or contact us to arrange airport transfers.",
   },
   {
     question: "Is there a kitchen or food on site?",
@@ -104,7 +104,7 @@ export const locationPageData = [
     aboutLocation: {
       title: "ONEOFF DASHASHWAMEDH",
       description: [
-        "Stay in the heart of Varanasi at our thoughtfully designed 5-room hotel, just steps from the Kashi Vishwanath Temple and Ganga ghats. Each room is a cozy, 300 sqft retreat with minimalist interiors, modern comforts, and hotel-style luxury. Enjoy the charm of the old city with everything within walking distance—temples, aartis, boat rides, and more. The perfect blend of aesthetic design, comfort, and location.",
+        "Stay in the heart of Varanasi at our thoughtfully designed 5-room hotel, just steps from the Kashi Vishwanath Temple and Ganga ghats. Each room is a cozy, 300 sqft retreat with minimalist interiors, modern comforts, and hotel-style luxury. Enjoy the charm of the old city with everything within walking distance: temples, aartis, boat rides, and more. The perfect blend of aesthetic design, comfort, and location.",
       ],
       link: {
         label: "VARANASI",
@@ -116,15 +116,15 @@ export const locationPageData = [
     rooms: {
       title: "ONEOFF DASHASHWAMEDH",
       description: [
-        "Welcome to our hotel in the spiritual heart of Varanasi—just 2 minutes from Kashi Vishwanath Temple and 5 minutes from the Ganga ghats. Each 300 sqft room offers minimalist design, warm lighting, and handcrafted details for a serene stay amidst the city’s vibrant energy.",
+        "Welcome to our hotel in the spiritual heart of Varanasi, just 2 minutes from Kashi Vishwanath Temple and 5 minutes from the Ganga ghats. Each 300 sqft room offers minimalist design, warm lighting, and handcrafted details for a serene stay amidst the city’s vibrant energy.",
       ],
       links: [
         {
-          label: "ADDRESS: " + contacts.locationsAddress.dashashwamedh.address,
+          label: contacts.locationsAddress.dashashwamedh.address,
           href: contacts.locationsAddress.dashashwamedh.link,
         },
         {
-          label: "CONTACT: " + contacts.contactCta.dashashwamedh,
+          label: contacts.contactCta.dashashwamedh,
           href: "tel:" + contacts.contactCta.dashashwamedh,
         },
         {
@@ -264,7 +264,7 @@ export const locationPageData = [
     aboutLocation: {
       title: "ONEOFF X",
       description: [
-        "ONEOFF X is a thoughtfully restored 80-year-old ancestral bungalow offering spacious, design-led apartments in Ravindrapuri—Varanasi’s most prestigious and serene residential neighborhood. Rooted in Wabi-Sabi philosophy, the property blends heritage character, handcrafted interiors, and modern comforts, just minutes from Assi Ghat. Ravindrapuri’s wide, tree-lined streets, cultural spaces, yoga centres, bookstores, and celebrated cafés create a calm yet connected setting, allowing guests to experience the spiritual rhythm of Kashi while returning to a quiet, refined sanctuary.",
+        "ONEOFF X is a thoughtfully restored 80-year-old ancestral bungalow offering spacious, design-led apartments in Ravindrapuri, Varanasi’s most prestigious and serene residential neighborhood. Rooted in Wabi-Sabi philosophy, the property blends heritage character, handcrafted interiors, and modern comforts, just minutes from Assi Ghat. Ravindrapuri’s wide, tree-lined streets, cultural spaces, yoga centres, bookstores, and celebrated cafés create a calm yet connected setting, allowing guests to experience the spiritual rhythm of Kashi while returning to a quiet, refined sanctuary.",
       ],
       link: {
         label: "VARANASI",
@@ -279,11 +279,11 @@ export const locationPageData = [
       ],
       links: [
         {
-          label: "ADDRESS: " + contacts.locationsAddress.assiGhat.address,
+          label: contacts.locationsAddress.assiGhat.address,
           href: contacts.locationsAddress.assiGhat.link,
         },
         {
-          label: "CONTACT: " + contacts.contactCta.xAssi,
+          label: contacts.contactCta.xAssi,
           href: "tel:" + contacts.contactCta.xAssi,
         },
         {
@@ -415,7 +415,7 @@ export const locationPageData = [
       tagLine:
         "Design hotel in the heart of South Delhi's most coveted address.",
       description: [
-        "Rooted in the soul of Greater Kailash II, ONEOFF : The South Delhi Edition is designed for those who know that how you stay shapes how you see a city. Set in a thoughtfully curated space where every room is a considered gesture and every corner carries character, this is not just a hotel - it is an extension of the neighbourhood itself. With individually designed rooms, the property embodies the ONEOFF ethos of singular spaces and intentional design. From handpicked textiles to locally sourced art, every element reflects the layered, confident personality of South Delhi - cosmopolitan yet rooted, refined yet real.",
+        "Rooted in the soul of Greater Kailash II, ONEOFF : The South Delhi Edition is designed for those who know that how you stay shapes how you see a city. Set in a thoughtfully curated space where every room is a considered gesture and every corner carries character, this is not just a hotel, it is an extension of the neighbourhood itself. With individually designed rooms, the property embodies the ONEOFF ethos of singular spaces and intentional design. From handpicked textiles to locally sourced art, every element reflects the layered, confident personality of South Delhi: cosmopolitan yet rooted, refined yet real.",
       ],
       link: {
         label: "DELHI",
@@ -432,11 +432,11 @@ export const locationPageData = [
       ],
       links: [
         {
-          label: "ADDRESS: E-574, Greater Kailash II, New Delhi - 110048",
+          label: "E-574, Greater Kailash II, New Delhi - 110048",
           href: contacts.locationsAddress.delhi.link,
         },
         {
-          label: "CONTACT: " + contacts.contactCta.delhi,
+          label: contacts.contactCta.delhi,
           href: "tel:" + contacts.contactCta.delhi,
         },
         {
@@ -695,8 +695,8 @@ export const locationPageData = [
       "/the-south-delhi-edition/living-room/Rectangle-4118.png",
       "/the-south-delhi-edition/living-room/DSC02992.webp",
       "/the-south-delhi-edition/Rectangle-412.png",
-      "/the-south-delhi-edition/living-room/Image-41.jpg",
-      "/the-south-delhi-edition/living-room/Image-42.jpg",
+      "/the-south-delhi-edition/living-room/Image-41.webp",
+      "/the-south-delhi-edition/living-room/Image-42.webp",
       "/the-south-delhi-edition/Rectangle-4125.png",
       "/the-south-delhi-edition/living-room/Image-34jpg.webp",
       "/the-south-delhi-edition/living-room/Rectangle-4127.png",
@@ -794,30 +794,6 @@ export const locationPageData = [
         label: "ENQUIRE: " + contacts.contactCta.reservations,
         href: "tel:" + contacts.contactCta.reservations,
       },
-      images: ["/upcoming1.png", "/upcoming2.png"],
-    },
-  },
-  {
-    slug: "indore",
-    metaData: {
-      title: "ONEOFF Indore | Coming Soon",
-      description: "A new ONEOFF hotel is coming to Indore.",
-      ogImage: "/upcoming1.png",
-    },
-    upComingData: {
-      location: "INDORE",
-      title: "ONEOFF INDORE COMING SOON",
-      description:
-        "A new ONEOFF design-led stay is coming to Indore. Register your interest below to be the first to know when bookings open.",
-      booking: {
-        label: "GET NOTIFIED",
-        href: contacts.bookingCta.indoreEnquiry,
-      },
-      link: {
-        label: "ENQUIRE: " + contacts.contactCta.reservations,
-        href: "tel:" + contacts.contactCta.reservations,
-      },
-      // TODO: Replace with Indore photos once shared by team
       images: ["/upcoming1.png", "/upcoming2.png"],
     },
   },

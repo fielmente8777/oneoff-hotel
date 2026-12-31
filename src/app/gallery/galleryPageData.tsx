@@ -20,20 +20,20 @@ export const galleryPageData = {
   metaData: {
     title: "Gallery | ONEOFF Hotels",
     description:
-      "Browse real moments from ONEOFF Hotels across New Delhi and Varanasi — rooms, sunlit lounges, quiet corners, and design-led stays.",
+      "Browse real moments from ONEOFF Hotels across New Delhi and Varanasi: rooms, sunlit lounges, quiet corners, and design-led stays.",
     ogImage: "/home/upcoming-1.jpeg",
   },
   banner: {
     eyebrow: "ONEOFF HOTELS",
     title: "GALLERY",
-    image: "/home/upcoming-1.jpeg",
+    image: "/downtown/30_11zon.webp",
     imageAlt: "ONEOFF Hotels interior gallery banner",
   },
   intro: {
     eyebrow: "A GLIMPSE INSIDE",
     title: "SPACES, ROOMS & QUIET CORNERS",
     description:
-      "Browse real moments from our stays across New Delhi and Varanasi — click any photograph to view it full screen.",
+      "Browse real moments from our stays across New Delhi and Varanasi. Click any photograph to view it full screen.",
   },
   categories: [
     { id: "all", label: "ALL" },
@@ -730,12 +730,12 @@ export const galleryPageData = {
       category: "south-delhi",
     },
     {
-      src: "/the-south-delhi-edition/living-room/Image-41.jpg",
+      src: "/the-south-delhi-edition/living-room/Image-41.webp",
       alt: "ONEOFF : THE SOUTH DELHI EDITION photo 51",
       category: "south-delhi",
     },
     {
-      src: "/the-south-delhi-edition/living-room/Image-42.jpg",
+      src: "/the-south-delhi-edition/living-room/Image-42.webp",
       alt: "ONEOFF : THE SOUTH DELHI EDITION photo 52",
       category: "south-delhi",
     },

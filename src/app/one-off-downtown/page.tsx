@@ -1,4 +1,3 @@
-import ScrollReveal from "@/components/ScrollReveal";
 import JsonLd from "@/components/seo/JsonLd";
 import { Metadata } from "next";
 import DowntownAbout from "./components/DowntownAbout";
@@ -51,34 +50,16 @@ export default function OneOffDowntownPage() {
     <main>
       <JsonLd data={downtownPageData.hotelSchema} />
       <DowntownBanner {...downtownPageData.banner} />
-      <ScrollReveal>
-        <DowntownAbout {...downtownPageData.about} />
-      </ScrollReveal>
-      <ScrollReveal>
-        <DowntownRooms {...downtownPageData.roomsSection} />
-      </ScrollReveal>
-      <ScrollReveal>
-        <DowntownAmenities {...downtownPageData.amenitiesSection} />
-      </ScrollReveal>
-      <ScrollReveal>
-        <DowntownPetFriendly {...downtownPageData.petFriendly} />
-      </ScrollReveal>
-      <ScrollReveal>
-        <DowntownOffRoast {...downtownPageData.offRoast} />
-      </ScrollReveal>
-      <ScrollReveal>
-        <DowntownRetail cards={downtownPageData.retailCards} />
-      </ScrollReveal>
+      <DowntownAbout {...downtownPageData.about} />
+      <DowntownRooms {...downtownPageData.roomsSection} />
+      <DowntownAmenities {...downtownPageData.amenitiesSection} />
+      <DowntownPetFriendly {...downtownPageData.petFriendly} />
+      <DowntownOffRoast {...downtownPageData.offRoast} />
+      <DowntownRetail cards={downtownPageData.retailCards} />
       <DowntownGallery images={downtownPageData.gallery.images} />
-      <ScrollReveal>
-        <DowntownNeighbourhood {...downtownPageData.neighbourhood} />
-      </ScrollReveal>
-      <ScrollReveal>
-        <DowntownFaq {...downtownPageData.faq} />
-      </ScrollReveal>
-      <ScrollReveal>
-        <DowntownCta {...downtownPageData.cta} />
-      </ScrollReveal>
+      <DowntownNeighbourhood {...downtownPageData.neighbourhood} />
+      <DowntownFaq {...downtownPageData.faq} />
+      <DowntownCta {...downtownPageData.cta} />
     </main>
   );
 }

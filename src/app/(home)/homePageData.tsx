@@ -5,7 +5,6 @@ export const homePageData = {
   bannerData: {
     videoSrc: "/video/ONE-OFF-GK-MAIN-VIDEO.mp4",
     thumbNail: "/video/ONE-OFF-GK-MAIN-VIDEO.webp",
-    showWatchFilm: true,
     // images: [
     //
     // "https://media.eazotel.com/one-off-hotels/home/img-5.jpg",
@@ -18,7 +17,7 @@ export const homePageData = {
     // ],
   },
   aboutHomePage: {
-    title: "ONEOFF HOTELS — EXPERIENCE THE EXTRAORDINARY",
+    title: "HOTELS, EXPERIENCE THE EXTRAORDINARY",
     subTitle: "DESIGN-LED STAYS",
     description:
       "In a world of cookie-cutter hotels and predictable stays, ONEOFF dares to be different. We craft spaces that break the mold, designed not just to be seen but to be felt. Every room, and every experience is a one-of-a-kind creation, blending design, comfort, and a deep connection to its surroundings. Our brand embodies individuality and personalization. Here, your stay is never just a room, it’s a bespoke experience, a mood, a moment.",
@@ -29,11 +28,11 @@ export const homePageData = {
       location: "VARANASI",
       subTitle: "ONEOFF DOWNTOWN",
       description:
-        "Our third hotel in Varanasi brings 14 design-led rooms, OFF-ROAST specialty coffee bar, and a curated design store to Mahmoorganj Road. Step inside for warm accents, good coffee, and a quiet sanctuary away from the city's rush.",
-      src: "/downtown/13.webp",
+        "Our third hotel in Varanasi brings 14 design-led rooms, OFF ROAST specialty coffee bar, and a curated design store to Mahmoorganj Road. Step inside for warm accents, good coffee, and a quiet sanctuary away from the city's rush.",
+      src: "/downtown/25_11zon_11zon.webp",
       images: [
-        "/downtown/25_11zon_11zon.webp",
         "/downtown/13.webp",
+        "/downtown/25_11zon_11zon.webp",
       ],
       link: {
         label: "EXPLORE HOTEL",
@@ -46,11 +45,11 @@ export const homePageData = {
       location: "DELHI",
       subTitle: "ONEOFF : THE SOUTH DELHI EDITION",
       description:
-        "ONEOFF : THE SOUTH DELHI EDITION is a 13-room design hotel set in the beating heart of Greater Kailash II - where South Delhi's most storied residential lanes meet its most exciting cultural and culinary energy. For the modern traveler who refuses to choose between beauty and belonging, this is your base.",
-      src: "/card1.jpg",
+        "ONEOFF : THE SOUTH DELHI EDITION is a 13-room design hotel set in the beating heart of Greater Kailash II, where South Delhi's most storied residential lanes meet its most exciting cultural and culinary energy. For the modern traveler who refuses to choose between beauty and belonging, this is your base.",
+      src: "/the-south-delhi-edition/banner/Rectangle-4079.png",
       images: [
-        "/the-south-delhi-edition/banner/Rectangle-4079.png",
         "/card1.jpg",
+        "/the-south-delhi-edition/banner/Rectangle-4079.png",
       ],
       link: {
         label: "EXPLORE HOTEL",
@@ -64,10 +63,10 @@ export const homePageData = {
       subTitle: "ONEOFF X",
       description:
         "Tucked away in Ravindrapuri’s quiet lanes, ONEOFF X is an 80-year-old ancestral bungalow, once filled with the laughter of the Koirala family and a childhood refuge for actress Manisha Koirala, now restored. Rooted in Wabi Sabi philosophy, it celebrates natural textures and understated comfort, offering a calm lifestyle amid Varanasi’s vibrant energy.",
-      src: "/vns/assi1.jpg",
+      src: "/vns/assi2.jpg",
       images: [
-        "/vns/assi2.jpg",
         "/vns/assi1.jpg",
+        "/vns/assi2.jpg",
       ],
       link: {
         label: "EXPLORE HOTEL",
@@ -81,10 +80,10 @@ export const homePageData = {
       subTitle: "ONEOFF DASHASHWAMEDH",
       description:
         "ONEOFF DASHASHWAMEDH offers a calm, design-led retreat just steps from the ghats and the spiritual heart of Varanasi. Thoughtfully crafted interiors, modern comforts, and attentive service create a peaceful counterpoint to the city’s vibrant energy. Ideal for conscious travelers, it’s a stay where culture, location, and understated living come together effortlessly.",
-      src: "/vns/img1.jpg",
+      src: "/VRoom6.jpg",
       images: [
-        "/vns/das1.jpg",
-        "/vns/img1.jpg",
+        "/VRoom1.jpg",
+        "/VRoom6.jpg",
       ],
       link: {
         label: "EXPLORE HOTEL",
@@ -173,49 +172,55 @@ export const homePageData = {
         "https://media.eazotel.com/one-off-hotels/home/img-8.png",
       ],
     },
-    {
-      title: "INDORE",
-      subTitle: "UPCOMING HOTEL",
-      description:
-        "Experience timeless charm and modern design at ONEOFF Indore, coming soon.",
-      href: "/indore/",
-      // TODO: Replace with Indore photos once shared by team
-      images: ["/home/upcoming-4.jpeg", "/home/upcoming-3.jpeg"],
-    },
   ],
   upcomingCafe: {
     title: "CAFE CULTURE, REDEFINED",
-    subTitle: "OFF-ROAST CAFE",
-    cards: [
-      {
-        layout: "center-tall" as const,
-        cafe: [
-          { src: "/downtown/50.webp" },
-          { src: "/downtown/52_11zon.webp" },
-          { src: "/downtown/51.webp" },
-          { src: "/downtown/26_11zon.webp" },
-          { src: "/downtown/27_11zon_11zon.webp" },
-        ],
-      },
-      {
-        layout: "sides-tall" as const,
-        cafe: [
-          { src: "/downtown/54.webp" },
-          { src: "/downtown/53_11zon.webp" },
-          { src: "/downtown/55_11zon.webp" },
-          { src: "/downtown/57.webp" },
-        ],
-      },
-      {
-        layout: "center-tall" as const,
-        cafe: [
-          { src: "/downtown/53_11zon.webp" },
-          { src: "/downtown/56.webp" },
-          { src: "/downtown/57.webp" },
-          { src: "/downtown/50.webp" },
-          { src: "/downtown/51.webp" },
-        ],
-      },
-    ],
+    subTitle: "OFF ROAST CAFE",
+    description:
+      "Good vibes, strong coffee and a table with your name on it. “OFF ROAST” is ONEOFF's own cafe, made for slow mornings and long conversations.",
+    images: {
+      left: [
+        {
+          src: "/downtown/cafe-1.png",
+          alt: "OFF ROAST Cafe gallery image 1",
+        },
+        {
+          src: "/downtown/cafe-2.png",
+          alt: "OFF ROAST Cafe gallery image 2",
+        },
+        {
+          src: "/downtown/cafe-3.png",
+          alt: "OFF ROAST Cafe gallery image 3",
+        },
+      ],
+      center: [
+        {
+          src: "/downtown/cafe-4.png",
+          alt: "OFF ROAST Cafe gallery image 4",
+        },
+        {
+          src: "/downtown/cafe-5.png",
+          alt: "OFF ROAST Cafe gallery image 5",
+        },
+        {
+          src: "/downtown/cafe-6.png",
+          alt: "OFF ROAST Cafe gallery image 6",
+        },
+      ],
+      right: [
+        {
+          src: "/downtown/cafe-7.png",
+          alt: "OFF ROAST Cafe gallery image 7",
+        },
+        {
+          src: "/downtown/cafe-8.png",
+          alt: "OFF ROAST Cafe gallery image 8",
+        },
+        {
+          src: "/downtown/cafe-9.png",
+          alt: "OFF ROAST Cafe gallery image 9",
+        },
+      ],
+    },
   },
 };

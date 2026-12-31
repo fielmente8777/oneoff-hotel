@@ -6,7 +6,7 @@ import Banner from "./components/Banner";
 
 export const metadata: Metadata = {
   title:
-    "Varanasi Experiences | Boat Tours, Spiritual Yatras & City Tours – ONEOFF Hotels",
+    "Varanasi Experiences | Boat Tours, Spiritual Yatras & City Tours | ONEOFF Hotels",
   description:
     "Explore Varanasi with curated experiences by ONEOFF Hotels including boat tours, walking tours, spiritual yatras, and city explorations.",
 
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     title:
-      "Varanasi Experiences | Boat Tours, Spiritual Yatras & City Tours – ONEOFF Hotels",
+      "Varanasi Experiences | Boat Tours, Spiritual Yatras & City Tours | ONEOFF Hotels",
     description:
       "Curated cultural and spiritual experiences in Varanasi by ONEOFF Hotels.",
     url: "https://oneoffhotels.com/xperiences/",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Varanasi Experiences | Boat Tours, Spiritual Yatras & City Tours – ONEOFF Hotels",
+      "Varanasi Experiences | Boat Tours, Spiritual Yatras & City Tours | ONEOFF Hotels",
     description:
       "Discover immersive cultural and spiritual experiences in Varanasi.",
     images: ["https://oneoffhotels.com/boat-tours.png"],
@@ -53,11 +53,11 @@ export const metadata: Metadata = {
 
 const page = () => {
   return (
-    <div>
+    <main>
       <Banner {...ExperiencePageData.bannerData} />
       <Explore card={ExperiencePageData.experience} />
       <BoatTours cards={ExperiencePageData.tourData} />
-    </div>
+    </main>
   );
 };
 

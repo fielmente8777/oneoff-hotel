@@ -25,10 +25,10 @@ const DowntownPetFriendly: React.FC<DowntownPetFriendlyProps> = ({
       <Image
         src={image}
         alt={imageAlt}
-        width={1920}
-        height={1080}
+        width={1440}
+        height={725}
         sizes="100vw"
-        className="w-full h-auto block transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+        className="w-full h-auto block transition-transform duration-700 ease-out group-hover:scale-[1.07] group-active:scale-[1.07]"
       />
 
       <div className="absolute inset-0 z-10 flex flex-col items-center justify-start text-center px-6 pt-[40px]">

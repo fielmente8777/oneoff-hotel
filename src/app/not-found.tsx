@@ -14,7 +14,7 @@ export default function NotFound() {
       <Container>
         <div className="max-w-2xl mx-auto text-center space-y-6">
           <p className="text-secondary tracking-widest uppercase text-sm font-semibold">
-            404 — Page Not Found
+            404: Page Not Found
           </p>
           <h1 className="font-anton text-primary text-4xl md:text-6xl tracking-wider uppercase">
             We couldn&apos;t find that page

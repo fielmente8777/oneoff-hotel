@@ -43,7 +43,19 @@ const Banner: React.FC<BannerProps> = ({ cards }) => {
           </div>
 
           <div className="flex flex-col gap-8">
-            <p className="text-lg text-secondary">{selectedCard?.title}</p>
+            <div className="flex items-center gap-3">
+              <span className="relative w-[34px] h-[31px] md:w-[42px] md:h-[38.35px] shrink-0">
+                <Image
+                  src="/downtown/stacked logo.png"
+                  alt=""
+                  aria-hidden="true"
+                  fill
+                  sizes="42px"
+                  className="object-contain object-left"
+                />
+              </span>
+              <p className="text-lg text-secondary">{selectedCard?.title}</p>
+            </div>
             <h1 className="text-3xl lg:text-5xl font-anton tracking-widest">
               {selectedCard?.subtitle}
             </h1>

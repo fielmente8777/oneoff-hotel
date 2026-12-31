@@ -2,11 +2,14 @@
 
 import LinkButton from "@/components/buttons/LinkButton";
 import { SectionWithContainer } from "@/components/sectionComponents";
+import { SwiperCarousel } from "@/components/sliders";
 import { useWebContext } from "@/contextApi/WebContext";
 import { Inter } from "next/font/google";
 import Image from "next/image";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { GrNext, GrPrevious } from "react-icons/gr";
+import type { Swiper as SwiperType } from "swiper";
+import { Autoplay } from "swiper/modules";
 import { DowntownRoomItem } from "../downtownPageData";
 
 const inter = Inter({
@@ -30,6 +33,7 @@ const DowntownRooms: React.FC<DowntownRoomsProps> = ({
   const { openGallery } = useWebContext();
   const [activeRoomIndex, setActiveRoomIndex] = useState(0);
   const [activeImageIndex, setActiveImageIndex] = useState(0);
+  const swiperRef = useRef<SwiperType | null>(null);
 
   const activeRoom = items[activeRoomIndex] || items[0];
   const totalImages = activeRoom.images.length;
@@ -40,29 +44,39 @@ const DowntownRooms: React.FC<DowntownRoomsProps> = ({
   };
 
   const handlePrevImage = () => {
-    setActiveImageIndex((prev) => (prev === 0 ? totalImages - 1 : prev - 1));
+    swiperRef.current?.slidePrev();
   };
 
   const handleNextImage = () => {
-    setActiveImageIndex((prev) => (prev === totalImages - 1 ? 0 : prev + 1));
+    swiperRef.current?.slideNext();
   };
 
   return (
-    <SectionWithContainer sectionClassName="bg-secondary text-white">
+    <SectionWithContainer sectionClassName="bg-secondary text-white overflow-hidden">
       <div>
         {/* Header Row */}
-        <div className="grid grid-cols-1 lg:grid-cols-[auto_1fr] gap-6 lg:gap-12 items-end">
-          <div className="space-y-2 shrink-0">
-            <p className="text-lg uppercase text-white">
-              {eyebrow}
-            </p>
-            <h2 className="font-anton uppercase text-white text-[2rem] md:text-[4rem] leading-[1.05] whitespace-nowrap">
+        <div className="space-y-2">
+          <div className="flex items-center gap-3">
+            <span className="relative w-[34px] h-[31px] md:w-[42px] md:h-[38.35px] shrink-0">
+              <Image
+                src="/downtown/stacked logo.png"
+                alt=""
+                aria-hidden="true"
+                fill
+                sizes="42px"
+                className="object-contain object-left brightness-0 invert"
+              />
+            </span>
+            <p className="text-lg uppercase text-white">{eyebrow}</p>
+          </div>
+          <div className="grid grid-cols-1 lg:grid-cols-[auto_1fr] gap-4 lg:gap-12 items-start">
+            <h2 className="font-anton uppercase text-white text-[2rem] md:text-[4rem] leading-[1.05] sm:whitespace-nowrap">
               {title}
             </h2>
-          </div>
-          <div className="w-full lg:max-w-[44rem] lg:ml-auto">
-            <p className="text-white md:text-lg leading-relaxed">
-              {description}
+            <p className="text-white md:text-lg leading-relaxed text-left lg:ml-auto">
+              Five ways to stay, every room comes with crisp percale cotton
+              <br className="hidden lg:block" /> sheets, handpicked bath
+              amenities and a little peace and quiet.
             </p>
           </div>
         </div>
@@ -103,31 +117,56 @@ const DowntownRooms: React.FC<DowntownRoomsProps> = ({
         </div>
 
         {/* Active Room Content */}
-        <div className="mt-8 md:mt-10 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          <div className="lg:col-span-7">
+        <div className="mt-8 md:mt-10 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center min-w-0">
+          <div className="lg:col-span-7 min-w-0 w-full">
             <div className="group relative w-full aspect-[4/3] overflow-hidden bg-primary/10">
-              <button
-                type="button"
-                onClick={() =>
-                  openGallery({
-                    images: activeRoom.images,
-                    index: activeImageIndex,
-                  })
+              <SwiperCarousel
+                key={activeRoom.id}
+                data={activeRoom.images}
+                slidesPerView={1}
+                spaceBetween={0}
+                loop={totalImages > 1}
+                speed={700}
+                modules={[Autoplay]}
+                autoplay={
+                  totalImages > 1
+                    ? {
+                        delay: 3500,
+                        disableOnInteraction: false,
+                        pauseOnMouseEnter: true,
+                      }
+                    : false
                 }
-                aria-label={`Open ${activeRoom.title} photo gallery`}
-                className="relative block w-full h-full cursor-zoom-in overflow-hidden"
-              >
-                <div className="relative w-full h-full transition-transform duration-700 ease-out will-change-transform group-hover:scale-[1.05]">
-                  <Image
-                    key={`${activeRoom.id}-${activeImageIndex}`}
-                    src={activeRoom.images[activeImageIndex]}
-                    alt={`${activeRoom.title} room photo ${activeImageIndex + 1}`}
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 58vw"
-                    className="object-cover"
-                  />
-                </div>
-              </button>
+                onSwiper={(swiper) => {
+                  swiperRef.current = swiper;
+                }}
+                onSlideChange={(swiper) => {
+                  setActiveImageIndex(swiper.realIndex);
+                }}
+                className="w-full h-full"
+                swiperSlideClassName="relative w-full h-full"
+                renderSlide={(src, idx = 0) => (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      openGallery({
+                        images: activeRoom.images,
+                        index: idx,
+                      })
+                    }
+                    aria-label={`Open ${activeRoom.title} photo gallery`}
+                    className="relative block w-full h-full cursor-zoom-in overflow-hidden"
+                  >
+                    <Image
+                      src={src}
+                      alt={`${activeRoom.title} room photo ${idx + 1}`}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 58vw"
+                      className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05] group-active:scale-[1.05]"
+                    />
+                  </button>
+                )}
+              />
 
               {totalImages > 1 && (
                 <div
@@ -137,7 +176,7 @@ const DowntownRooms: React.FC<DowntownRoomsProps> = ({
                     type="button"
                     onClick={handlePrevImage}
                     aria-label="Previous room photo"
-                    className="p-1.5 rounded-full text-secondary hover:bg-secondary hover:text-background transition-colors duration-300"
+                    className="p-1.5 rounded-full text-secondary hover:bg-secondary hover:text-background active:bg-secondary active:text-background transition-colors duration-300"
                   >
                     <GrPrevious className="text-[14px]" />
                   </button>
@@ -148,7 +187,7 @@ const DowntownRooms: React.FC<DowntownRoomsProps> = ({
                     type="button"
                     onClick={handleNextImage}
                     aria-label="Next room photo"
-                    className="p-1.5 rounded-full text-secondary hover:bg-secondary hover:text-background transition-colors duration-300"
+                    className="p-1.5 rounded-full text-secondary hover:bg-secondary hover:text-background active:bg-secondary active:text-background transition-colors duration-300"
                   >
                     <GrNext className="text-[14px]" />
                   </button>
@@ -157,7 +196,7 @@ const DowntownRooms: React.FC<DowntownRoomsProps> = ({
             </div>
           </div>
 
-          <div className="lg:col-span-5 space-y-5 lg:pl-6">
+          <div className="lg:col-span-5 min-w-0 space-y-5 lg:pl-6">
             <h3 className="font-anton uppercase text-white text-[2rem] md:text-[3.5rem] leading-[1.05]">
               {activeRoom.title}
             </h3>

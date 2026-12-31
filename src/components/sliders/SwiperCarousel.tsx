@@ -52,11 +52,18 @@ const SwiperCarousel = <T,>({
   swiperSlideClassName,
   renderSlide,
   onBeforeInit,
+  autoplay,
   ...props
 }: SwiperCaroselProps<T>) => {
+  const normalizedAutoplay =
+    autoplay && typeof autoplay === "object"
+      ? { disableOnInteraction: false, ...autoplay }
+      : autoplay;
+
   return (
     <Swiper
       className={className}
+      autoplay={normalizedAutoplay}
       {...props}
       onBeforeInit={(swiper) => {
         scopeNavigation(swiper);

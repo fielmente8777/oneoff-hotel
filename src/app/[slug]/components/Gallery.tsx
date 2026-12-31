@@ -55,13 +55,13 @@ const Gallery: React.FC<GalleryProps> = ({ title, subTitle, images }) => {
                     //     index,
                     //   })
                     // }
-                    className={`relative w-full ${getAspectRatio(globalIndex)}`}
+                    className={`relative w-full ${getAspectRatio(globalIndex)} rounded-2xl overflow-hidden isolate`}
                   >
                     <Image
                       src={image}
                       alt={`gallery-image-${globalIndex}`}
                       fill
-                      className="object-cover rounded-2xl"
+                      className="object-cover"
                     />
                   </div>
                 );

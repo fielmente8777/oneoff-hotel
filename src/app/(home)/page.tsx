@@ -41,8 +41,8 @@ export default function Home() {
       <LocationsCards locations={homePageData.locations} />
       <Experiences {...homePageData.exploreExperienceData} />
       <UpcomingHotels cards={homePageData.upcomingHotels} />
-      <FeaturesIn />
       <UpcomingCafe {...homePageData?.upcomingCafe} />
+      <FeaturesIn />
     </main>
   );
 }

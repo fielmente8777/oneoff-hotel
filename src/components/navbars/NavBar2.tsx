@@ -22,7 +22,7 @@ const NavBar2 = () => {
 
   return (
     <div
-      className={`fixed flex inset-x-0 items-center justify-center top-0 z-50 transition-all ease-in-out duration-300 ${isScrolled ? "bg-background/95 backdrop-blur-sm" : "bg-transparent"}`}
+      className={`fixed flex inset-x-0 items-center justify-center top-0 z-50 transition-all ease-in-out duration-300 ${isScrolled ? "bg-background/95 backdrop-blur-sm border-b border-secondary/20" : "bg-transparent"}`}
     >
       <header className="w-full px-5 md:px-10 lg:px-12">
         <nav className="flex items-center justify-between py-3">
@@ -46,7 +46,7 @@ const NavBar2 = () => {
                   <li key={index + "vn"} className="relative nav">
                     <Link
                       href={link.href ? link.href : "#"}
-                      className={`relative text-nowrap tracking-normal py-2 uppercase font-normal text-[13px] flex items-center gap-0 transition-colors ${isScrolled ? "text-primary hover:text-secondary" : "text-white hover:text-white/80"}`}
+                      className={`relative text-nowrap tracking-[0.12em] py-2 uppercase font-normal text-[13px] flex items-center gap-0 transition-colors ${isScrolled ? "text-primary hover:text-secondary" : "text-white hover:text-white/80"}`}
                     >
                       {link.label}
                       <span className={`span-border ${isScrolled ? "bg-primary!" : "bg-white!"}`}></span>
@@ -65,13 +65,13 @@ const NavBar2 = () => {
                               key={subIndex + "sub"}
                             >
                               {subLink.location && (
-                                <span className="px-4 pt-3 pb-1 text-xs text-secondary font-normal tracking-normal uppercase block">
+                                <span className="px-4 pt-3 pb-1 text-xs text-secondary font-normal tracking-widest uppercase block">
                                   {subLink.location}
                                 </span>
                               )}
                               <Link
                                 href={subLink.href ? subLink.href : "#"}
-                                className={`w-full py-2 px-4 tracking-normal flex flex-col gap-1 group font-normal text-sm text-primary hover:bg-secondary/10 transition-colors ${pathName === subLink.href ? "bg-secondary !text-white" : ""}`}
+                                className={`w-full py-2 px-4 tracking-wider flex flex-col gap-1 group font-normal text-sm text-primary hover:bg-secondary/10 transition-colors ${pathName === subLink.href ? "bg-secondary !text-white" : ""}`}
                               >
                                 <span className="uppercase">
                                   {subLink.label}

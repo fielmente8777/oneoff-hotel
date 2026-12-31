@@ -20,7 +20,6 @@ const properties: HotelOption[] = [
   { label: "ONEOFF X", meta: "Varanasi" },
   { label: "ONEOFF DASHASHWAMEDH", meta: "Varanasi" },
   { label: "ONEOFF Jaipur", meta: "Coming soon" },
-  { label: "ONEOFF Indore", meta: "Coming soon" },
 ];
 
 const formatDateLabel = (date: Date | null) => {
@@ -112,6 +111,8 @@ export default function EnquiryForm() {
     }
   };
 
+  const fieldTextCls = "text-[16px] tracking-normal leading-[26px]";
+
   return (
     <form onSubmit={handleSubmit} className="w-full">
       <div className="grid md:grid-cols-2 grid-cols-1 gap-x-[37px] gap-y-[36px] md:gap-y-[44px]">
@@ -125,7 +126,7 @@ export default function EnquiryForm() {
             value={name}
             onChange={(e) => setName(e.target.value)}
             required
-            className="w-full bg-transparent text-[19px] leading-[1.35] text-primary placeholder:text-primary outline-none"
+            className={`w-full bg-transparent text-primary placeholder:text-primary placeholder:text-[16px] outline-none ${fieldTextCls}`}
           />
         </div>
 
@@ -139,7 +140,7 @@ export default function EnquiryForm() {
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             required
-            className="w-full bg-transparent text-[19px] leading-[1.35] text-primary placeholder:text-primary outline-none"
+            className={`w-full bg-transparent text-primary placeholder:text-primary placeholder:text-[16px] outline-none ${fieldTextCls}`}
           />
         </div>
 
@@ -155,7 +156,7 @@ export default function EnquiryForm() {
             aria-haspopup="listbox"
             aria-expanded={hotelOpen}
             onClick={() => setHotelOpen((prev) => !prev)}
-            className="w-full flex items-center justify-between gap-3 bg-transparent text-left text-[19px] leading-[1.35] text-primary outline-none"
+            className={`w-full flex items-center justify-between gap-3 bg-transparent text-left text-primary outline-none ${fieldTextCls}`}
           >
             <span className="truncate">
               {property ? property.label : "Select hotel"}
@@ -235,7 +236,7 @@ export default function EnquiryForm() {
             placeholderText="Preferred dates"
             dateFormat="MMM d, yyyy"
             ariaLabelledBy="enquiry-preferred-dates"
-            className="w-full bg-transparent pr-8 text-[19px] leading-[1.35] text-primary placeholder:text-primary outline-none cursor-pointer"
+            className={`w-full bg-transparent pr-7 text-primary placeholder:text-primary placeholder:text-[16px] outline-none cursor-pointer ${fieldTextCls}`}
             wrapperClassName="w-full"
             popperClassName="!z-50"
           />
@@ -265,7 +266,7 @@ export default function EnquiryForm() {
             placeholder="Message"
             value={message}
             onChange={(e) => setMessage(e.target.value)}
-            className="w-full bg-transparent text-[19px] leading-[1.35] text-primary placeholder:text-primary outline-none resize-none"
+            className={`w-full bg-transparent text-primary placeholder:text-primary placeholder:text-[16px] outline-none resize-none ${fieldTextCls}`}
           />
         </div>
       </div>

@@ -34,13 +34,15 @@ const DevelopWithUsComponent = ({
 
             <div className="relative w-full md:aspect-[4/4.2] flex items-center justify-center custom-shadow">
               <div className="relative w-fit max-w-full md:h-full">
-                <Image
-                  src={src}
-                  alt="Develop with ONEOFF Hotels"
-                  width={2624}
-                  height={3936}
-                  className="relative z-10 w-full h-auto md:w-auto md:h-full max-w-full block object-contain"
-                />
+                <div className="group relative z-10 overflow-hidden w-full h-auto md:w-auto md:h-full max-w-full">
+                  <Image
+                    src={src}
+                    alt="Develop with ONEOFF Hotels"
+                    width={2624}
+                    height={3936}
+                    className="w-full h-auto md:w-auto md:h-full max-w-full block object-contain transition-transform duration-700 ease-out group-hover:scale-[1.07] group-active:scale-[1.07]"
+                  />
+                </div>
                 <div className="absolute -right-4 top-12 -bottom-4 left-6 bg-secondary z-0 hidden md:block" />
               </div>
             </div>

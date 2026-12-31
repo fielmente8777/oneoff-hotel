@@ -3,6 +3,7 @@ import SectionHeading from "@/components/typography/SectionHeading";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import AnimatedMonogram from "./components/AnimatedMonogram";
 import Banner from "./components/Banner";
 import HotelAccordion from "./components/HotelAccordion";
 import { contactUsPageData } from "./contactUsPageData";
@@ -92,17 +93,8 @@ export default function ContactUs() {
             </h2>
 
             <ul className="mt-[39px] space-y-[35px]">
-              <li className="flex items-center gap-[22px]">
-                <span className="relative w-[56px] h-[56px] shrink-0 flex items-center justify-center">
-                  <Image
-                    src="/contact-us/icons/circle.svg"
-                    alt=""
-                    width={56}
-                    height={56}
-                    unoptimized
-                    aria-hidden="true"
-                    className="absolute inset-0"
-                  />
+              <li className="group flex items-center gap-[22px]">
+                <span className="relative w-[56px] h-[56px] shrink-0 rounded-full border border-secondary flex items-center justify-center transition-colors duration-300 group-hover:bg-secondary group-active:bg-secondary">
                   <Image
                     src="/contact-us/icons/phone.svg"
                     alt=""
@@ -110,7 +102,7 @@ export default function ContactUs() {
                     height={26}
                     unoptimized
                     aria-hidden="true"
-                    className="relative"
+                    className="relative transition-all duration-300 group-hover:brightness-0 group-hover:invert group-active:brightness-0 group-active:invert"
                   />
                 </span>
                 <div>
@@ -119,24 +111,15 @@ export default function ContactUs() {
                   </span>
                   <Link
                     href={`tel:${contactUsData.reservationsPhone}`}
-                    className="block text-[19px] sm:text-[21px] md:text-[23px] leading-[1.35] text-primary hover:text-secondary transition-colors whitespace-nowrap"
+                    className="block text-[19px] sm:text-[21px] md:text-[23px] leading-[1.35] text-primary group-hover:text-secondary group-active:text-secondary transition-colors whitespace-nowrap"
                   >
                     {contactUsData.reservationsPhone}
                   </Link>
                 </div>
               </li>
 
-              <li className="flex items-center gap-[22px]">
-                <span className="relative w-[56px] h-[56px] shrink-0 flex items-center justify-center">
-                  <Image
-                    src="/contact-us/icons/circle.svg"
-                    alt=""
-                    width={56}
-                    height={56}
-                    unoptimized
-                    aria-hidden="true"
-                    className="absolute inset-0"
-                  />
+              <li className="group flex items-center gap-[22px]">
+                <span className="relative w-[56px] h-[56px] shrink-0 rounded-full border border-secondary flex items-center justify-center transition-colors duration-300 group-hover:bg-secondary group-active:bg-secondary">
                   <Image
                     src="/contact-us/icons/mail.svg"
                     alt=""
@@ -144,7 +127,7 @@ export default function ContactUs() {
                     height={26}
                     unoptimized
                     aria-hidden="true"
-                    className="relative"
+                    className="relative transition-all duration-300 group-hover:brightness-0 group-hover:invert group-active:brightness-0 group-active:invert"
                   />
                 </span>
                 <div className="min-w-0">
@@ -153,24 +136,15 @@ export default function ContactUs() {
                   </span>
                   <Link
                     href={`mailto:${contactUsData.email}`}
-                    className="block text-[19px] sm:text-[21px] md:text-[23px] leading-[1.35] text-primary hover:text-secondary transition-colors break-all sm:break-normal"
+                    className="block text-[19px] sm:text-[21px] md:text-[23px] leading-[1.35] text-primary group-hover:text-secondary group-active:text-secondary transition-colors break-all sm:break-normal"
                   >
                     {contactUsData.email}
                   </Link>
                 </div>
               </li>
 
-              <li className="flex items-center gap-[22px]">
-                <span className="relative w-[56px] h-[56px] shrink-0 flex items-center justify-center">
-                  <Image
-                    src="/contact-us/icons/circle.svg"
-                    alt=""
-                    width={56}
-                    height={56}
-                    unoptimized
-                    aria-hidden="true"
-                    className="absolute inset-0"
-                  />
+              <li className="group flex items-center gap-[22px]">
+                <span className="relative w-[56px] h-[56px] shrink-0 rounded-full border border-secondary flex items-center justify-center transition-colors duration-300 group-hover:bg-secondary group-active:bg-secondary">
                   <Image
                     src="/contact-us/icons/whatsapp.svg"
                     alt=""
@@ -178,7 +152,7 @@ export default function ContactUs() {
                     height={26}
                     unoptimized
                     aria-hidden="true"
-                    className="relative"
+                    className="relative transition-all duration-300 group-hover:brightness-0 group-hover:invert group-active:brightness-0 group-active:invert"
                   />
                 </span>
                 <div>
@@ -189,31 +163,13 @@ export default function ContactUs() {
                     href={contactUsData.whatsappHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="block text-[19px] sm:text-[21px] md:text-[23px] leading-[1.35] text-primary hover:text-secondary transition-colors"
+                    className="block text-[19px] sm:text-[21px] md:text-[23px] leading-[1.35] text-primary group-hover:text-secondary group-active:text-secondary transition-colors"
                   >
                     Chat with us
                   </Link>
                 </div>
               </li>
             </ul>
-
-            <div className="mt-[48px] lg:mt-[60px]">
-              <Link
-                href="#our-hotels"
-                className="inline-flex items-center gap-[12px] text-[18px] leading-[1.35] text-primary underline underline-offset-4 hover:text-secondary transition-colors"
-              >
-                <Image
-                  src="/contact-us/icons/pin.svg"
-                  alt=""
-                  width={21}
-                  height={21}
-                  unoptimized
-                  aria-hidden="true"
-                  className="shrink-0"
-                />
-                <span>Contact a hotel directly</span>
-              </Link>
-            </div>
           </div>
 
           {/* Exact Figma Vertical Rule */}
@@ -228,15 +184,7 @@ export default function ContactUs() {
               <h2 className="font-anton uppercase text-primary text-[2.25rem] md:text-[51px] leading-[1.2]">
                 SEND AN ENQUIRY
               </h2>
-              <Image
-                src="/contact-us/icons/monogram-rust.png"
-                alt=""
-                width={121}
-                height={83}
-                unoptimized
-                aria-hidden="true"
-                className="hidden sm:block shrink-0 -mt-[18px] sm:-mr-[27px] lg:-mr-[34px] w-[121px] h-[83px] object-contain"
-              />
+              <AnimatedMonogram />
             </div>
 
             <div className="mt-[36px] lg:mt-[49px]">
