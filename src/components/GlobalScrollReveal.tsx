@@ -88,14 +88,13 @@ const applyReveal = (items: HTMLElement[]) => {
   });
 };
 
-const applyHide = (items: HTMLElement[], fromTop: boolean) => {
-  const offset = fromTop ? "-36px" : "48px";
+const applyHide = (items: HTMLElement[]) => {
   items.forEach((item) => {
     item.style.willChange = "opacity, transform";
     item.style.transition = "none";
     item.style.transitionDelay = "0ms";
     item.style.opacity = "0";
-    item.style.transform = `translate3d(0, ${offset}, 0)`;
+    item.style.transform = "translate3d(0, 48px, 0)";
   });
 };
 
@@ -108,7 +107,7 @@ const GlobalScrollReveal = () => {
     const observed = new Set<HTMLElement>();
     const itemsMap = new Map<HTMLElement, HTMLElement[]>();
 
-    // Reveal only after section enters meaningfully past empty top padding
+    // One-time reveal: glides up from bottom once it enters 12% into view, then stays visible forever
     const revealObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -116,22 +115,10 @@ const GlobalScrollReveal = () => {
           const section = entry.target as HTMLElement;
           const items = itemsMap.get(section) || [section];
           applyReveal(items);
+          revealObserver.unobserve(section);
         });
       },
       { threshold: 0, rootMargin: "0px 0px -12% 0px" }
-    );
-
-    // Reset only when 100% off-screen (prevents blanking tall sections like GalleryGrid)
-    const resetObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) return;
-          const section = entry.target as HTMLElement;
-          const items = itemsMap.get(section) || [section];
-          applyHide(items, entry.boundingClientRect.bottom <= 0);
-        });
-      },
-      { threshold: 0, rootMargin: "0px" }
     );
 
     const scanAndObserve = () => {
@@ -167,15 +154,13 @@ const GlobalScrollReveal = () => {
         itemsMap.set(section, items);
 
         const rect = section.getBoundingClientRect();
-        const isOnScreen = rect.top < vh * 0.88 && rect.bottom > 0;
-        if (isOnScreen) {
+        // Reveal immediately if already visible OR already scrolled past above
+        if (rect.top < vh * 0.88) {
           applyReveal(items);
         } else {
-          applyHide(items, rect.bottom <= 0);
+          applyHide(items);
+          revealObserver.observe(section);
         }
-
-        revealObserver.observe(section);
-        resetObserver.observe(section);
       });
     };
 
@@ -186,7 +171,6 @@ const GlobalScrollReveal = () => {
     return () => {
       clearTimeout(timer);
       revealObserver.disconnect();
-      resetObserver.disconnect();
       // Reset inline styles cleanly on route teardown
       itemsMap.forEach((items) => {
         items.forEach((item) => {

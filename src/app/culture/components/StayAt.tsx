@@ -5,10 +5,15 @@ import { SectionHeading } from "@/components/typography";
 import { useInView } from "@/hooks/useInView";
 import Image from "next/image";
 import Link from "next/link";
-import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa";
+import { FaFacebookF, FaInstagram, FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 
-type SocialPlatform = "instagram" | "linkedin" | "facebook" | "twitter";
+type SocialPlatform =
+  | "instagram"
+  | "linkedin"
+  | "facebook"
+  | "twitter"
+  | "whatsapp";
 
 interface StayAtProps {
   title: string;
@@ -31,6 +36,7 @@ const socialIconMap: Record<SocialPlatform, React.ReactNode> = {
   linkedin: <FaLinkedinIn size={18} />,
   facebook: <FaFacebookF size={16} />,
   twitter: <FaXTwitter size={16} />,
+  whatsapp: <FaWhatsapp size={18} />,
 };
 
 const StayAt: React.FC<StayAtProps> = ({
@@ -68,7 +74,7 @@ const StayAt: React.FC<StayAtProps> = ({
                   rel="noopener noreferrer"
                   aria-label={`${subTitle} on ${social.label}`}
                   title={social.label}
-                  className="w-10 h-10 rounded-full border border-primary/40 text-primary flex items-center justify-center hover:bg-primary hover:text-white hover:border-primary transition-colors duration-300"
+                  className="w-10 h-10 rounded-full border border-primary/40 text-primary flex items-center justify-center hover:bg-primary hover:text-white hover:border-primary active:bg-primary active:text-white active:border-primary transition-colors duration-300"
                 >
                   {socialIconMap[social.platform]}
                 </Link>

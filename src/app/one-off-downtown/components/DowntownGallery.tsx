@@ -24,7 +24,7 @@ interface BentoTileProps {
   sizes: string;
   className: string;
   delayMs: number;
-  revealState: "visible" | "bottom" | "top";
+  isVisible: boolean;
   onOpen: (imageIndex: number) => void;
 }
 
@@ -34,11 +34,9 @@ const BentoTile: React.FC<BentoTileProps> = ({
   sizes,
   className,
   delayMs,
-  revealState,
+  isVisible,
   onOpen,
 }) => {
-  const isVisible = revealState === "visible";
-
   return (
     <button
       type="button"
@@ -49,9 +47,7 @@ const BentoTile: React.FC<BentoTileProps> = ({
         transitionTimingFunction: "cubic-bezier(0.22, 1, 0.36, 1)",
         transform: isVisible
           ? "translate3d(0, 0, 0)"
-          : revealState === "top"
-            ? "translate3d(0, -36px, 0)"
-            : "translate3d(0, 40px, 0)",
+          : "translate3d(0, 48px, 0)",
       }}
       className={`group/tile relative overflow-hidden cursor-zoom-in bg-primary/5 will-change-[opacity,transform] ${
         isVisible
@@ -81,45 +77,32 @@ const BentoTile: React.FC<BentoTileProps> = ({
 const DowntownGallery: React.FC<DowntownGalleryProps> = ({ images }) => {
   const { openGallery } = useWebContext();
   const ref = useRef<HTMLDivElement>(null);
-  const [revealState, setRevealState] = useState<"visible" | "bottom" | "top">(
-    "bottom"
-  );
+  const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
 
+    const rect = el.getBoundingClientRect();
+    const vh = window.innerHeight || 800;
+    if (rect.top < vh * 0.88) {
+      setIsVisible(true);
+      return;
+    }
+
     const revealObserver = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          setRevealState("visible");
+          setIsVisible(true);
+          revealObserver.disconnect();
         }
       },
       { threshold: 0, rootMargin: "0px 0px -12% 0px" }
     );
 
-    const resetObserver = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) {
-          setRevealState(entry.boundingClientRect.bottom <= 0 ? "top" : "bottom");
-        }
-      },
-      { threshold: 0, rootMargin: "0px" }
-    );
-
-    const rect = el.getBoundingClientRect();
-    const vh = window.innerHeight || 800;
-    if (rect.top < vh * 0.88 && rect.bottom > 0) {
-      setRevealState("visible");
-    } else {
-      setRevealState(rect.bottom <= 0 ? "top" : "bottom");
-    }
-
     revealObserver.observe(el);
-    resetObserver.observe(el);
     return () => {
       revealObserver.disconnect();
-      resetObserver.disconnect();
     };
   }, []);
 
@@ -145,7 +128,7 @@ const DowntownGallery: React.FC<DowntownGalleryProps> = ({ images }) => {
                 sizes="55vw"
                 className="h-full"
                 delayMs={0}
-                revealState={revealState}
+                isVisible={isVisible}
                 onOpen={openAt}
               />
               <BentoTile
@@ -154,7 +137,7 @@ const DowntownGallery: React.FC<DowntownGalleryProps> = ({ images }) => {
                 sizes="22vw"
                 className="h-full"
                 delayMs={150}
-                revealState={revealState}
+                isVisible={isVisible}
                 onOpen={openAt}
               />
             </div>
@@ -166,7 +149,7 @@ const DowntownGallery: React.FC<DowntownGalleryProps> = ({ images }) => {
                 sizes="25vw"
                 className="h-full"
                 delayMs={150}
-                revealState={revealState}
+                isVisible={isVisible}
                 onOpen={openAt}
               />
               <BentoTile
@@ -175,7 +158,7 @@ const DowntownGallery: React.FC<DowntownGalleryProps> = ({ images }) => {
                 sizes="25vw"
                 className="h-full"
                 delayMs={250}
-                revealState={revealState}
+                isVisible={isVisible}
                 onOpen={openAt}
               />
               <BentoTile
@@ -184,7 +167,7 @@ const DowntownGallery: React.FC<DowntownGalleryProps> = ({ images }) => {
                 sizes="25vw"
                 className="h-full"
                 delayMs={250}
-                revealState={revealState}
+                isVisible={isVisible}
                 onOpen={openAt}
               />
             </div>
@@ -198,7 +181,7 @@ const DowntownGallery: React.FC<DowntownGalleryProps> = ({ images }) => {
               sizes="25vw"
               className="flex-[0.95] min-h-0"
               delayMs={150}
-              revealState={revealState}
+              isVisible={isVisible}
               onOpen={openAt}
             />
             <BentoTile
@@ -207,7 +190,7 @@ const DowntownGallery: React.FC<DowntownGalleryProps> = ({ images }) => {
               sizes="25vw"
               className="flex-[2] min-h-0"
               delayMs={250}
-              revealState={revealState}
+              isVisible={isVisible}
               onOpen={openAt}
             />
           </div>
